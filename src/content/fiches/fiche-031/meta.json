@@ -1,0 +1,27 @@
+{
+  "id": "fiche-031",
+  "actif": true,
+  "recommandable": true,
+  "multiService": true,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "banque",
+  "intentionPrincipale": "banque_argent",
+  "intentionSecondaire": "vie_quotidienne",
+  "actions": [
+    "installer",
+    "se_connecter"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "mobile"
+  ],
+  "serviceDefaut": "credit-mutuel",
+  "services": [
+    "credit-mutuel",
+    "credit-agricole"
+  ]
+}

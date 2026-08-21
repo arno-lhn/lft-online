@@ -17,23 +17,24 @@ const ficheDirectory = path.resolve(
 );
 
 const errors = [];
+const locales = ["fr", "en", "it"];
 
 function addError(message) {
   errors.push(message);
 }
 
-function readJson(filename) {
-  const filePath = path.join(ficheDirectory, filename);
+function readJson(directory, filename, label = filename) {
+  const filePath = path.join(directory, filename);
 
   if (!fs.existsSync(filePath)) {
-    addError(`${filename} : fichier manquant`);
+    addError(`${label} : fichier manquant`);
     return null;
   }
 
   try {
     return JSON.parse(fs.readFileSync(filePath, "utf8"));
   } catch {
-    addError(`${filename} : JSON invalide`);
+    addError(`${label} : JSON invalide`);
     return null;
   }
 }
@@ -56,19 +57,179 @@ function requireArray(object, field, filename) {
   }
 }
 
+function validateSource(source, filename, durationRequired) {
+  requireString(source, "type", filename);
+  requireString(source, "url", filename);
+  requireString(source, "videoId", filename);
+  requireString(source, "auteur", filename);
+  requireString(source, "auteurUrl", filename);
+
+  if (source.type !== "youtube") {
+    addError(
+      `${filename} : type de source non pris en charge actuellement : "${source.type}"`,
+    );
+  }
+
+  if (
+    (durationRequired || source.dureeSecondes !== undefined) &&
+    (
+      typeof source.dureeSecondes !== "number" ||
+      source.dureeSecondes <= 0
+    )
+  ) {
+    addError(
+      `${filename} : "dureeSecondes" doit être un nombre supérieur à 0`,
+    );
+  }
+}
+
+function validateSummary(content, filename) {
+  if (
+    !content.ficheSynthetique ||
+    typeof content.ficheSynthetique !== "object"
+  ) {
+    addError(`${filename} : "ficheSynthetique" est obligatoire`);
+  } else {
+    requireArray(content.ficheSynthetique, "essentiel", filename);
+    requireArray(content.ficheSynthetique, "aPrevoir", filename);
+    requireArray(content.ficheSynthetique, "pointsVigilance", filename);
+    requireArray(content.ficheSynthetique, "comprendre", filename);
+  }
+}
+
+function validateAudio(content, filename) {
+  if (!content.audio || typeof content.audio !== "object") {
+    addError(`${filename} : "audio" est obligatoire`);
+  } else if (
+    content.audio.resume !== undefined &&
+    (
+      typeof content.audio.resume !== "string" ||
+      content.audio.resume.trim() === ""
+    )
+  ) {
+    addError(
+      `${filename} : "audio.resume" doit être une chaîne non vide s’il est renseigné`,
+    );
+  }
+}
+
+function validateSimpleFiche(meta) {
+  if (meta.multiService !== false) {
+    addError("meta.json : une fiche simple doit avoir multiService: false");
+    return;
+  }
+
+  const source = readJson(ficheDirectory, "source.json");
+
+  if (source) {
+    validateSource(source, "source.json", true);
+  }
+
+  for (const locale of locales) {
+    const filename = `${locale}.json`;
+    const content = readJson(ficheDirectory, filename);
+
+    if (!content) {
+      continue;
+    }
+
+    requireString(content, "slug", filename);
+    requireString(content, "titre", filename);
+    requireString(content, "description", filename);
+    requireString(content, "descriptionMediation", filename);
+    requireArray(content, "tags", filename);
+    validateSummary(content, filename);
+    validateAudio(content, filename);
+  }
+}
+
+function validateMultiServiceFiche(meta) {
+  requireString(meta, "serviceDefaut", "meta.json");
+  requireArray(meta, "services", "meta.json");
+
+  if (Array.isArray(meta.services) && meta.services.length === 0) {
+    addError('meta.json : "services" doit contenir au moins un service');
+  }
+
+  if (
+    Array.isArray(meta.services) &&
+    typeof meta.serviceDefaut === "string" &&
+    meta.serviceDefaut.trim() !== "" &&
+    !meta.services.includes(meta.serviceDefaut)
+  ) {
+    addError(
+      `meta.json : le service par défaut "${meta.serviceDefaut}" n’est pas présent dans "services"`,
+    );
+  }
+
+  for (const locale of locales) {
+    const filename = `${locale}.json`;
+    const content = readJson(ficheDirectory, filename);
+
+    if (!content) {
+      continue;
+    }
+
+    requireString(content, "slug", filename);
+    requireString(content, "titre", filename);
+    requireString(content, "serviceQuestion", filename);
+    requireArray(content, "tags", filename);
+  }
+
+  if (!Array.isArray(meta.services)) {
+    return;
+  }
+
+  for (const serviceId of meta.services) {
+    if (typeof serviceId !== "string" || serviceId.trim() === "") {
+      addError('meta.json : chaque valeur de "services" doit être une chaîne non vide');
+      continue;
+    }
+
+    const serviceDirectory = path.join(
+      ficheDirectory,
+      "services",
+      serviceId,
+    );
+    const serviceLabel = `${ficheId} / ${serviceId}`;
+
+    if (!fs.existsSync(serviceDirectory)) {
+      addError(`${serviceLabel} : dossier manquant`);
+      continue;
+    }
+
+    const sourceLabel = `${serviceLabel} / source.json`;
+    const source = readJson(serviceDirectory, "source.json", sourceLabel);
+
+    if (source) {
+      validateSource(source, sourceLabel, false);
+    }
+
+    for (const locale of locales) {
+      const filename = `${locale}.json`;
+      const contentLabel = `${serviceLabel} / ${filename}`;
+      const content = readJson(serviceDirectory, filename, contentLabel);
+
+      if (!content) {
+        continue;
+      }
+
+      requireString(content, "nom", contentLabel);
+      requireString(content, "description", contentLabel);
+      requireString(content, "descriptionMediation", contentLabel);
+      validateSummary(content, contentLabel);
+      validateAudio(content, contentLabel);
+    }
+  }
+}
+
 if (!fs.existsSync(ficheDirectory)) {
   console.error(`Erreur : fiche introuvable : ${ficheId}`);
   process.exit(1);
 }
 
-const meta = readJson("meta.json");
-const source = readJson("source.json");
-const maintenance = readJson("maintenance.json");
-const locales = ["fr", "en", "it"];
-
-const localizedContent = Object.fromEntries(
-  locales.map((locale) => [locale, readJson(`${locale}.json`)]),
-);
+const meta = readJson(ficheDirectory, "meta.json");
+const maintenance = readJson(ficheDirectory, "maintenance.json");
 
 if (meta) {
   requireString(meta, "id", "meta.json");
@@ -91,93 +252,10 @@ if (meta) {
     );
   }
 
-  if (meta.multiService !== false) {
-    addError(
-      "meta.json : ce premier validateur attend une fiche simple (multiService: false)",
-    );
-  }
-}
-
-if (source) {
-  requireString(source, "type", "source.json");
-  requireString(source, "url", "source.json");
-  requireString(source, "videoId", "source.json");
-  requireString(source, "auteur", "source.json");
-  requireString(source, "auteurUrl", "source.json");
-
-  if (
-    typeof source.dureeSecondes !== "number" ||
-    source.dureeSecondes <= 0
-  ) {
-    addError(
-      'source.json : "dureeSecondes" doit être un nombre supérieur à 0',
-    );
-  }
-
-  if (source.type !== "youtube") {
-    addError(
-      `source.json : type de source non pris en charge actuellement : "${source.type}"`,
-    );
-  }
-}
-
-for (const locale of locales) {
-  const content = localizedContent[locale];
-  const filename = `${locale}.json`;
-
-  if (!content) {
-    continue;
-  }
-
-  requireString(content, "slug", filename);
-  requireString(content, "titre", filename);
-  requireString(content, "description", filename);
-  requireString(content, "descriptionMediation", filename);
-  requireArray(content, "tags", filename);
-
-  if (
-    !content.ficheSynthetique ||
-    typeof content.ficheSynthetique !== "object"
-  ) {
-    addError(`${filename} : "ficheSynthetique" est obligatoire`);
+  if (meta.multiService === true) {
+    validateMultiServiceFiche(meta);
   } else {
-    requireArray(
-      content.ficheSynthetique,
-      "essentiel",
-      filename,
-    );
-
-    requireArray(
-      content.ficheSynthetique,
-      "aPrevoir",
-      filename,
-    );
-
-    requireArray(
-      content.ficheSynthetique,
-      "pointsVigilance",
-      filename,
-    );
-
-    requireArray(
-      content.ficheSynthetique,
-      "comprendre",
-      filename,
-    );
-  }
-
-  if (!content.audio || typeof content.audio !== "object") {
-    addError(`${filename} : "audio" est obligatoire`);
-  } else if (
-    content.audio.resume !== undefined &&
-    (
-      typeof content.audio.resume !== "string" ||
-      content.audio.resume.trim() === ""
-    )
-  ) {
-    addError(
-      `${filename} : "audio.resume" doit être une chaîne non vide s’il est renseigné`,
-    );
+    validateSimpleFiche(meta);
   }
 }
 

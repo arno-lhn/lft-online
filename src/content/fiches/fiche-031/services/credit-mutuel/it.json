@@ -1,0 +1,30 @@
+{
+  "nom": "Crédit Mutuel",
+  "description": "Scaricare, installare e aprire l’app Crédit Mutuel sullo smartphone.",
+  "descriptionMediation": "Apri la boutique di app del telefono. Cerchi l’app Crédit Mutuel e la installi. Avvii l’app e inserisci gli identificativi bancari. Confermi la tua identità con il codice ricevuto via SMS. Poi accedi ai conti dall’app.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire la boutique di app dello smartphone.",
+      "Cercare l’app Crédit Mutuel e installarla.",
+      "Aprire l’app installata.",
+      "Inserire identificativo e password Crédit Mutuel.",
+      "Confermare con il codice ricevuto via SMS per accedere ai conti."
+    ],
+    "aPrevoir": [
+      "Identificativo e password dello spazio cliente Crédit Mutuel.",
+      "Smartphone connesso a Internet.",
+      "Numero di telefono aggiornato per ricevere gli SMS."
+    ],
+    "pointsVigilance": [
+      "Verificare il nome dell’app prima di installarla.",
+      "Non comunicare mai password o codice SMS a qualcuno.",
+      "Tenere lo smartphone bloccato per proteggere l’accesso all’app."
+    ],
+    "comprendre": [
+      "identificativo = numero o nome usato per accedere alla banca online",
+      "codice SMS = codice temporaneo inviato sul telefono per confermare l’identità",
+      "app bancaria = app sullo smartphone per gestire i conti"
+    ]
+  },
+  "audio": {}
+}

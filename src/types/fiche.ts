@@ -1,10 +1,9 @@
 export type Locale = "fr" | "en" | "it";
 
-export interface FicheMeta {
+export interface FicheMetaBase {
   id: string;
   actif: boolean;
   recommandable: boolean;
-  multiService: boolean;
 
   niveau: string;
   theme: string;
@@ -18,13 +17,25 @@ export interface FicheMeta {
   devices: string[];
 }
 
+export interface FicheSimpleMeta extends FicheMetaBase {
+  multiService: false;
+}
+
+export interface FicheMultiServiceMeta extends FicheMetaBase {
+  multiService: true;
+  serviceDefaut: string;
+  services: string[];
+}
+
+export type FicheMeta = FicheSimpleMeta | FicheMultiServiceMeta;
+
 export interface FicheSource {
   type: "youtube";
   url: string;
   videoId: string;
   auteur: string;
   auteurUrl: string;
-  dureeSecondes: number;
+  dureeSecondes?: number;
 }
 
 export interface FicheSynthetique {
@@ -49,6 +60,26 @@ export interface FicheLocale {
   ficheSynthetique: FicheSynthetique;
 
   audio: FicheAudio;
+}
+
+export interface FicheMultiServiceLocale {
+  slug: string;
+  titre: string;
+  serviceQuestion: string;
+  tags: string[];
+}
+
+export interface FicheServiceLocale {
+  nom: string;
+  description: string;
+  descriptionMediation: string;
+  ficheSynthetique: FicheSynthetique;
+  audio: FicheAudio;
+}
+
+export interface FicheService {
+  source: FicheSource;
+  content: Record<Locale, FicheServiceLocale>;
 }
 
 export interface FicheMaintenance {

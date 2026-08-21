@@ -1,0 +1,30 @@
+{
+  "nom": "Crédit Agricole",
+  "description": "Download, install and open the Crédit Agricole app on your smartphone.",
+  "descriptionMediation": "You open the app store on your phone. You search for the Crédit Agricole app, then install it. You launch the app after installation. You log in with your online banking login details. You then access your accounts from the app.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Open the Play Store or App Store on your smartphone.",
+      "Search for the Crédit Agricole app, then press Install.",
+      "Open the app once installation is complete.",
+      "Enter your online banking username and personal code.",
+      "Confirm to access your accounts in the app."
+    ],
+    "aPrevoir": [
+      "Username and code for your Crédit Agricole online space.",
+      "Smartphone connected to the Internet.",
+      "Up-to-date phone number if a security code is requested."
+    ],
+    "pointsVigilance": [
+      "Check the logo and app name before installing.",
+      "Never share your personal code or a code received by SMS.",
+      "Lock your phone to protect access to the app."
+    ],
+    "comprendre": [
+      "username = number or name used to log in to online banking",
+      "personal code = secret code used to access accounts",
+      "banking app = mobile app used to view and manage accounts"
+    ]
+  },
+  "audio": {}
+}

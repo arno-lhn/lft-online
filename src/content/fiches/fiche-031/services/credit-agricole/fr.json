@@ -1,0 +1,30 @@
+{
+  "nom": "Crédit Agricole",
+  "description": "Télécharger, installer et ouvrir l’application Crédit Agricole sur son smartphone.",
+  "descriptionMediation": "Vous ouvrez la boutique d’applications de votre téléphone. Vous recherchez l’application Crédit Agricole puis vous l’installez. Vous lancez l’application après l’installation. Vous vous connectez avec vos identifiants de banque en ligne. Vous accédez ensuite à vos comptes depuis l’application.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Ouvrir le Play Store ou l’App Store sur son smartphone.",
+      "Chercher l’application Crédit Agricole puis appuyer sur Installer.",
+      "Ouvrir l’application une fois l’installation terminée.",
+      "Saisir son identifiant et son code personnel de banque en ligne.",
+      "Valider pour accéder à ses comptes dans l’application."
+    ],
+    "aPrevoir": [
+      "Identifiant et code de son espace Crédit Agricole en ligne.",
+      "Smartphone connecté à Internet.",
+      "Numéro de téléphone à jour si un code de sécurité est demandé."
+    ],
+    "pointsVigilance": [
+      "Vérifier le logo et le nom de l’application avant de l’installer.",
+      "Ne jamais partager son code personnel ou un code reçu par SMS.",
+      "Verrouiller son téléphone pour protéger l’accès à l’application."
+    ],
+    "comprendre": [
+      "identifiant = numéro ou nom qui permet de se connecter à la banque en ligne",
+      "code personnel = code secret utilisé pour accéder à ses comptes",
+      "application bancaire = application mobile pour consulter et gérer ses comptes"
+    ]
+  },
+  "audio": {}
+}

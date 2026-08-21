@@ -1,0 +1,30 @@
+{
+  "nom": "Crédit Agricole",
+  "description": "Scaricare, installare e aprire l’app Crédit Agricole sullo smartphone.",
+  "descriptionMediation": "Apri la boutique di app del telefono. Cerchi l’app Crédit Agricole, poi la installi. Avvii l’app dopo l’installazione. Accedi con gli identificativi della banca online. Poi accedi ai conti dall’app.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire il Play Store o l’App Store sullo smartphone.",
+      "Cercare l’app Crédit Agricole, poi premere Installa.",
+      "Aprire l’app quando l’installazione è terminata.",
+      "Inserire identificativo e codice personale della banca online.",
+      "Confermare per accedere ai conti nell’app."
+    ],
+    "aPrevoir": [
+      "Identificativo e codice dello spazio Crédit Agricole online.",
+      "Smartphone connesso a Internet.",
+      "Numero di telefono aggiornato se viene richiesto un codice di sicurezza."
+    ],
+    "pointsVigilance": [
+      "Verificare logo e nome dell’app prima di installarla.",
+      "Non condividere mai il codice personale o un codice ricevuto via SMS.",
+      "Bloccare il telefono per proteggere l’accesso all’app."
+    ],
+    "comprendre": [
+      "identificativo = numero o nome usato per accedere alla banca online",
+      "codice personale = codice segreto usato per accedere ai conti",
+      "app bancaria = app mobile per consultare e gestire i conti"
+    ]
+  },
+  "audio": {}
+}
