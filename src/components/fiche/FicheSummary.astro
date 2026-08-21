@@ -9,46 +9,43 @@ interface Props {
 const { ficheSynthetique, audioResume } = Astro.props;
 ---
 
-<section class="fiche__summary" aria-labelledby="summary-title">
+<section
+  class="fiche__summary"
+  aria-labelledby="summary-title"
+  data-fiche-summary
+>
   <div class="fiche__summary-header">
     <h2 id="summary-title">Ce qu'il faut retenir</h2>
 
     <div class="fiche__actions">
-      {
-        audioResume && (
-          <audio id="fiche-audio" preload="none">
-            <source src={audioResume} type="audio/mpeg" />
-          </audio>
-        )
-      }
+      <audio id="fiche-audio" preload="none" hidden={!audioResume}>
+        <source src={audioResume} type="audio/mpeg" />
+      </audio>
 
-      {
-        audioResume && (
-          <button
-            class="fiche-action"
-            type="button"
-            data-audio-trigger
-          >
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              width="18"
-              height="18"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M11 5 6 9H3v6h3l5 4z" />
-              <path d="M15 9a4 4 0 0 1 0 6" />
-              <path d="M18 6a8 8 0 0 1 0 12" />
-            </svg>
+      <button
+        class="fiche-action"
+        type="button"
+        data-audio-trigger
+        hidden={!audioResume}
+      >
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="18"
+          height="18"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M11 5 6 9H3v6h3l5 4z" />
+          <path d="M15 9a4 4 0 0 1 0 6" />
+          <path d="M18 6a8 8 0 0 1 0 12" />
+        </svg>
 
-            <span>Écouter l'explication</span>
-          </button>
-        )
-      }
+        <span>Écouter l'explication</span>
+      </button>
 
       <button
         class="fiche-action"
@@ -85,7 +82,7 @@ const { ficheSynthetique, audioResume } = Astro.props;
     <section>
       <h3>L'essentiel</h3>
 
-      <ul>
+      <ul data-summary-list="essentiel">
         {ficheSynthetique.essentiel.map((item) => (
           <li>{item}</li>
         ))}
@@ -95,7 +92,7 @@ const { ficheSynthetique, audioResume } = Astro.props;
     <section>
       <h3>À prévoir</h3>
 
-      <ul>
+      <ul data-summary-list="aPrevoir">
         {ficheSynthetique.aPrevoir.map((item) => (
           <li>{item}</li>
         ))}
@@ -105,7 +102,7 @@ const { ficheSynthetique, audioResume } = Astro.props;
     <section>
       <h3>Points de vigilance</h3>
 
-      <ul>
+      <ul data-summary-list="pointsVigilance">
         {ficheSynthetique.pointsVigilance.map((item) => (
           <li>{item}</li>
         ))}
@@ -115,7 +112,7 @@ const { ficheSynthetique, audioResume } = Astro.props;
     <section>
       <h3>À comprendre</h3>
 
-      <ul>
+      <ul data-summary-list="comprendre">
         {ficheSynthetique.comprendre.map((item) => (
           <li>{item}</li>
         ))}
@@ -125,13 +122,24 @@ const { ficheSynthetique, audioResume } = Astro.props;
 </section>
 
 <script>
-  const audio = document.querySelector("#fiche-audio");
-  const audioTrigger = document.querySelector("[data-audio-trigger]");
+  document.querySelectorAll("[data-fiche-summary]").forEach((summary) => {
+    const audio = summary.querySelector("#fiche-audio");
+    const audioSource = audio?.querySelector("source");
+    const audioTrigger = summary.querySelector("[data-audio-trigger]");
 
-  if (
-    audio instanceof HTMLAudioElement &&
-    audioTrigger instanceof HTMLButtonElement
-  ) {
+    if (
+      !(audio instanceof HTMLAudioElement) ||
+      !(audioSource instanceof HTMLSourceElement) ||
+      !(audioTrigger instanceof HTMLButtonElement)
+    ) {
+      return;
+    }
+
+    const resetAudioLabel = () => {
+      audioTrigger.querySelector("span")!.textContent =
+        "Écouter l'explication";
+    };
+
     audioTrigger.addEventListener("click", () => {
       if (audio.paused) {
         void audio.play();
@@ -139,16 +147,52 @@ const { ficheSynthetique, audioResume } = Astro.props;
           "Mettre en pause";
       } else {
         audio.pause();
-        audioTrigger.querySelector("span")!.textContent =
-          "Écouter l'explication";
+        resetAudioLabel();
       }
     });
 
-    audio.addEventListener("ended", () => {
-      audioTrigger.querySelector("span")!.textContent =
-        "Écouter l'explication";
+    audio.addEventListener("ended", resetAudioLabel);
+
+    summary.addEventListener("fiche-summary:update", (event) => {
+      if (!(event instanceof CustomEvent)) {
+        return;
+      }
+
+      const { ficheSynthetique, audioResume } = event.detail;
+
+      audio.pause();
+      audio.currentTime = 0;
+      resetAudioLabel();
+
+      for (const [key, items] of Object.entries(ficheSynthetique)) {
+        const list = summary.querySelector(`[data-summary-list="${key}"]`);
+
+        if (!(list instanceof HTMLUListElement) || !Array.isArray(items)) {
+          continue;
+        }
+
+        list.replaceChildren(
+          ...items.map((item) => {
+            const listItem = document.createElement("li");
+            listItem.textContent = String(item);
+            return listItem;
+          }),
+        );
+      }
+
+      if (typeof audioResume === "string" && audioResume !== "") {
+        audioSource.src = audioResume;
+        audio.hidden = false;
+        audioTrigger.hidden = false;
+      } else {
+        audioSource.removeAttribute("src");
+        audio.hidden = true;
+        audioTrigger.hidden = true;
+      }
+
+      audio.load();
     });
-  }
+  });
 </script>
 
 <style>
@@ -194,6 +238,10 @@ const { ficheSynthetique, audioResume } = Astro.props;
   .fiche-action:disabled {
     cursor: not-allowed;
     opacity: 0.55;
+  }
+
+  .fiche-action[hidden] {
+    display: none;
   }
 
   .fiche__summary-content {

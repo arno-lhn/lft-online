@@ -2,27 +2,87 @@
 import AppLayout from "../../layouts/AppLayout.astro";
 import AppFooter from "../AppFooter.astro";
 import FicheSummary from "./FicheSummary.astro";
+import ServiceSelector from "./ServiceSelector.astro";
 import VideoPlayer from "./VideoPlayer.astro";
 
-import type { FicheLocale, FicheSource, Locale } from "../../types/fiche";
+import type {
+  FicheLocale,
+  FicheMultiServiceLocale,
+  FicheServiceLocale,
+  FicheSource,
+  Locale,
+} from "../../types/fiche";
 
-interface Props {
+interface LocalizedService {
+  id: string;
+  nom: string;
+  source: FicheSource;
+  content: FicheServiceLocale;
+}
+
+interface SimpleProps {
   locale: Locale;
   content: FicheLocale;
   source: FicheSource;
+  serviceQuestion?: never;
+  serviceDefaut?: never;
+  services?: never;
 }
 
-const { locale, content, source } = Astro.props;
+interface MultiServiceProps {
+  locale: Locale;
+  content: FicheMultiServiceLocale;
+  serviceQuestion: string;
+  serviceDefaut: string;
+  services: LocalizedService[];
+  source?: never;
+}
+
+type Props = SimpleProps | MultiServiceProps;
+
+const props = Astro.props;
+const isMultiService = props.services !== undefined;
+const activeService = isMultiService
+  ? props.services.find((service) => service.id === props.serviceDefaut)
+  : undefined;
+
+if (isMultiService && !activeService) {
+  throw new Error(
+    `Service par défaut introuvable : ${props.serviceDefaut}`,
+  );
+}
+
+const locale = props.locale;
+const content = props.content;
+const displayedContent = isMultiService
+  ? activeService!.content
+  : props.content;
+const displayedSource = isMultiService
+  ? activeService!.source
+  : props.source;
 ---
 
 <AppLayout title={`${content.titre} — La Formation pour tous`} lang={locale}>
-  <article class="fiche">
+  <article class="fiche" data-fiche-content>
     <div class="lft-container lft-container--narrow">
       <h1>{content.titre}</h1>
 
+      {
+        isMultiService && (
+          <ServiceSelector
+            question={props.serviceQuestion}
+            services={props.services.map((service) => ({
+              id: service.id,
+              label: service.nom,
+            }))}
+            selected={props.serviceDefaut}
+          />
+        )
+      }
+
       <div class="fiche__video">
         <VideoPlayer
-          videoId={source.videoId}
+          videoId={displayedSource.videoId}
           title={content.titre}
           locale={locale}
         />
@@ -32,25 +92,80 @@ const { locale, content, source } = Astro.props;
         </p>
       </div>
 
-      <p class="fiche__description">
-        {content.description}
+      <p class="fiche__description" data-fiche-description>
+        {displayedContent.description}
       </p>
 
       <hr class="fiche__separator" />
 
       <FicheSummary
-        ficheSynthetique={content.ficheSynthetique}
-        audioResume={content.audio.resume}
+        ficheSynthetique={displayedContent.ficheSynthetique}
+        audioResume={displayedContent.audio.resume}
       />
     </div>
   </article>
 
   <AppFooter
     sourceLabel="Vidéo par"
-    sourceName={source.auteur}
-    sourceUrl={source.auteurUrl}
+    sourceName={displayedSource.auteur}
+    sourceUrl={displayedSource.auteurUrl}
   />
 </AppLayout>
+
+{
+  isMultiService && (
+    <script define:vars={{ services: props.services, locale, title: content.titre }}>
+      const fiche = document.querySelector("[data-fiche-content]");
+      const selector = fiche?.querySelector("[data-service-selector]");
+      const description = fiche?.querySelector("[data-fiche-description]");
+      const videoPlayer = fiche?.querySelector("[data-video-player]");
+      const summary = fiche?.querySelector("[data-fiche-summary]");
+      const footerSource = document.querySelector(".app-footer__source a");
+
+      selector?.addEventListener("change", (event) => {
+        const target = event.target;
+
+        if (!(target instanceof HTMLInputElement)) {
+          return;
+        }
+
+        const service = services.find(({ id }) => id === target.value);
+
+        if (!service) {
+          return;
+        }
+
+        if (description) {
+          description.textContent = service.content.description;
+        }
+
+        videoPlayer?.dispatchEvent(
+          new CustomEvent("fiche-video:update", {
+            detail: {
+              videoId: service.source.videoId,
+              title,
+              locale,
+            },
+          }),
+        );
+
+        summary?.dispatchEvent(
+          new CustomEvent("fiche-summary:update", {
+            detail: {
+              ficheSynthetique: service.content.ficheSynthetique,
+              audioResume: service.content.audio.resume,
+            },
+          }),
+        );
+
+        if (footerSource instanceof HTMLAnchorElement) {
+          footerSource.textContent = service.source.auteur;
+          footerSource.href = service.source.auteurUrl;
+        }
+      });
+    </script>
+  )
+}
 
 <style>
   .fiche {

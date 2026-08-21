@@ -59,55 +59,96 @@ const embedUrl =
 </div>
 
 <script>
-  document.querySelectorAll(".video-player__thumbnail").forEach((image) => {
-    if (!(image instanceof HTMLImageElement)) {
-      return;
-    }
-
-    image.addEventListener(
-      "error",
-      () => {
-        const fallback = image.dataset.fallbackSrc;
-
-        if (!fallback) {
-          return;
-        }
-
-        image.src = fallback;
-      },
-      { once: true },
-    );
-  });
-
   document.querySelectorAll("[data-video-player]").forEach((player) => {
-    const trigger = player.querySelector("[data-video-trigger]");
+    const initialTrigger = player.querySelector("[data-video-trigger]");
 
-    if (!(trigger instanceof HTMLButtonElement)) {
+    if (!(initialTrigger instanceof HTMLButtonElement)) {
       return;
     }
 
-    trigger.addEventListener(
-      "click",
-      () => {
-        const embedUrl = player.getAttribute("data-embed-url");
+    const facadeTemplate = initialTrigger.cloneNode(true);
 
-        if (!embedUrl) {
-          return;
-        }
+    const bindFacade = (trigger: HTMLButtonElement) => {
+      const image = trigger.querySelector(".video-player__thumbnail");
 
-        const iframe = document.createElement("iframe");
+      if (image instanceof HTMLImageElement) {
+        image.addEventListener(
+          "error",
+          () => {
+            const fallback = image.dataset.fallbackSrc;
 
-        iframe.src = embedUrl;
-        iframe.title =
-          trigger.getAttribute("aria-label") ?? "Tutoriel vidéo";
-        iframe.allow =
-          "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
-        iframe.allowFullscreen = true;
+            if (!fallback) {
+              return;
+            }
 
-        player.replaceChildren(iframe);
-      },
-      { once: true },
-    );
+            image.src = fallback;
+          },
+          { once: true },
+        );
+      }
+
+      trigger.addEventListener(
+        "click",
+        () => {
+          const embedUrl = player.getAttribute("data-embed-url");
+
+          if (!embedUrl) {
+            return;
+          }
+
+          const iframe = document.createElement("iframe");
+
+          iframe.src = embedUrl;
+          iframe.title =
+            trigger.getAttribute("aria-label") ?? "Tutoriel vidéo";
+          iframe.allow =
+            "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+          iframe.allowFullscreen = true;
+
+          player.replaceChildren(iframe);
+        },
+        { once: true },
+      );
+    };
+
+    bindFacade(initialTrigger);
+
+    player.addEventListener("fiche-video:update", (event) => {
+      if (!(event instanceof CustomEvent)) {
+        return;
+      }
+
+      const { videoId, title, locale } = event.detail;
+
+      if (
+        typeof videoId !== "string" ||
+        typeof title !== "string" ||
+        typeof locale !== "string"
+      ) {
+        return;
+      }
+
+      const embedUrl =
+        `https://www.youtube-nocookie.com/embed/${videoId}` +
+        `?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=${locale}`;
+      const nextTrigger = facadeTemplate.cloneNode(true);
+
+      if (!(nextTrigger instanceof HTMLButtonElement)) {
+        return;
+      }
+
+      nextTrigger.setAttribute("aria-label", `Lire la vidéo : ${title}`);
+
+      const image = nextTrigger.querySelector(".video-player__thumbnail");
+
+      if (image instanceof HTMLImageElement) {
+        image.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+      }
+
+      player.setAttribute("data-embed-url", embedUrl);
+      player.replaceChildren(nextTrigger);
+      bindFacade(nextTrigger);
+    });
   });
 </script>
 
