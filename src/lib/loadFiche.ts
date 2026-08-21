@@ -1,45 +1,25 @@
 import type {
   FicheAudio,
   FicheLocale,
+  FicheMeta,
   FicheMultiServiceLocale,
+  FicheMultiServiceMeta,
   FicheServiceLocale,
   FicheSource,
   Locale,
 } from "../types/fiche";
 
 // -----------------------------------------------------------------------------
-// fiche-001 — fiche simple
+// Chargement générique du corpus
 // -----------------------------------------------------------------------------
 
-import fiche001SourceJson from "../content/fiches/fiche-001/source.json";
-
-import fiche001FrJson from "../content/fiches/fiche-001/fr.json";
-import fiche001EnJson from "../content/fiches/fiche-001/en.json";
-import fiche001ItJson from "../content/fiches/fiche-001/it.json";
-
-// -----------------------------------------------------------------------------
-// fiche-031 — fiche multi-service
-// -----------------------------------------------------------------------------
-
-import fiche031MetaJson from "../content/fiches/fiche-031/meta.json";
-
-import fiche031FrJson from "../content/fiches/fiche-031/fr.json";
-import fiche031EnJson from "../content/fiches/fiche-031/en.json";
-import fiche031ItJson from "../content/fiches/fiche-031/it.json";
-
-// Crédit Mutuel
-import creditMutuelSourceJson from "../content/fiches/fiche-031/services/credit-mutuel/source.json";
-
-import creditMutuelFrJson from "../content/fiches/fiche-031/services/credit-mutuel/fr.json";
-import creditMutuelEnJson from "../content/fiches/fiche-031/services/credit-mutuel/en.json";
-import creditMutuelItJson from "../content/fiches/fiche-031/services/credit-mutuel/it.json";
-
-// Crédit Agricole
-import creditAgricoleSourceJson from "../content/fiches/fiche-031/services/credit-agricole/source.json";
-
-import creditAgricoleFrJson from "../content/fiches/fiche-031/services/credit-agricole/fr.json";
-import creditAgricoleEnJson from "../content/fiches/fiche-031/services/credit-agricole/en.json";
-import creditAgricoleItJson from "../content/fiches/fiche-031/services/credit-agricole/it.json";
+const ficheModules = import.meta.glob(
+  "../content/fiches/**/*.json",
+  {
+    eager: true,
+    import: "default",
+  },
+) as Record<string, unknown>;
 
 // -----------------------------------------------------------------------------
 // Types de sortie
@@ -78,117 +58,337 @@ export type LoadedFiche =
   | LoadedSimpleFiche
   | LoadedMultiServiceFiche;
 
-// -----------------------------------------------------------------------------
-// Registres localisés
-// -----------------------------------------------------------------------------
-
-const fiche001Locales: Record<Locale, FicheLocale> = {
-  fr: fiche001FrJson as FicheLocale,
-  en: fiche001EnJson as FicheLocale,
-  it: fiche001ItJson as FicheLocale,
-};
-
-const fiche031Locales: Record<Locale, FicheMultiServiceLocale> = {
-  fr: fiche031FrJson as FicheMultiServiceLocale,
-  en: fiche031EnJson as FicheMultiServiceLocale,
-  it: fiche031ItJson as FicheMultiServiceLocale,
-};
-
-const creditMutuelLocales: Record<Locale, FicheServiceLocale> = {
-  fr: creditMutuelFrJson as FicheServiceLocale,
-  en: creditMutuelEnJson as FicheServiceLocale,
-  it: creditMutuelItJson as FicheServiceLocale,
-};
-
-const creditAgricoleLocales: Record<Locale, FicheServiceLocale> = {
-  fr: creditAgricoleFrJson as FicheServiceLocale,
-  en: creditAgricoleEnJson as FicheServiceLocale,
-  it: creditAgricoleItJson as FicheServiceLocale,
-};
+export interface StaticFicheEntry {
+  id: string;
+  slug: string;
+  kind: "simple" | "multi-service";
+}
 
 // -----------------------------------------------------------------------------
-// Chemins SEO localisés
+// Helpers internes
 // -----------------------------------------------------------------------------
 
-const fiche001SeoPaths: FicheSeoPaths = {
-  fr: "/fr/fiche/creer-un-compte-ameli",
-  en: "/en/sheet/create-an-ameli-account",
-  it: "/it/scheda/creare-un-account-ameli",
-};
+function moduleKey(relativePath: string): string {
+  return `../content/fiches/${relativePath}`;
+}
 
-const fiche031SeoPaths: FicheSeoPaths = {
-  fr: "/fr/fiche/installer-l-application-bancaire-de-sa-banque",
-  en: "/en/sheet/install-your-bank-app",
-  it: "/it/scheda/installare-l-app-bancaria-della-propria-banca",
-};
+function getJson<T>(relativePath: string): T {
+  const key = moduleKey(relativePath);
+  const value = ficheModules[key];
+
+  if (value === undefined) {
+    throw new Error(
+      `Fichier de fiche introuvable : ${relativePath}`,
+    );
+  }
+
+  return value as T;
+}
+
+function getMeta(id: string): FicheMeta {
+  return getJson<FicheMeta>(
+    `${id}/meta.json`,
+  );
+}
+
+function getSimpleLocale(
+  id: string,
+  locale: Locale,
+): FicheLocale {
+  return getJson<FicheLocale>(
+    `${id}/${locale}.json`,
+  );
+}
+
+function getMultiServiceLocale(
+  id: string,
+  locale: Locale,
+): FicheMultiServiceLocale {
+  return getJson<FicheMultiServiceLocale>(
+    `${id}/${locale}.json`,
+  );
+}
+
+function getServiceLocale(
+  id: string,
+  serviceId: string,
+  locale: Locale,
+): FicheServiceLocale {
+  return getJson<FicheServiceLocale>(
+    `${id}/services/${serviceId}/${locale}.json`,
+  );
+}
+
+function getSimpleSource(
+  id: string,
+): FicheSource {
+  return getJson<FicheSource>(
+    `${id}/source.json`,
+  );
+}
+
+function getServiceSource(
+  id: string,
+  serviceId: string,
+): FicheSource {
+  return getJson<FicheSource>(
+    `${id}/services/${serviceId}/source.json`,
+  );
+}
+
+function getAudioResume(
+  audio: FicheAudio | undefined,
+): string | undefined {
+  const resume = audio?.resume;
+
+  if (
+    typeof resume !== "string" ||
+    resume.trim() === ""
+  ) {
+    return undefined;
+  }
+
+  return resume;
+}
+
+function getLocalizedSlug(
+  id: string,
+  locale: Locale,
+  multiService: boolean,
+): string {
+  const content = multiService
+    ? getMultiServiceLocale(id, locale)
+    : getSimpleLocale(id, locale);
+
+  if (
+    typeof content.slug !== "string" ||
+    content.slug.trim() === ""
+  ) {
+    throw new Error(
+      `Slug ${locale.toUpperCase()} manquant pour ${id}`,
+    );
+  }
+
+  return content.slug.trim();
+}
+
+function buildLocalizedPath(
+  locale: Locale,
+  slug: string,
+): string {
+  switch (locale) {
+    case "fr":
+      return `/fr/fiche/${slug}`;
+
+    case "en":
+      return `/en/sheet/${slug}`;
+
+    case "it":
+      return `/it/scheda/${slug}`;
+  }
+}
+
+function buildSeoPaths(
+  id: string,
+  multiService: boolean,
+): FicheSeoPaths {
+  const frSlug = getLocalizedSlug(
+    id,
+    "fr",
+    multiService,
+  );
+
+  const enSlug = getLocalizedSlug(
+    id,
+    "en",
+    multiService,
+  );
+
+  const itSlug = getLocalizedSlug(
+    id,
+    "it",
+    multiService,
+  );
+
+  return {
+    fr: buildLocalizedPath("fr", frSlug),
+    en: buildLocalizedPath("en", enSlug),
+    it: buildLocalizedPath("it", itSlug),
+  };
+}
+
+function getAllFicheIds(): string[] {
+  const ids = new Set<string>();
+
+  for (const key of Object.keys(ficheModules)) {
+    const match = key.match(
+      /\/(fiche-\d+)\/meta\.json$/,
+    );
+
+    if (match) {
+      ids.add(match[1]);
+    }
+  }
+
+  return [...ids].sort();
+}
 
 // -----------------------------------------------------------------------------
-// Chargement fiche simple
+// Chargement d'une fiche simple
 // -----------------------------------------------------------------------------
 
 export function loadSimpleFiche(
-  id: "fiche-001",
+  id: string,
   locale: Locale,
 ): LoadedSimpleFiche {
-  if (id !== "fiche-001") {
-    throw new Error(`Fiche simple non prise en charge : ${id}`);
+  const meta = getMeta(id);
+
+  if (meta.multiService !== false) {
+    throw new Error(
+      `${id} n'est pas une fiche simple.`,
+    );
   }
 
-  const content = fiche001Locales[locale];
-  const frContent = fiche001Locales.fr;
+  const content = getSimpleLocale(
+    id,
+    locale,
+  );
+
+  const frContent = getSimpleLocale(
+    id,
+    "fr",
+  );
 
   return {
     kind: "simple",
     locale,
     content,
-    source: fiche001SourceJson as FicheSource,
-    audioFallbackFr: (frContent.audio as FicheAudio).resume,
-    seoPaths: fiche001SeoPaths,
+    source: getSimpleSource(id),
+    audioFallbackFr: getAudioResume(
+      frContent.audio,
+    ),
+    seoPaths: buildSeoPaths(
+      id,
+      false,
+    ),
   };
 }
 
 // -----------------------------------------------------------------------------
-// Chargement fiche multi-service
+// Chargement d'une fiche multi-service
 // -----------------------------------------------------------------------------
 
 export function loadMultiServiceFiche(
-  id: "fiche-031",
+  id: string,
   locale: Locale,
 ): LoadedMultiServiceFiche {
-  if (id !== "fiche-031") {
-    throw new Error(`Fiche multi-service non prise en charge : ${id}`);
+  const meta = getMeta(id);
+
+  if (meta.multiService !== true) {
+    throw new Error(
+      `${id} n'est pas une fiche multi-service.`,
+    );
   }
 
-  const content = fiche031Locales[locale];
+  const multiMeta =
+    meta as FicheMultiServiceMeta;
 
-  const creditMutuelContent = creditMutuelLocales[locale];
-  const creditAgricoleContent = creditAgricoleLocales[locale];
+  const content =
+    getMultiServiceLocale(
+      id,
+      locale,
+    );
 
-  const creditMutuelFr = creditMutuelLocales.fr;
-  const creditAgricoleFr = creditAgricoleLocales.fr;
+  const services: LoadedService[] =
+    multiMeta.services.map((serviceId) => {
+      const serviceContent =
+        getServiceLocale(
+          id,
+          serviceId,
+          locale,
+        );
+
+      const serviceFr =
+        getServiceLocale(
+          id,
+          serviceId,
+          "fr",
+        );
+
+      return {
+        id: serviceId,
+        nom: serviceContent.nom,
+        source: getServiceSource(
+          id,
+          serviceId,
+        ),
+        content: serviceContent,
+        audioFallbackFr: getAudioResume(
+          serviceFr.audio,
+        ),
+      };
+    });
 
   return {
     kind: "multi-service",
     locale,
     content,
-    serviceQuestion: content.serviceQuestion,
-    serviceDefaut: fiche031MetaJson.serviceDefaut,
-    seoPaths: fiche031SeoPaths,
-    services: [
-      {
-        id: "credit-mutuel",
-        nom: creditMutuelContent.nom,
-        source: creditMutuelSourceJson as FicheSource,
-        content: creditMutuelContent,
-        audioFallbackFr: (creditMutuelFr.audio as FicheAudio).resume,
-      },
-      {
-        id: "credit-agricole",
-        nom: creditAgricoleContent.nom,
-        source: creditAgricoleSourceJson as FicheSource,
-        content: creditAgricoleContent,
-        audioFallbackFr: (creditAgricoleFr.audio as FicheAudio).resume,
-      },
-    ],
+    serviceQuestion:
+      content.serviceQuestion,
+    serviceDefaut:
+      multiMeta.serviceDefaut,
+    services,
+    seoPaths: buildSeoPaths(
+      id,
+      true,
+    ),
   };
+}
+
+// -----------------------------------------------------------------------------
+// Chargement automatique selon le type de fiche
+// -----------------------------------------------------------------------------
+
+export function loadFiche(
+  id: string,
+  locale: Locale,
+): LoadedFiche {
+  const meta = getMeta(id);
+
+  return meta.multiService
+    ? loadMultiServiceFiche(id, locale)
+    : loadSimpleFiche(id, locale);
+}
+
+// -----------------------------------------------------------------------------
+// Inventaire utilisé par les futures routes Astro dynamiques
+// -----------------------------------------------------------------------------
+
+export function getStaticFicheEntries(
+  locale: Locale,
+): StaticFicheEntry[] {
+  const entries: StaticFicheEntry[] = [];
+
+  for (const id of getAllFicheIds()) {
+    const meta = getMeta(id);
+
+    const kind =
+      meta.multiService === true
+        ? "multi-service"
+        : "simple";
+
+    const slug = getLocalizedSlug(
+      id,
+      locale,
+      meta.multiService === true,
+    );
+
+    entries.push({
+      id,
+      slug,
+      kind,
+    });
+  }
+
+  return entries;
 }

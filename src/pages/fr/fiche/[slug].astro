@@ -1,0 +1,47 @@
+---
+import FicheContent from "../../../components/fiche/FicheContent.astro";
+import {
+  getStaticFicheEntries,
+  loadFiche,
+} from "../../../lib/loadFiche";
+
+export function getStaticPaths() {
+  return getStaticFicheEntries("fr").map((entry) => ({
+    params: {
+      slug: entry.slug,
+    },
+    props: {
+      id: entry.id,
+    },
+  }));
+}
+
+interface Props {
+  id: string;
+}
+
+const { id } = Astro.props;
+
+const fiche = loadFiche(id, "fr");
+---
+
+{
+  fiche.kind === "simple" ? (
+    <FicheContent
+      locale="fr"
+      content={fiche.content}
+      source={fiche.source}
+      audioFallbackFr={fiche.audioFallbackFr}
+      seoPaths={fiche.seoPaths}
+    />
+  ) : (
+    <FicheContent
+      locale="fr"
+      content={fiche.content}
+      serviceQuestion={fiche.serviceQuestion}
+      serviceDefaut={fiche.serviceDefaut}
+      services={fiche.services}
+      seoPaths={fiche.seoPaths}
+    />
+  )
+}
