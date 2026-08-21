@@ -1,0 +1,20 @@
+{
+  "id": "fiche-019",
+  "actif": null,
+  "recommandable": null,
+  "niveau": "",
+  "theme": "",
+  "sousTheme": "",
+  "intentionPrincipale": "",
+  "intentionSecondaire": null,
+  "actions": [],
+  "blocages": [],
+  "devices": [],
+  "multiService": true,
+  "serviceDefaut": "gmail",
+  "services": [
+    "gmail",
+    "yahoo",
+    "outlook"
+  ]
+}

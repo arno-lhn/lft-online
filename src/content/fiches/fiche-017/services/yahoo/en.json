@@ -1,0 +1,12 @@
+{
+  "nom": "Yahoo",
+  "description": "",
+  "descriptionMediation": "",
+  "ficheSynthetique": {
+    "essentiel": [],
+    "aPrevoir": [],
+    "pointsVigilance": [],
+    "comprendre": []
+  },
+  "audio": {}
+}

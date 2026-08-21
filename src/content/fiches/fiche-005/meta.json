@@ -1,0 +1,14 @@
+{
+  "id": "fiche-005",
+  "actif": null,
+  "recommandable": null,
+  "niveau": "",
+  "theme": "",
+  "sousTheme": "",
+  "intentionPrincipale": "",
+  "intentionSecondaire": null,
+  "actions": [],
+  "blocages": [],
+  "devices": [],
+  "multiService": false
+}
