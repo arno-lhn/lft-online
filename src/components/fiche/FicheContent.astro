@@ -108,6 +108,11 @@ const displayedAudioFallbackFr = isMultiService
         audioResume={displayedContent.audio.resume}
         audioFallbackFr={displayedAudioFallbackFr}
         locale={locale}
+        titreFiche={content.titre}
+        slug={content.slug}
+        serviceId={isMultiService ? activeService!.id : undefined}
+        serviceNom={isMultiService ? activeService!.nom : undefined}
+        auteur={displayedSource.auteur}
       />
     </div>
   </article>
@@ -163,6 +168,9 @@ const displayedAudioFallbackFr = isMultiService
               audioResume: service.content.audio.resume,
               audioFallbackFr: service.audioFallbackFr,
               locale,
+              serviceId: service.id,
+              serviceNom: service.nom,
+              auteur: service.source.auteur,
             },
           }),
         );

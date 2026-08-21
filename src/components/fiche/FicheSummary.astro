@@ -6,6 +6,11 @@ interface Props {
   audioResume?: string;
   audioFallbackFr?: string;
   locale: Locale;
+  titreFiche: string;
+  slug: string;
+  serviceId?: string;
+  serviceNom?: string;
+  auteur?: string;
 }
 
 const {
@@ -13,6 +18,11 @@ const {
   audioResume,
   audioFallbackFr,
   locale,
+  titreFiche,
+  slug,
+  serviceId,
+  serviceNom,
+  auteur,
 } = Astro.props;
 const selectedAudio = audioResume || audioFallbackFr;
 ---
@@ -21,6 +31,11 @@ const selectedAudio = audioResume || audioFallbackFr;
   class="fiche__summary"
   aria-labelledby="summary-title"
   data-fiche-summary
+  data-pdf-title={titreFiche}
+  data-pdf-slug={slug}
+  data-pdf-service-id={serviceId}
+  data-pdf-service-name={serviceNom}
+  data-pdf-author={auteur}
 >
   <div class="fiche__summary-header">
     <h2 id="summary-title">Ce qu'il faut retenir</h2>
@@ -59,8 +74,7 @@ const selectedAudio = audioResume || audioFallbackFr;
       <button
         class="fiche-action"
         type="button"
-        disabled
-        aria-describedby="pdf-coming"
+        data-pdf-trigger
       >
         <svg
           aria-hidden="true"
@@ -132,28 +146,44 @@ const selectedAudio = audioResume || audioFallbackFr;
 
 <script>
   document.querySelectorAll("[data-fiche-summary]").forEach((summary) => {
-    const audio = summary.querySelector("#fiche-audio");
-    const audioSource = audio?.querySelector("source");
-    const audioTrigger = summary.querySelector("[data-audio-trigger]");
+    const audio = summary.querySelector<HTMLAudioElement>("#fiche-audio");
+    const audioSource =
+      audio?.querySelector<HTMLSourceElement>("source") ?? null;
+    const audioTrigger =
+      summary.querySelector<HTMLButtonElement>("[data-audio-trigger]");
 
-    if (
-      !(audio instanceof HTMLAudioElement) ||
-      !(audioSource instanceof HTMLSourceElement) ||
-      !(audioTrigger instanceof HTMLButtonElement)
-    ) {
+    if (!audio || !audioSource || !audioTrigger) {
       return;
     }
+
+    // Références définitivement typées pour les fonctions imbriquées.
+    const audioElement: HTMLAudioElement = audio;
+    const audioSourceElement: HTMLSourceElement = audioSource;
+    const audioButton: HTMLButtonElement = audioTrigger;
+    const pdfButton =
+      summary.querySelector<HTMLButtonElement>("[data-pdf-trigger]");
+      let pdfTitle = summary.getAttribute("data-pdf-title") ?? "";
+      let pdfSlug = summary.getAttribute("data-pdf-slug") ?? "fiche";
+      let pdfServiceId =
+        summary.getAttribute("data-pdf-service-id") || undefined;
+      let pdfServiceName =
+        summary.getAttribute("data-pdf-service-name") || undefined;
+      let pdfAuthor =
+        summary.getAttribute("data-pdf-author") || undefined;
+      let pdfExporting = false;
 
     const speechLanguage = {
       fr: "fr-FR",
       en: "en-GB",
       it: "it-IT",
     };
+
     const speechSupported =
       "speechSynthesis" in window &&
       "SpeechSynthesisUtterance" in window;
-    let locale = audioTrigger.dataset.audioLocale ?? "fr";
-    let mp3Url = audioSource.getAttribute("src") || undefined;
+
+    let locale = audioButton.dataset.audioLocale ?? "fr";
+    let mp3Url = audioSourceElement.getAttribute("src") || undefined;
     let ficheSynthetique = readDisplayedSummary();
     let speechUtterance: SpeechSynthesisUtterance | undefined;
     let playbackRequested = false;
@@ -184,18 +214,182 @@ const selectedAudio = audioResume || audioFallbackFr;
         .flatMap(([heading, items]) => [heading, ...items])
         .join(". ");
     }
+    async function generatePdf() {
+      if (!pdfButton || pdfExporting) {
+        return;
+      }
 
+      pdfExporting = true;
+      pdfButton.disabled = true;
+      pdfButton.setAttribute("aria-busy", "true");
+
+      const pdfLabel = pdfButton.querySelector("span");
+      const initialLabel =
+        pdfLabel?.textContent ?? "Sauvegarder comme fiche mémo PDF";
+
+      if (pdfLabel) {
+        pdfLabel.textContent = "Création du PDF…";
+      }
+
+      try {
+        const { default: jsPDF } = await import("jspdf");
+
+        const doc = new jsPDF({
+          unit: "mm",
+          format: "a4",
+        });
+
+        const pageWidth = doc.internal.pageSize.getWidth();
+        const pageHeight = doc.internal.pageSize.getHeight();
+
+        const margin = 20;
+        const contentWidth = pageWidth - margin * 2;
+
+        let y = 25;
+
+        function checkPageBreak(neededHeight: number) {
+          if (y + neededHeight > pageHeight - 20) {
+            doc.addPage();
+            y = 20;
+          }
+        }
+
+        // Titre
+        doc.setFont("helvetica", "bold");
+        doc.setFontSize(18);
+
+        const titleLines = doc.splitTextToSize(
+          pdfTitle,
+          contentWidth,
+        );
+
+        doc.text(titleLines, margin, y);
+        y += titleLines.length * 8 + 4;
+
+        // Sous-titre
+        doc.setFont("helvetica", "normal");
+        doc.setFontSize(12);
+        doc.setTextColor(100, 100, 100);
+        doc.text("Fiche mémo — La Formation pour tous", margin, y);
+        y += 7;
+
+        // Service éventuel
+        if (pdfServiceName) {
+          doc.setTextColor(0, 0, 0);
+          doc.setFont("helvetica", "bold");
+          doc.setFontSize(11);
+          doc.text(`Service : ${pdfServiceName}`, margin, y);
+          y += 7;
+        }
+
+        doc.setTextColor(0, 0, 0);
+        y += 3;
+
+        doc.setDrawColor(200, 200, 200);
+        doc.line(margin, y, pageWidth - margin, y);
+        y += 10;
+
+        function drawSection(
+          title: string,
+          items: string[],
+          color: [number, number, number],
+        ) {
+          checkPageBreak(20);
+
+          doc.setFont("helvetica", "bold");
+          doc.setFontSize(13);
+          doc.setTextColor(...color);
+          doc.text(title, margin, y);
+
+          doc.setTextColor(0, 0, 0);
+          y += 8;
+
+          doc.setFont("helvetica", "normal");
+          doc.setFontSize(10);
+
+          for (const item of items) {
+            const lines = doc.splitTextToSize(
+              `•  ${item}`,
+              contentWidth - 5,
+            );
+
+            checkPageBreak(lines.length * 5 + 2);
+
+            doc.text(lines, margin + 3, y);
+            y += lines.length * 5 + 2;
+          }
+
+          y += 6;
+        }
+
+        drawSection(
+          "L'essentiel",
+          ficheSynthetique.essentiel,
+          [30, 100, 60],
+        );
+
+        drawSection(
+          "À prévoir",
+          ficheSynthetique.aPrevoir,
+          [180, 120, 20],
+        );
+
+        drawSection(
+          "Points de vigilance",
+          ficheSynthetique.pointsVigilance,
+          [200, 50, 50],
+        );
+
+        drawSection(
+          "À comprendre",
+          ficheSynthetique.comprendre,
+          [100, 100, 100],
+        );
+
+        if (pdfAuthor) {
+          checkPageBreak(15);
+
+          doc.setDrawColor(220, 220, 220);
+          doc.line(margin, y, pageWidth - margin, y);
+          y += 7;
+
+          doc.setFont("helvetica", "normal");
+          doc.setFontSize(9);
+          doc.setTextColor(100, 100, 100);
+          doc.text(`Vidéo par ${pdfAuthor}`, margin, y);
+        }
+
+        const filename = pdfServiceId
+          ? `${pdfSlug}-${pdfServiceId}.pdf`
+          : `${pdfSlug}.pdf`;
+
+        doc.save(filename);
+      } catch (error) {
+        console.error("Impossible de générer le PDF.", error);
+      } finally {
+        pdfExporting = false;
+        pdfButton.disabled = false;
+        pdfButton.removeAttribute("aria-busy");
+
+        if (pdfLabel) {
+          pdfLabel.textContent = initialLabel;
+        }
+      }
+    }
     const resetAudioLabel = () => {
-      audioTrigger.querySelector("span")!.textContent =
-        "Écouter l'explication";
+      const label = audioButton.querySelector("span");
+
+      if (label) {
+        label.textContent = "Écouter l'explication";
+      }
     };
 
     function stopPlayback() {
       playbackRequested = false;
-      audio.pause();
+      audioElement.pause();
 
-      if (audio.currentTime !== 0) {
-        audio.currentTime = 0;
+      if (audioElement.currentTime !== 0) {
+        audioElement.currentTime = 0;
       }
 
       if (speechSupported) {
@@ -208,9 +402,10 @@ const selectedAudio = audioResume || audioFallbackFr;
 
     function updateControlAvailability() {
       const available = Boolean(mp3Url) || speechSupported;
-      audio.hidden = !mp3Url;
-      audioTrigger.hidden = !available;
-      audioTrigger.disabled = !available;
+
+      audioElement.hidden = !mp3Url;
+      audioButton.hidden = !available;
+      audioButton.disabled = !available;
     }
 
     function startSpeech() {
@@ -222,8 +417,10 @@ const selectedAudio = audioResume || audioFallbackFr;
       window.speechSynthesis.cancel();
 
       const utterance = new SpeechSynthesisUtterance(buildSpeechText());
-      utterance.lang = speechLanguage[locale as keyof typeof speechLanguage]
-        ?? "fr-FR";
+
+      utterance.lang =
+        speechLanguage[locale as keyof typeof speechLanguage] ?? "fr-FR";
+
       utterance.addEventListener("end", () => {
         if (speechUtterance === utterance) {
           playbackRequested = false;
@@ -231,6 +428,7 @@ const selectedAudio = audioResume || audioFallbackFr;
           resetAudioLabel();
         }
       });
+
       utterance.addEventListener("error", () => {
         if (speechUtterance === utterance) {
           playbackRequested = false;
@@ -241,15 +439,22 @@ const selectedAudio = audioResume || audioFallbackFr;
 
       speechUtterance = utterance;
       playbackRequested = true;
-      audioTrigger.querySelector("span")!.textContent = "Mettre en pause";
+
+      const label = audioButton.querySelector("span");
+
+      if (label) {
+        label.textContent = "Mettre en pause";
+      }
+
       window.speechSynthesis.speak(utterance);
     }
 
     function useSpeechFallback(startImmediately: boolean) {
-      audio.pause();
-      audioSource.removeAttribute("src");
+      audioElement.pause();
+      audioSourceElement.removeAttribute("src");
       mp3Url = undefined;
-      audio.load();
+      audioElement.load();
+
       updateControlAvailability();
 
       if (startImmediately) {
@@ -259,7 +464,7 @@ const selectedAudio = audioResume || audioFallbackFr;
       }
     }
 
-    audioTrigger.addEventListener("click", async () => {
+    audioButton.addEventListener("click", async () => {
       if (playbackRequested) {
         stopPlayback();
         return;
@@ -274,15 +479,18 @@ const selectedAudio = audioResume || audioFallbackFr;
       }
 
       try {
-        await audio.play();
+        await audioElement.play();
 
         if (requestedVersion !== strategyVersion) {
-          audio.pause();
+          audioElement.pause();
           return;
         }
 
-        audioTrigger.querySelector("span")!.textContent =
-          "Mettre en pause";
+        const label = audioButton.querySelector("span");
+
+        if (label) {
+          label.textContent = "Mettre en pause";
+        }
       } catch {
         if (requestedVersion !== strategyVersion) {
           return;
@@ -292,19 +500,22 @@ const selectedAudio = audioResume || audioFallbackFr;
       }
     });
 
-    audio.addEventListener("ended", () => {
+    audioElement.addEventListener("ended", () => {
       playbackRequested = false;
       resetAudioLabel();
     });
 
-    audio.addEventListener("error", () => {
+    audioElement.addEventListener("error", () => {
       if (!mp3Url) {
         return;
       }
 
       const expectedUrl = new URL(mp3Url, document.baseURI).href;
 
-      if (audio.currentSrc && audio.currentSrc !== expectedUrl) {
+      if (
+        audioElement.currentSrc &&
+        audioElement.currentSrc !== expectedUrl
+      ) {
         return;
       }
 
@@ -322,15 +533,23 @@ const selectedAudio = audioResume || audioFallbackFr;
         audioResume,
         audioFallbackFr,
         locale: nextLocale,
+        serviceId,
+        serviceNom,
+        auteur,
       } = event.detail;
 
       strategyVersion += 1;
       stopPlayback();
 
       for (const [key, items] of Object.entries(nextSummary)) {
-        const list = summary.querySelector(`[data-summary-list="${key}"]`);
+        const list = summary.querySelector(
+          `[data-summary-list="${key}"]`,
+        );
 
-        if (!(list instanceof HTMLUListElement) || !Array.isArray(items)) {
+        if (
+          !(list instanceof HTMLUListElement) ||
+          !Array.isArray(items)
+        ) {
           continue;
         }
 
@@ -344,24 +563,39 @@ const selectedAudio = audioResume || audioFallbackFr;
       }
 
       ficheSynthetique = nextSummary;
+      pdfServiceId =
+        typeof serviceId === "string" ? serviceId : undefined;
+
+      pdfServiceName =
+        typeof serviceNom === "string" ? serviceNom : undefined;
+
+      pdfAuthor =
+        typeof auteur === "string" ? auteur : undefined;
+
       locale = typeof nextLocale === "string" ? nextLocale : "fr";
-      audioTrigger.dataset.audioLocale = locale;
+      audioButton.dataset.audioLocale = locale;
+
       mp3Url =
         (typeof audioResume === "string" && audioResume) ||
         (typeof audioFallbackFr === "string" && audioFallbackFr) ||
         undefined;
 
       if (mp3Url) {
-        audioSource.src = mp3Url;
+        audioSourceElement.src = mp3Url;
       } else {
-        audioSource.removeAttribute("src");
+        audioSourceElement.removeAttribute("src");
       }
 
-      audio.load();
+      audioElement.load();
       updateControlAvailability();
     });
 
+    pdfButton?.addEventListener("click", () => {
+      void generatePdf();
+    });
+
     window.addEventListener("pagehide", stopPlayback, { once: true });
+
     updateControlAvailability();
   });
 </script>

@@ -1,5 +1,6 @@
 ---
 import FicheContent from "../components/fiche/FicheContent.astro";
+import type { FicheSource } from "../types/fiche";
 
 import source from "../content/fiches/fiche-001/source.json";
 import fr from "../content/fiches/fiche-001/fr.json";
@@ -8,5 +9,5 @@ import fr from "../content/fiches/fiche-001/fr.json";
 <FicheContent
   locale="fr"
   content={fr}
-  source={source}
+  source={source as FicheSource}
 />
