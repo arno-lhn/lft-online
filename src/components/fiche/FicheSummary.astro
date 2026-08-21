@@ -1,0 +1,236 @@
+---
+import type { FicheSynthetique } from "../../types/fiche";
+
+interface Props {
+  ficheSynthetique: FicheSynthetique;
+  audioResume?: string;
+}
+
+const { ficheSynthetique, audioResume } = Astro.props;
+---
+
+<section class="fiche__summary" aria-labelledby="summary-title">
+  <div class="fiche__summary-header">
+    <h2 id="summary-title">Ce qu'il faut retenir</h2>
+
+    <div class="fiche__actions">
+      {
+        audioResume && (
+          <audio id="fiche-audio" preload="none">
+            <source src={audioResume} type="audio/mpeg" />
+          </audio>
+        )
+      }
+
+      {
+        audioResume && (
+          <button
+            class="fiche-action"
+            type="button"
+            data-audio-trigger
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M11 5 6 9H3v6h3l5 4z" />
+              <path d="M15 9a4 4 0 0 1 0 6" />
+              <path d="M18 6a8 8 0 0 1 0 12" />
+            </svg>
+
+            <span>Écouter l'explication</span>
+          </button>
+        )
+      }
+
+      <button
+        class="fiche-action"
+        type="button"
+        disabled
+        aria-describedby="pdf-coming"
+      >
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="18"
+          height="18"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 3v12" />
+          <path d="m7 10 5 5 5-5" />
+          <path d="M5 21h14" />
+        </svg>
+
+        <span>Sauvegarder comme fiche mémo PDF</span>
+      </button>
+
+      <span id="pdf-coming" class="sr-only">
+        Fonction bientôt disponible
+      </span>
+    </div>
+  </div>
+
+  <div class="fiche__summary-content">
+    <section>
+      <h3>L'essentiel</h3>
+
+      <ul>
+        {ficheSynthetique.essentiel.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h3>À prévoir</h3>
+
+      <ul>
+        {ficheSynthetique.aPrevoir.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h3>Points de vigilance</h3>
+
+      <ul>
+        {ficheSynthetique.pointsVigilance.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h3>À comprendre</h3>
+
+      <ul>
+        {ficheSynthetique.comprendre.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</section>
+
+<script>
+  const audio = document.querySelector("#fiche-audio");
+  const audioTrigger = document.querySelector("[data-audio-trigger]");
+
+  if (
+    audio instanceof HTMLAudioElement &&
+    audioTrigger instanceof HTMLButtonElement
+  ) {
+    audioTrigger.addEventListener("click", () => {
+      if (audio.paused) {
+        void audio.play();
+        audioTrigger.querySelector("span")!.textContent =
+          "Mettre en pause";
+      } else {
+        audio.pause();
+        audioTrigger.querySelector("span")!.textContent =
+          "Écouter l'explication";
+      }
+    });
+
+    audio.addEventListener("ended", () => {
+      audioTrigger.querySelector("span")!.textContent =
+        "Écouter l'explication";
+    });
+  }
+</script>
+
+<style>
+  .fiche__summary-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--lft-space-3);
+    margin-bottom: var(--lft-space-6);
+  }
+
+  .fiche__summary-header h2 {
+    margin: 0;
+    font-family: var(--lft-font-serif);
+    font-size: 1.5rem;
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .fiche__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lft-space-2);
+  }
+
+  .fiche-action {
+    height: 2.25rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--lft-space-2);
+    padding-inline: var(--lft-space-3);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    color: var(--lft-color-heading);
+    font-size: var(--lft-font-size-meta);
+    font-weight: var(--lft-font-weight-medium);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .fiche-action:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+
+  .fiche__summary-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-6);
+  }
+
+  .fiche__summary-content section {
+    max-width: var(--lft-reading-width);
+  }
+
+  .fiche__summary-content h3 {
+    margin-bottom: var(--lft-space-3);
+    font-size: var(--lft-font-size-body);
+  }
+
+  .fiche__summary-content ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-2);
+    padding-left: 1.25rem;
+  }
+
+  .fiche__summary-content li {
+    line-height: var(--lft-line-height-body);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>

@@ -1,0 +1,34 @@
+---
+import "../styles/global.css";
+import AppNavbar from "../components/AppNavbar.astro";
+
+interface Props {
+  title?: string;
+  lang?: string;
+}
+
+const {
+  title = "La Formation pour tous",
+  lang = "fr",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta
+      name="description"
+      content="Des ressources simples pour agir dans le numérique."
+    />
+    <title>{title}</title>
+  </head>
+
+  <body>
+    <AppNavbar lang={lang} />
+    <main id="main-content">
+      <slot />
+    </main>
+  </body>
+</html>

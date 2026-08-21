@@ -1,11 +1,32 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import AppLayout from "../layouts/AppLayout.astro";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<AppLayout title="LFT-Online — Socle Astro">
+  <section class="lft-section">
+    <div class="lft-container lft-container--narrow lft-stack">
+      <h1 class="lft-heading-editorial" >Des ressources simples pour agir dans le numérique</h1>
+
+      <p>
+        Socle Astro de La Formation pour tous.
+      </p>
+
+      <div class="lft-card lft-stack">
+        <h2>Design system initial</h2>
+
+        <p>
+          Cette page vérifie les couleurs, la typographie, les espacements,
+          les bordures et le comportement responsive du nouveau socle.
+        </p>
+
+        <a href="#test-focus">
+          Tester le focus clavier
+        </a>
+      </div>
+
+      <button id="test-focus" type="button">
+        Bouton de test
+      </button>
+    </div>
+  </section>
+</AppLayout>

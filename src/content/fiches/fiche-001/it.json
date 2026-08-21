@@ -1,0 +1,29 @@
+{
+  "slug": "creare-un-account-ameli",
+  "titre": "Creare un account Ameli",
+  "description": "Creare il proprio account Ameli per accedere ai servizi sanitari francesi online.",
+  "descriptionMediation": "Il tutorial guida passo dopo passo nella creazione di un account Ameli online. Spiega come compilare il modulo di iscrizione, confermare la propria identità con la carte Vitale, fornire le coordinate bancarie e creare una password sicura.",
+  "tags": [],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Vai su assure.ameli.fr",
+      "Inserisci il tuo numero di previdenza sociale",
+      "Riceverai un codice per posta",
+      "Crea la tua password al primo accesso"
+    ],
+    "aPrevoir": [
+      "Carte Vitale a portata di mano",
+      "Un indirizzo email che consulti regolarmente",
+      "Un posto dove annotare la password"
+    ],
+    "pointsVigilance": [
+      "Il codice arriva per posta, non per email",
+      "Non confondere il numero di previdenza sociale con la carte Vitale"
+    ],
+    "comprendre": [
+      "Ameli = sito dell'Assurance Maladie (sistema sanitario pubblico francese)",
+      "Identificativo = ciò che permette di accedere"
+    ]
+  },
+  "audio": {}
+}

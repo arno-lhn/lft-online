@@ -1,0 +1,87 @@
+---
+interface Props {
+  sourceLabel?: string;
+  sourceName?: string;
+  sourceUrl?: string;
+}
+
+const {
+  sourceLabel,
+  sourceName,
+  sourceUrl,
+} = Astro.props;
+
+const hasSource = sourceLabel && sourceName;
+---
+
+<footer class="app-footer">
+  <div class="app-footer__inner">
+    {
+      hasSource && (
+        <p class="app-footer__source">
+          {sourceLabel}{" "}
+
+          {
+            sourceUrl ? (
+              <a
+                href={sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {sourceName}
+              </a>
+            ) : (
+              <span>{sourceName}</span>
+            )
+          }
+        </p>
+      )
+    }
+  </div>
+</footer>
+
+<style>
+  .app-footer {
+    margin-top: auto;
+    background: var(--lft-color-navy);
+    color: var(--lft-color-white);
+  }
+
+  .app-footer__inner {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-mobile))),
+      var(--lft-app-width)
+    );
+    min-height: 5rem;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+  }
+
+  .app-footer__source {
+    font-size: var(--lft-font-size-meta);
+  }
+
+  .app-footer__source a {
+    color: inherit;
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  @media (min-width: 48rem) {
+    .app-footer__inner {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-tablet))),
+        var(--lft-app-width)
+      );
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .app-footer__inner {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-desktop))),
+        var(--lft-app-width)
+      );
+    }
+  }
+</style>

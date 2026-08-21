@@ -1,0 +1,126 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+import ThemeCard from "../components/directory/ThemeCard.astro";
+import { themes } from "../data/themes";
+---
+
+<AppLayout title="Explorer par thèmes — LFT" lang="fr">
+  <section class="directory">
+    <div class="lft-container">
+      <header class="directory__header">
+        <h1>Explorer par thèmes</h1>
+        <p>Parcourez nos 32 fiches pédagogiques organisées par catégories</p>
+      </header>
+
+        <div class="directory__intro">
+            <div class="directory__intro-icon" aria-hidden="true">
+                <svg
+                    viewBox="0 0 24 24"
+                    width="28"
+                    height="28"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <rect x="3" y="4" width="18" height="12" rx="2" />
+                    <path d="M8 20h8" />
+                    <path d="M12 16v4" />
+                </svg>
+            </div>
+
+            <div>
+                <h2>Le numérique au quotidien</h2>
+                <p>
+                    Toutes les démarches principales du quotidien nécessitent d'utiliser
+                    les outils numériques. Retrouvez ci-dessous les tutoriels, conseils
+                    et ressources utiles pour avancer plus simplement.
+                </p>
+            </div>
+        </div>
+
+        <div class="directory__grid">
+          {
+              themes.map((theme) => (
+              <ThemeCard
+                  id={theme.id}
+                  title={theme.title}
+                  count={theme.count}
+                  href={theme.href}
+              />
+              ))
+          }
+        </div>
+    </div>
+  </section>
+</AppLayout>
+
+<style>
+  .directory {
+    padding-block: var(--lft-space-7) var(--lft-space-8);
+  }
+
+  .directory__header {
+    max-width: var(--lft-reading-width);
+    margin-inline: auto;
+    margin-bottom: var(--lft-space-7);
+    text-align: center;
+  }
+
+  .directory__header h1 {
+    margin-bottom: var(--lft-space-3);
+  }
+
+  .directory__header p {
+    color: var(--lft-color-text-muted);
+  }
+
+  .directory__intro {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--lft-space-4);
+    align-items: start;
+    margin-bottom: var(--lft-space-5);
+  }
+
+  .directory-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface-soft);
+    color: var(--lft-color-primary);
+    font-size: var(--lft-font-size-body-large);
+  }
+
+  .directory__intro h2 {
+    margin-bottom: var(--lft-space-1);
+  }
+
+  .directory__intro p {
+    max-width: 80ch;
+    color: var(--lft-color-text);
+  }
+
+  .directory__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-3);
+  }
+
+  @media (min-width: 48rem) {
+    .directory__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .directory__grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+</style>

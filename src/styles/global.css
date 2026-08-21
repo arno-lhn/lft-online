@@ -1,0 +1,168 @@
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--lft-font-sans);
+  color: var(--lft-color-text);
+  background: var(--lft-color-background);
+  line-height: var(--lft-line-height-body);
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--lft-color-background);
+  color: var(--lft-color-text);
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a,
+input,
+textarea,
+select,
+summary {
+  outline-offset: var(--lft-focus-offset);
+}
+
+:focus-visible {
+  outline: 3px solid var(--lft-focus-color);
+  outline-offset: var(--lft-focus-offset);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--lft-color-heading);
+  line-height: var(--lft-line-height-heading);
+  font-weight: var(--lft-font-weight-semibold);
+}
+
+h1 {
+  font-size: var(--lft-font-size-h1);
+}
+
+h2 {
+  font-size: var(--lft-font-size-h2);
+}
+
+h3 {
+  font-size: var(--lft-font-size-h3);
+}
+
+.lft-heading-editorial {
+  font-family: var(--lft-font-serif);
+  font-weight: var(--lft-font-weight-bold);
+}
+
+p {
+  margin: 0;
+  font-size: var(--lft-font-size-body);
+  line-height: var(--lft-line-height-body);
+}
+
+a {
+  color: var(--lft-color-primary);
+}
+
+ul,
+ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.lft-container {
+  width: min(
+    calc(100% - (2 * var(--lft-page-padding-mobile))),
+    var(--lft-app-width)
+  );
+  margin-inline: auto;
+}
+
+.lft-container--narrow {
+  max-width: var(--lft-narrow-width);
+}
+
+.lft-reading {
+  max-width: var(--lft-reading-width);
+}
+
+.lft-section {
+  padding-block: var(--lft-space-7);
+}
+
+.lft-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lft-space-4);
+}
+
+.lft-cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--lft-space-3);
+}
+
+.lft-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--lft-space-4);
+}
+
+.lft-card {
+  padding: var(--lft-space-5);
+  background: var(--lft-color-surface);
+  border: 1px solid var(--lft-color-border);
+  border-radius: var(--lft-radius-lg);
+}
+
+@media (min-width: 48rem) {
+  .lft-container {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-tablet))),
+      var(--lft-app-width)
+    );
+  }
+
+  .lft-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .lft-container {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-desktop))),
+      var(--lft-app-width)
+    );
+  }
+
+  .lft-grid--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

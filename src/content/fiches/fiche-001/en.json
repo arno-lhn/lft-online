@@ -1,0 +1,29 @@
+{
+  "slug": "create-an-ameli-account",
+  "titre": "Create an Ameli account",
+  "description": "Create your Ameli account to access French health services online.",
+  "descriptionMediation": "This tutorial walks you step by step through creating an Ameli account online. It explains how to fill in the registration form, verify your identity with your carte Vitale, provide your bank details and create a secure password.",
+  "tags": [],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Go to assure.ameli.fr",
+      "Enter your French social security number",
+      "You will receive a code by post",
+      "Create your password on first sign-in"
+    ],
+    "aPrevoir": [
+      "Carte Vitale within reach",
+      "An email address you actually check",
+      "Somewhere to write down your password"
+    ],
+    "pointsVigilance": [
+      "The code arrives by post, not by email",
+      "Do not confuse your social security number with your carte Vitale"
+    ],
+    "comprendre": [
+      "Ameli = the French national health insurance website (Assurance Maladie)",
+      "Identifier = what you use to sign in"
+    ]
+  },
+  "audio": {}
+}

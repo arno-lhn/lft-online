@@ -1,0 +1,79 @@
+---
+interface Service {
+  id: string;
+  label: string;
+}
+
+interface Props {
+  question: string;
+  services: Service[];
+  selected: string;
+}
+
+const {
+  question,
+  services,
+  selected,
+} = Astro.props;
+---
+
+<fieldset class="service-selector" data-service-selector>
+  <legend>{question}</legend>
+
+  <div class="service-selector__options">
+    {
+      services.map((service) => (
+        <label
+          class="service-selector__option"
+          data-service-option={service.id}
+        >
+          <input
+            type="radio"
+            name="service"
+            value={service.id}
+            checked={service.id === selected}
+          />
+
+          <span>{service.label}</span>
+        </label>
+      ))
+    }
+  </div>
+</fieldset>
+
+<style>
+  .service-selector {
+    margin: 0 0 var(--lft-space-6);
+    padding: 0;
+    border: 0;
+  }
+
+  .service-selector legend {
+    margin-bottom: var(--lft-space-3);
+    color: var(--lft-color-heading);
+    font-size: var(--lft-font-size-body);
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .service-selector__options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lft-space-3);
+  }
+
+  .service-selector__option {
+    min-height: var(--lft-control-min-height);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--lft-space-2);
+    padding-inline: var(--lft-space-4);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    cursor: pointer;
+  }
+
+  .service-selector__option:has(input:checked) {
+    border-color: var(--lft-color-primary);
+  }
+</style>

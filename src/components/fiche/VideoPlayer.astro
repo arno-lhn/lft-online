@@ -1,0 +1,171 @@
+---
+import fallbackThumbnail from "../../assets/video-fallback.jpg";
+
+interface Props {
+  videoId: string;
+  title: string;
+  locale?: string;
+}
+
+const {
+  videoId,
+  title,
+  locale = "fr",
+} = Astro.props;
+
+const thumbnail = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+
+const embedUrl =
+  `https://www.youtube-nocookie.com/embed/${videoId}` +
+  `?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=${locale}`;
+---
+
+<div
+  class="video-player"
+  data-video-player
+  data-embed-url={embedUrl}
+>
+  <button
+    class="video-player__facade"
+    type="button"
+    aria-label={`Lire la vidéo : ${title}`}
+    data-video-trigger
+  >
+    <img
+     class="video-player__thumbnail"
+     src={thumbnail}
+     data-fallback-src={fallbackThumbnail.src}
+     alt=""
+     loading="eager"
+    />
+
+    <span class="video-player__overlay" aria-hidden="true">
+      <span class="video-player__play">
+        <svg
+          viewBox="0 0 24 24"
+          width="32"
+          height="32"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m8 5 11 7-11 7z" />
+        </svg>
+      </span>
+    </span>
+  </button>
+</div>
+
+<script>
+  document.querySelectorAll(".video-player__thumbnail").forEach((image) => {
+    if (!(image instanceof HTMLImageElement)) {
+      return;
+    }
+
+    image.addEventListener(
+      "error",
+      () => {
+        const fallback = image.dataset.fallbackSrc;
+
+        if (!fallback) {
+          return;
+        }
+
+        image.src = fallback;
+      },
+      { once: true },
+    );
+  });
+
+  document.querySelectorAll("[data-video-player]").forEach((player) => {
+    const trigger = player.querySelector("[data-video-trigger]");
+
+    if (!(trigger instanceof HTMLButtonElement)) {
+      return;
+    }
+
+    trigger.addEventListener(
+      "click",
+      () => {
+        const embedUrl = player.getAttribute("data-embed-url");
+
+        if (!embedUrl) {
+          return;
+        }
+
+        const iframe = document.createElement("iframe");
+
+        iframe.src = embedUrl;
+        iframe.title =
+          trigger.getAttribute("aria-label") ?? "Tutoriel vidéo";
+        iframe.allow =
+          "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+        iframe.allowFullscreen = true;
+
+        player.replaceChildren(iframe);
+      },
+      { once: true },
+    );
+  });
+</script>
+
+<style>
+  .video-player {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface-soft);
+  }
+
+  .video-player__facade {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .video-player__thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .video-player__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(15 23 42 / 18%);
+  }
+
+  .video-player__play {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    background: var(--lft-color-primary);
+    color: var(--lft-color-white);
+  }
+
+  .video-player :global(iframe) {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  @media (max-width: 40rem) {
+    .video-player__play {
+      width: 4rem;
+      height: 4rem;
+    }
+  }
+</style>

@@ -1,0 +1,23 @@
+{
+  "id": "fiche-001",
+  "actif": true,
+  "recommandable": true,
+  "multiService": false,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "sante",
+  "intentionPrincipale": "sante",
+  "intentionSecondaire": "demarches_administratives",
+  "actions": [
+    "creer_compte"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
+  "dateAjout": "2024-01-15"
+}
