@@ -1,0 +1,86 @@
+---
+import AppLayout from "../../layouts/AppLayout.astro";
+import AppFooter from "../AppFooter.astro";
+import FicheSummary from "./FicheSummary.astro";
+import VideoPlayer from "./VideoPlayer.astro";
+
+import type { FicheLocale, FicheSource, Locale } from "../../types/fiche";
+
+interface Props {
+  locale: Locale;
+  content: FicheLocale;
+  source: FicheSource;
+}
+
+const { locale, content, source } = Astro.props;
+---
+
+<AppLayout title={`${content.titre} — La Formation pour tous`} lang={locale}>
+  <article class="fiche">
+    <div class="lft-container lft-container--narrow">
+      <h1>{content.titre}</h1>
+
+      <div class="fiche__video">
+        <VideoPlayer
+          videoId={source.videoId}
+          title={content.titre}
+          locale={locale}
+        />
+
+        <p class="fiche__caption">
+          Les sous-titres sont activés automatiquement si la vidéo en propose.
+        </p>
+      </div>
+
+      <p class="fiche__description">
+        {content.description}
+      </p>
+
+      <hr class="fiche__separator" />
+
+      <FicheSummary
+        ficheSynthetique={content.ficheSynthetique}
+        audioResume={content.audio.resume}
+      />
+    </div>
+  </article>
+
+  <AppFooter
+    sourceLabel="Vidéo par"
+    sourceName={source.auteur}
+    sourceUrl={source.auteurUrl}
+  />
+</AppLayout>
+
+<style>
+  .fiche {
+    padding-block: var(--lft-space-7) var(--lft-space-8);
+  }
+
+  .fiche h1 {
+    margin-bottom: var(--lft-space-5);
+  }
+
+  .fiche__video {
+    margin-bottom: var(--lft-space-5);
+  }
+
+  .fiche__caption {
+    margin-top: var(--lft-space-2);
+    color: var(--lft-color-text-muted);
+    font-size: var(--lft-font-size-meta);
+  }
+
+  .fiche__description {
+    max-width: var(--lft-reading-width);
+    margin-top: var(--lft-space-4);
+    font-size: var(--lft-font-size-body);
+    line-height: var(--lft-line-height-body);
+  }
+
+  .fiche__separator {
+    margin-block: var(--lft-space-7);
+    border: 0;
+    border-top: 1px solid var(--lft-color-border);
+  }
+</style>

@@ -1,80 +1,12 @@
 ---
-import AppLayout from "../layouts/AppLayout.astro";
-import AppFooter from "../components/AppFooter.astro";
-import VideoPlayer from "../components/fiche/VideoPlayer.astro";
-import FicheSummary from "../components/fiche/FicheSummary.astro";
+import FicheContent from "../components/fiche/FicheContent.astro";
 
 import source from "../content/fiches/fiche-001/source.json";
 import fr from "../content/fiches/fiche-001/fr.json";
 ---
 
-<AppLayout title={`${fr.titre} — La Formation pour tous`} lang="fr">
-  <article class="fiche">
-    <div class="lft-container lft-container--narrow">
-      <h1>{fr.titre}</h1>
-
-      <div class="fiche__video">
-        <VideoPlayer
-          videoId={source.videoId}
-          title={fr.titre}
-          locale="fr"
-        />
-
-        <p class="fiche__caption">
-          Les sous-titres sont activés automatiquement si la vidéo en propose.
-        </p>
-      </div>
-
-      <p class="fiche__description">
-        {fr.description}
-      </p>
-
-      <hr class="fiche__separator" />
-
-      <FicheSummary
-        ficheSynthetique={fr.ficheSynthetique}
-        audioResume={fr.audio.resume}
-      />
-    </div>
-  </article>
-
-  <AppFooter
-    sourceLabel="Vidéo par"
-    sourceName={source.auteur}
-    sourceUrl={source.auteurUrl}
-  />
-</AppLayout>
-
-<style>
-  .fiche {
-    padding-block: var(--lft-space-7) var(--lft-space-8);
-  }
-
-  .fiche h1 {
-    margin-bottom: var(--lft-space-5);
-  }
-
-  .fiche__video {
-    margin-bottom: var(--lft-space-5);
-  }
-
-  .fiche__caption {
-    margin-top: var(--lft-space-2);
-    color: var(--lft-color-text-muted);
-    font-size: var(--lft-font-size-meta);
-  }
-
-  .fiche__description {
-    max-width: var(--lft-reading-width);
-    margin-top: var(--lft-space-4);
-    font-size: var(--lft-font-size-body);
-    line-height: var(--lft-line-height-body);
-  }
-
-  .fiche__separator {
-    margin-block: var(--lft-space-7);
-    border: 0;
-    border-top: 1px solid var(--lft-color-border);
-  }
-
-</style>
+<FicheContent
+  locale="fr"
+  content={fr}
+  source={source}
+/>
