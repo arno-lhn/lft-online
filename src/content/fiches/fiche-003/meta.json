@@ -1,14 +1,22 @@
 {
   "id": "fiche-003",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "sante",
+  "intentionPrincipale": "sante",
+  "intentionSecondaire": "demarches_administratives",
+  "actions": [
+    "telecharger"
+  ],
+  "blocages": [
+    "document",
+    "ne_sait_pas_commencer"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
   "multiService": false
 }

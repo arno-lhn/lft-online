@@ -1,9 +1,13 @@
 {
   "slug": "sbloccare-il-telefono-con-un-codice-puk",
-  "titre": "",
+  "titre": "Sbloccare il telefono con un codice PUK",
   "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "tags": [
+    "smartphone",
+    "code-puk",
+    "carte-sim",
+    "deblocage"
+  ],
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

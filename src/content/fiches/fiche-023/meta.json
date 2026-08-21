@@ -1,14 +1,21 @@
 {
   "id": "fiche-023",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "smartphone",
+  "intentionPrincipale": "vie_quotidienne",
   "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "actions": [
+    "configurer"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "mobile"
+  ],
   "multiService": false
 }

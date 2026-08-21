@@ -1,14 +1,36 @@
 {
   "slug": "sauvegarder-ses-donnees-sur-un-disque-externe",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Sauvegarder ses données sur un disque externe",
+  "description": "Copier ses documents importants sur un disque dur externe ou une clé USB.",
+  "tags": [
+    "ordinateur",
+    "sauvegarde",
+    "disque-externe",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Brancher le disque externe ou la clé USB à l’ordinateur.",
+      "Ouvrir l’explorateur de fichiers et repérer le disque externe.",
+      "Créer un dossier de sauvegarde sur ce disque.",
+      "Sélectionner ses documents importants et les copier dans ce dossier.",
+      "Vérifier que les fichiers sont bien copiés sur le disque externe."
+    ],
+    "aPrevoir": [
+      "Un disque externe ou une clé USB avec assez de place.",
+      "Une liste des dossiers ou fichiers importants à sauvegarder.",
+      "Un moment calme pour laisser finir la copie des fichiers."
+    ],
+    "pointsVigilance": [
+      "Ne pas débrancher le disque pendant la copie.",
+      "Toujours éjecter le disque proprement avant de le retirer.",
+      "Vérifier que l’on copie bien vers le disque externe et non l’inverse."
+    ],
+    "comprendre": [
+      "sauvegarde = copie de sécurité de ses fichiers importants",
+      "disque externe = support branché en USB pour stocker des données",
+      "explorateur de fichiers = fenêtre qui affiche les dossiers de l’ordinateur"
+    ]
   },
   "audio": {}
 }

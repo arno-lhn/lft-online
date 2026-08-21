@@ -1,7 +1,8 @@
 {
   "type": "youtube",
-  "url": "",
-  "videoId": "",
-  "auteur": "",
-  "auteurUrl": ""
+  "url": "https://www.youtube.com/watch?v=RYMWvL9OB_0",
+  "videoId": "RYMWvL9OB_0",
+  "auteur": "rené Duranti",
+  "auteurUrl": "https://www.youtube.com/@renéDuranti",
+  "dureeSecondes": 65
 }

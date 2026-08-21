@@ -1,12 +1,29 @@
 {
   "nom": "Yahoo",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Ouvrir Yahoo Mail et se connecter pour consulter ses messages.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir un navigateur ou l’application Yahoo Mail.",
+      "Saisir son adresse Yahoo puis cliquer sur Suivant ou Connexion.",
+      "Entrer son mot de passe et valider.",
+      "Attendre l’affichage de la boîte de réception.",
+      "Cliquer sur un message pour le lire."
+    ],
+    "aPrevoir": [
+      "Son adresse Yahoo complète.",
+      "Son mot de passe Yahoo Mail.",
+      "Une connexion Internet active."
+    ],
+    "pointsVigilance": [
+      "Vérifier que l’on est bien sur la page officielle de Yahoo Mail.",
+      "Ne jamais partager son mot de passe avec quelqu’un.",
+      "Se déconnecter sur un ordinateur partagé."
+    ],
+    "comprendre": [
+      "adresse Yahoo = adresse email qui se termine souvent par @yahoo.com",
+      "mot de passe = code secret pour accéder à sa boîte mail",
+      "boîte de réception = page où s’affichent les nouveaux messages"
+    ]
   },
   "audio": {}
 }

@@ -1,12 +1,29 @@
 {
   "nom": "Gmail",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Ouvrir Gmail et se connecter pour lire ses messages.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir un navigateur ou l’application Gmail.",
+      "Saisir son adresse Gmail puis appuyer sur Suivant.",
+      "Entrer son mot de passe et valider la connexion.",
+      "Attendre l’affichage de la boîte de réception.",
+      "Cliquer sur un message pour le lire."
+    ],
+    "aPrevoir": [
+      "Son adresse Gmail complète.",
+      "Son mot de passe de compte Google.",
+      "Une connexion Internet active."
+    ],
+    "pointsVigilance": [
+      "Vérifier que l’on est bien sur la page officielle de Gmail.",
+      "Ne jamais partager son mot de passe avec quelqu’un.",
+      "Se déconnecter sur un ordinateur partagé."
+    ],
+    "comprendre": [
+      "adresse Gmail = nom suivi de @gmail.com pour recevoir des emails",
+      "mot de passe = code secret pour accéder à son compte",
+      "boîte de réception = endroit où arrivent les nouveaux messages"
+    ]
   },
   "audio": {}
 }

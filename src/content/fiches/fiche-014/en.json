@@ -1,14 +1,36 @@
 {
   "slug": "manage-your-passwords-with-a-vault",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Manage your passwords with a vault",
+  "description": "Use a manager to keep your passwords safe.",
+  "tags": [
+    "mots-de-passe",
+    "gestion-mdp",
+    "cnil",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Install a password manager on your device.",
+      "Create a long master password that is hard to guess.",
+      "Open the vault with the master password.",
+      "Add your login details: website, username and password.",
+      "Let the manager fill in passwords on websites."
+    ],
+    "aPrevoir": [
+      "A sentence that is easy to remember for creating the master password.",
+      "A list of a few websites you use often.",
+      "One master password to memorise."
+    ],
+    "pointsVigilance": [
+      "Never share your master password.",
+      "Do not store the master password clearly written on paper.",
+      "Lock the vault when you leave the computer or phone."
+    ],
+    "comprendre": [
+      "password manager = vault that keeps your codes safe",
+      "master password = only password used to open the vault",
+      "login details = username and password for an account"
+    ]
   },
   "audio": {}
 }

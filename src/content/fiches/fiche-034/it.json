@@ -1,14 +1,36 @@
 {
   "slug": "imparare-a-usare-whatsapp",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Imparare a usare WhatsApp",
+  "description": "Installare WhatsApp, inviare messaggi e fare chiamate con lo smartphone.",
+  "tags": [
+    "whatsapp",
+    "communiquer",
+    "messagerie",
+    "envoyer-recevoir"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Installare WhatsApp dalla boutique di app del telefono.",
+      "Aprire WhatsApp e creare l’account con il numero di telefono.",
+      "Aggiungere o verificare i contatti nell’app.",
+      "Inviare un messaggio e una foto a un contatto.",
+      "Fare una chiamata vocale o video a un contatto."
+    ],
+    "aPrevoir": [
+      "Uno smartphone con connessione Internet.",
+      "Il numero di telefono attivo per ricevere il codice.",
+      "I numeri di telefono delle persone da contattare."
+    ],
+    "pointsVigilance": [
+      "Verificare il contatto giusto prima di inviare un messaggio o una foto.",
+      "Non condividere informazioni sensibili nei gruppi.",
+      "Controllare l’uso dei dati mobili per le videochiamate."
+    ],
+    "comprendre": [
+      "messaggistica istantanea = sistema per scambiare messaggi in diretta",
+      "videochiamata = chiamata in cui si vede la persona sullo schermo",
+      "gruppo WhatsApp = conversazione con più persone nello stesso momento"
+    ]
   },
   "audio": {}
 }

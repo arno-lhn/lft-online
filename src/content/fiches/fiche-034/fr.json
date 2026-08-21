@@ -1,14 +1,36 @@
 {
   "slug": "apprendre-a-utiliser-whatsapp",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Apprendre à utiliser WhatsApp",
+  "description": "Installer WhatsApp, envoyer des messages et passer des appels avec son smartphone.",
+  "tags": [
+    "whatsapp",
+    "communiquer",
+    "messagerie",
+    "envoyer-recevoir"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Installer WhatsApp depuis la boutique d’applications du téléphone.",
+      "Ouvrir WhatsApp et créer son compte avec son numéro de téléphone.",
+      "Ajouter ou vérifier ses contacts dans l’application.",
+      "Envoyer un message et une photo à un contact.",
+      "Passer un appel vocal ou vidéo à un contact."
+    ],
+    "aPrevoir": [
+      "Un smartphone avec connexion Internet.",
+      "Son numéro de téléphone actif pour recevoir le code.",
+      "Les numéros de téléphone des personnes à contacter."
+    ],
+    "pointsVigilance": [
+      "Vérifier le bon contact avant d’envoyer un message ou une photo.",
+      "Ne pas partager d’informations sensibles dans les groupes.",
+      "Surveiller l’usage des données mobiles pour les appels vidéo."
+    ],
+    "comprendre": [
+      "messagerie instantanée = système pour échanger des messages en direct",
+      "appel vidéo = appel où l’on voit la personne en image",
+      "groupe WhatsApp = discussion avec plusieurs personnes en même temps"
+    ]
   },
   "audio": {}
 }

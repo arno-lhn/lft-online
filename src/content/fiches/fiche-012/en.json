@@ -1,14 +1,36 @@
 {
   "slug": "recognise-a-fake-email-phishing",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Recognise a fake email (phishing)",
+  "description": "Spot a fake email to avoid online scams.",
+  "tags": [
+    "phishing",
+    "email-frauduleux",
+    "arnaques",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Check the sender address.",
+      "Read the message without clicking.",
+      "Never give sensitive information.",
+      "Do not open a suspicious link.",
+      "Be careful with messages that sound urgent."
+    ],
+    "aPrevoir": [
+      "Take your time.",
+      "Have access to your email inbox.",
+      "Be able to compare with a usual message."
+    ],
+    "pointsVigilance": [
+      "Strange or different address.",
+      "Request for money or codes.",
+      "Odd or shortened link."
+    ],
+    "comprendre": [
+      "phishing = scam message used to steal information.",
+      "sender = person or service that sends the email.",
+      "suspicious link = web address that does not look normal."
+    ]
   },
   "audio": {}
 }

@@ -1,15 +1,23 @@
 {
   "id": "fiche-016",
-  "actif": null,
+  "actif": false,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "email",
+  "intentionPrincipale": "email_messages",
   "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "actions": [
+    "creer_compte"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
   "multiService": true,
   "serviceDefaut": "gmail",
   "services": [

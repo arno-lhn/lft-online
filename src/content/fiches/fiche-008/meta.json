@@ -1,14 +1,22 @@
 {
   "id": "fiche-008",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "demarches",
+  "intentionPrincipale": "demarches_administratives",
+  "intentionSecondaire": "banque_argent",
+  "actions": [
+    "envoyer",
+    "consulter"
+  ],
+  "blocages": [
+    "peur_erreur",
+    "ne_sait_pas_commencer"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

@@ -1,12 +1,29 @@
 {
   "nom": "Gmail",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Inviare un email con uno o più allegati da Gmail.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire Gmail e cliccare su Nuovo messaggio.",
+      "Inserire l'indirizzo del destinatario e l'oggetto.",
+      "Scrivere qualche parola nel messaggio.",
+      "Cliccare sulla graffetta e scegliere il file.",
+      "Attendere il caricamento, poi cliccare su Invia."
+    ],
+    "aPrevoir": [
+      "Avere il file già salvato sul computer.",
+      "Conoscere l'indirizzo email del destinatario.",
+      "Essere connessi al proprio account Gmail."
+    ],
+    "pointsVigilance": [
+      "Verificare il destinatario giusto prima di inviare.",
+      "Controllare che sia allegato il file corretto.",
+      "Non chiudere la finestra durante il caricamento."
+    ],
+    "comprendre": [
+      "allegato = file aggiunto all'email",
+      "graffetta = pulsante usato per aggiungere un file",
+      "destinatario = persona che riceve l'email"
+    ]
   },
   "audio": {}
 }

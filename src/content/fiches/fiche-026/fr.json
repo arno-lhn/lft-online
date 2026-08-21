@@ -1,9 +1,13 @@
 {
   "slug": "imprimer-un-document-depuis-son-ordinateur",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Imprimer un document depuis son ordinateur",
+  "description": "Imprimer un document à partir de son ordinateur.",
+  "tags": [
+    "ordinateur",
+    "impression",
+    "imprimante",
+    "documents"
+  ],
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

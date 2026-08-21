@@ -1,14 +1,21 @@
 {
   "id": "fiche-006",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "demarches",
+  "intentionPrincipale": "demarches_administratives",
   "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "actions": [
+    "se_connecter"
+  ],
+  "blocages": [
+    "connexion",
+    "ne_fonctionne_plus"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

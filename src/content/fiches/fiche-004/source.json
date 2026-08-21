@@ -1,7 +1,8 @@
 {
   "type": "youtube",
-  "url": "",
-  "videoId": "",
-  "auteur": "",
-  "auteurUrl": ""
+  "url": "https://www.youtube.com/watch?v=9skml_60TgE",
+  "videoId": "9skml_60TgE",
+  "auteur": "Assurance Maladie",
+  "auteurUrl": "https://www.youtube.com/@AssuranceMaladie_ameli",
+  "dureeSecondes": 156
 }

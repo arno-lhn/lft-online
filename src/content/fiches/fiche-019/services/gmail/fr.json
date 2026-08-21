@@ -1,7 +1,6 @@
 {
   "nom": "Gmail",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Télécharger et ouvrir une pièce jointe reçue dans Gmail.",
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

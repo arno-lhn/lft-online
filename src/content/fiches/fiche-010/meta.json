@@ -1,14 +1,21 @@
 {
   "id": "fiche-010",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "demarches",
+  "intentionPrincipale": "demarches_administratives",
+  "intentionSecondaire": "se_deplacer",
+  "actions": [
+    "consulter"
+  ],
+  "blocages": [
+    "document",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

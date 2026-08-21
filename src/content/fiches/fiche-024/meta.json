@@ -1,14 +1,22 @@
 {
   "id": "fiche-024",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "ordinateur",
+  "intentionPrincipale": "vie_quotidienne",
+  "intentionSecondaire": "vie_quotidienne",
+  "actions": [
+    "telecharger",
+    "consulter"
+  ],
+  "blocages": [
+    "document",
+    "ne_sait_pas_commencer"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

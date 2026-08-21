@@ -1,14 +1,36 @@
 {
   "slug": "connettersi-a-una-rete-wi-fi-su-smartphone",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Connettersi a una rete Wi-Fi su smartphone",
+  "description": "Attivare il Wi-Fi e connettersi a una rete con lo smartphone.",
+  "tags": [
+    "smartphone",
+    "wifi",
+    "connexion",
+    "internet"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Attivare il Wi-Fi dalle impostazioni rapide o dalle impostazioni.",
+      "Aprire la lista delle reti Wi-Fi disponibili.",
+      "Scegliere la rete a cui connettersi.",
+      "Inserire la password del Wi-Fi se richiesta.",
+      "Verificare che lo stato della rete indichi Connesso."
+    ],
+    "aPrevoir": [
+      "Il nome della rete Wi-Fi da usare.",
+      "La password del Wi-Fi.",
+      "Batteria sufficiente per completare la connessione."
+    ],
+    "pointsVigilance": [
+      "Verificare di connettersi alla rete Wi-Fi corretta.",
+      "Non condividere la password del Wi-Fi con persone sconosciute.",
+      "Fare attenzione alle reti Wi-Fi pubbliche non protette per le operazioni sensibili."
+    ],
+    "comprendre": [
+      "Wi-Fi = connessione senza fili per accedere a Internet",
+      "rete Wi-Fi = nome della box o del punto di accesso disponibile",
+      "password Wi-Fi = codice segreto che permette di usare la rete"
+    ]
   },
   "audio": {}
 }

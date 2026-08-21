@@ -1,9 +1,13 @@
 {
   "slug": "unlock-your-phone-with-a-puk-code",
-  "titre": "",
+  "titre": "Unlock your phone with a PUK code",
   "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "tags": [
+    "smartphone",
+    "code-puk",
+    "carte-sim",
+    "deblocage"
+  ],
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

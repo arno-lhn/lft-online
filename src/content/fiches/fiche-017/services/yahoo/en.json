@@ -1,12 +1,29 @@
 {
   "nom": "Yahoo",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Open Yahoo Mail and log in to check your messages.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Open a browser or the Yahoo Mail app.",
+      "Enter your Yahoo address, then click Next or Sign in.",
+      "Enter your password and confirm.",
+      "Wait for the inbox to appear.",
+      "Click a message to read it."
+    ],
+    "aPrevoir": [
+      "Your full Yahoo address.",
+      "Your Yahoo Mail password.",
+      "An active Internet connection."
+    ],
+    "pointsVigilance": [
+      "Check that you are on the official Yahoo Mail page.",
+      "Never share your password with anyone.",
+      "Log out on a shared computer."
+    ],
+    "comprendre": [
+      "Yahoo address = email address that often ends with @yahoo.com",
+      "password = secret code used to access your inbox",
+      "inbox = page where new messages appear"
+    ]
   },
   "audio": {}
 }

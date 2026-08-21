@@ -53,7 +53,6 @@ export interface FicheLocale {
   slug: string;
   titre: string;
   description: string;
-  descriptionMediation: string;
 
   tags: string[];
 
@@ -72,7 +71,6 @@ export interface FicheMultiServiceLocale {
 export interface FicheServiceLocale {
   nom: string;
   description: string;
-  descriptionMediation: string;
   ficheSynthetique: FicheSynthetique;
   audio: FicheAudio;
 }

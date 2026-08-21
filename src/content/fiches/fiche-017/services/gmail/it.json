@@ -1,12 +1,29 @@
 {
   "nom": "Gmail",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Aprire Gmail e accedere per leggere i messaggi.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire un browser o l'app Gmail.",
+      "Inserire l'indirizzo Gmail, poi premere Avanti.",
+      "Inserire la password e confermare l'accesso.",
+      "Attendere la visualizzazione della casella di posta.",
+      "Cliccare su un messaggio per leggerlo."
+    ],
+    "aPrevoir": [
+      "Il proprio indirizzo Gmail completo.",
+      "La password dell'account Google.",
+      "Una connessione Internet attiva."
+    ],
+    "pointsVigilance": [
+      "Verificare di essere sulla pagina ufficiale di Gmail.",
+      "Non condividere mai la password con nessuno.",
+      "Disconnettersi su un computer condiviso."
+    ],
+    "comprendre": [
+      "indirizzo Gmail = nome seguito da @gmail.com per ricevere email",
+      "password = codice segreto per accedere all'account",
+      "casella di posta = luogo dove arrivano i nuovi messaggi"
+    ]
   },
   "audio": {}
 }

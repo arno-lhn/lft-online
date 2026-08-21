@@ -1,14 +1,22 @@
 {
   "id": "fiche-032",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "sante",
+  "intentionPrincipale": "sante",
+  "intentionSecondaire": "vie_quotidienne",
+  "actions": [
+    "creer_compte",
+    "reserver"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

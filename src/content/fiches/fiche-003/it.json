@@ -1,14 +1,36 @@
 {
   "slug": "scaricare-un-attestato-di-diritti-ameli",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Scaricare un attestato di diritti Ameli",
+  "description": "Recuperare rapidamente il proprio attestato di diritti Ameli in formato PDF.",
+  "tags": [
+    "ameli",
+    "sante",
+    "attestation",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Accedi al tuo account Ameli.",
+      "Clicca sulla sezione Attestato di diritti.",
+      "Seleziona la persona del nucleo familiare interessata.",
+      "Scarica l'attestato in formato PDF.",
+      "Stampa o invia l'attestato per email."
+    ],
+    "aPrevoir": [
+      "Avere il proprio identificativo e password Ameli.",
+      "Avere accesso alla propria casella di posta se si vuole inviare il documento.",
+      "Disporre di una stampante per una copia cartacea."
+    ],
+    "pointsVigilance": [
+      "Selezionare bene la persona giusta del nucleo prima di validare.",
+      "Non chiudere la pagina durante il download del PDF.",
+      "Su smartphone, verificare dove si trova il file scaricato."
+    ],
+    "comprendre": [
+      "attestato di diritti = documento che prova che sei effettivamente assicurato",
+      "PDF = formato di file pratico per leggere e stampare un documento",
+      "account Ameli = spazio online per gestire le pratiche con l'Assurance Maladie"
+    ]
   },
   "audio": {}
 }

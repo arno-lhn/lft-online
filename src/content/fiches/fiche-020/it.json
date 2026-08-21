@@ -1,14 +1,36 @@
 {
   "slug": "installare-un-app-dal-play-store",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Installare un app dal Play Store",
+  "description": "Cercare e installare un app sul proprio smartphone Android.",
+  "tags": [
+    "smartphone",
+    "android",
+    "applications",
+    "installation"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire l'app Play Store sullo smartphone.",
+      "Digitare il nome dell'app nella barra di ricerca.",
+      "Scegliere l'app nella lista dei risultati.",
+      "Premere il pulsante Installa.",
+      "Aprire l'app quando l'installazione è terminata."
+    ],
+    "aPrevoir": [
+      "Connessione Internet attiva: Wi-Fi o dati mobili.",
+      "Abbastanza spazio libero sul telefono.",
+      "Account Google già configurato sul telefono."
+    ],
+    "pointsVigilance": [
+      "Verificare il nome dello sviluppatore prima di installare.",
+      "Leggere la valutazione generale se si ha un dubbio.",
+      "Non installare app di cui non si conosce l'origine."
+    ],
+    "comprendre": [
+      "Play Store = negozio di app per telefoni Android",
+      "account Google = identificativo per usare i servizi Google",
+      "installare = scaricare e aggiungere l'app sul telefono"
+    ]
   },
   "audio": {}
 }

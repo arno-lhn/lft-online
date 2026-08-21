@@ -1,15 +1,23 @@
 {
   "id": "fiche-017",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "email",
+  "intentionPrincipale": "email_messages",
   "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "actions": [
+    "se_connecter"
+  ],
+  "blocages": [
+    "connexion",
+    "ne_fonctionne_plus"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
   "multiService": true,
   "serviceDefaut": "gmail",
   "services": [

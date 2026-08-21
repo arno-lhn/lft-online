@@ -1,14 +1,21 @@
 {
   "id": "fiche-005",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "demarches",
+  "intentionPrincipale": "demarches_administratives",
   "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "actions": [
+    "creer_compte"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

@@ -1,14 +1,21 @@
 {
   "id": "fiche-011",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "sante",
+  "intentionPrincipale": "sante",
+  "intentionSecondaire": "demarches_administratives",
+  "actions": [
+    "envoyer"
+  ],
+  "blocages": [
+    "document",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

@@ -1,14 +1,36 @@
 {
   "slug": "activate-mon-espace-sante",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Activate Mon Espace Santé",
+  "description": "Activate your Mon Espace Santé space to access your medical documents.",
+  "tags": [
+    "sante",
+    "mon-espace-sante",
+    "compte-en-ligne",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Go to the Mon Espace Santé website or app.",
+      "Enter the requested information using your carte Vitale.",
+      "Choose to receive a code, then enter it to confirm your identity.",
+      "Create a username and password.",
+      "Open your space to view and keep your health documents."
+    ],
+    "aPrevoir": [
+      "Have your carte Vitale within reach.",
+      "Have access to your phone or email inbox.",
+      "Allow a few quiet minutes to complete the activation."
+    ],
+    "pointsVigilance": [
+      "Enter numbers and personal information without mistakes.",
+      "Check that the contact details displayed are correct.",
+      "Follow the rules shown for the password."
+    ],
+    "comprendre": [
+      "Mon Espace Santé = personal digital health record.",
+      "carte Vitale = card that contains your insured person information.",
+      "confirmation code = code received to check your identity."
+    ]
   },
   "audio": {}
 }

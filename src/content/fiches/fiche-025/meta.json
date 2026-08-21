@@ -1,14 +1,21 @@
 {
   "id": "fiche-025",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "ordinateur",
+  "intentionPrincipale": "vie_quotidienne",
+  "intentionSecondaire": "vie_quotidienne",
+  "actions": [
+    "consulter"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
   "multiService": false
 }

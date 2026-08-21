@@ -1,14 +1,36 @@
 {
   "slug": "back-up-your-data-on-an-external-drive",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Back up your data on an external drive",
+  "description": "Copy your important documents to an external hard drive or USB stick.",
+  "tags": [
+    "ordinateur",
+    "sauvegarde",
+    "disque-externe",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Connect the external drive or USB stick to the computer.",
+      "Open the file explorer and find the external drive.",
+      "Create a backup folder on this drive.",
+      "Select your important documents and copy them into this folder.",
+      "Check that the files have been copied to the external drive."
+    ],
+    "aPrevoir": [
+      "An external drive or USB stick with enough space.",
+      "A list of important folders or files to back up.",
+      "A quiet moment to let the file copy finish."
+    ],
+    "pointsVigilance": [
+      "Do not unplug the drive while files are copying.",
+      "Always eject the drive properly before removing it.",
+      "Check that you are copying to the external drive, not the other way around."
+    ],
+    "comprendre": [
+      "backup = safety copy of important files",
+      "external drive = storage device connected by USB",
+      "file explorer = window that shows the computer folders"
+    ]
   },
   "audio": {}
 }

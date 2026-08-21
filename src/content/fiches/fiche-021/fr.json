@@ -1,14 +1,36 @@
 {
   "slug": "se-connecter-a-un-reseau-wi-fi-sur-smartphone",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Se connecter à un réseau Wi-Fi sur smartphone",
+  "description": "Activer le Wi-Fi et se connecter à un réseau avec son smartphone.",
+  "tags": [
+    "smartphone",
+    "wifi",
+    "connexion",
+    "internet"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Activer le Wi-Fi dans les réglages rapides ou les paramètres.",
+      "Ouvrir la liste des réseaux Wi-Fi disponibles.",
+      "Choisir le réseau auquel on veut se connecter.",
+      "Saisir le mot de passe du Wi-Fi si demandé.",
+      "Vérifier que le statut du réseau indique Connecté."
+    ],
+    "aPrevoir": [
+      "Le nom du réseau Wi-Fi à utiliser.",
+      "Le mot de passe du Wi-Fi.",
+      "Assez de batterie pour terminer la connexion."
+    ],
+    "pointsVigilance": [
+      "Vérifier que l’on se connecte bien au bon réseau Wi-Fi.",
+      "Ne pas partager le mot de passe du Wi-Fi avec des inconnus.",
+      "Se méfier des réseaux Wi-Fi publics non protégés pour les opérations sensibles."
+    ],
+    "comprendre": [
+      "Wi-Fi = connexion sans fil pour accéder à Internet",
+      "réseau Wi-Fi = nom de la box ou du point d’accès disponible",
+      "mot de passe Wi-Fi = code secret qui permet d’utiliser le réseau"
+    ]
   },
   "audio": {}
 }

@@ -1,9 +1,13 @@
 {
   "slug": "stampare-un-documento-dal-computer",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Stampare un documento dal computer",
+  "description": "Stampare un documento dal computer.",
+  "tags": [
+    "ordinateur",
+    "impression",
+    "imprimante",
+    "documents"
+  ],
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

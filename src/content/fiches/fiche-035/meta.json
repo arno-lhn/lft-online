@@ -1,14 +1,20 @@
 {
   "id": "fiche-035",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "smartphone",
+  "intentionPrincipale": "securite_en_ligne",
   "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "actions": [
+    "configurer"
+  ],
+  "blocages": [
+    "ne_fonctionne_plus"
+  ],
+  "devices": [
+    "mobile"
+  ],
   "multiService": false
 }

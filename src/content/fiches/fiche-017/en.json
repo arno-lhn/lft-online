@@ -1,6 +1,11 @@
 {
   "slug": "log-in-to-your-email-inbox",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Log in to your email inbox",
+  "serviceQuestion": "Which email service do you use?",
+  "tags": [
+    "email",
+    "connexion",
+    "messagerie",
+    "numerique"
+  ]
 }

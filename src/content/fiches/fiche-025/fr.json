@@ -1,14 +1,36 @@
 {
   "slug": "organiser-ses-fichiers-et-dossiers",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Organiser ses fichiers et dossiers",
+  "description": "Créer des dossiers clairs pour ranger et retrouver facilement ses documents.",
+  "tags": [
+    "ordinateur",
+    "organisation",
+    "dossiers",
+    "documents"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir l’explorateur de fichiers de l’ordinateur.",
+      "Créer un nouveau dossier dans le bon emplacement.",
+      "Renommer le dossier avec un nom clair (exemple : Impôts 2025).",
+      "Déplacer les fichiers dans les dossiers adaptés.",
+      "Mettre les dossiers importants en accès rapide ou sur le bureau."
+    ],
+    "aPrevoir": [
+      "Une idée simple de classement (par thème ou par année).",
+      "Un peu de temps pour ranger les premiers dossiers.",
+      "Une liste de documents importants à regrouper."
+    ],
+    "pointsVigilance": [
+      "Éviter de multiplier les sous-dossiers trop profonds.",
+      "Donner des noms précis aux dossiers pour s’y retrouver.",
+      "Ne pas déplacer un fichier si l’on ne sait plus où le retrouver."
+    ],
+    "comprendre": [
+      "dossier = « boîte » virtuelle qui contient des fichiers",
+      "explorateur de fichiers = outil qui permet de voir dossiers et fichiers",
+      "accès rapide = raccourci vers un dossier souvent utilisé"
+    ]
   },
   "audio": {}
 }

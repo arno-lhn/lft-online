@@ -1,12 +1,29 @@
 {
   "nom": "Outlook",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Envoyer un email avec une ou plusieurs pièces jointes depuis Outlook.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir Outlook et cliquer sur Nouveau message.",
+      "Saisir l’adresse du destinataire et l’objet.",
+      "Écrire un message simple.",
+      "Cliquer sur Joindre et choisir le fichier.",
+      "Vérifier la pièce jointe puis cliquer sur Envoyer."
+    ],
+    "aPrevoir": [
+      "Connaître l’adresse email du destinataire.",
+      "Savoir où est enregistré le fichier sur l’ordinateur.",
+      "Avoir une connexion internet active."
+    ],
+    "pointsVigilance": [
+      "Ne pas envoyer de fichiers trop lourds.",
+      "Vérifier que c’est le bon fichier joint.",
+      "Relire l’adresse du destinataire avant d’envoyer."
+    ],
+    "comprendre": [
+      "pièce jointe = fichier ajouté au mail.",
+      "destinataire = personne qui reçoit le mail.",
+      "icône agrafe = bouton pour joindre un fichier."
+    ]
   },
   "audio": {}
 }

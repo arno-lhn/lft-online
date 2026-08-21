@@ -1,14 +1,36 @@
 {
   "slug": "prenotare-un-hotel-su-booking",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Prenotare un hotel su Booking",
+  "description": "Creare un account e prenotare una camera d’hotel su Booking.",
+  "tags": [
+    "booking",
+    "reserver",
+    "voyages",
+    "hotel"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Accedere o creare un account sul sito.",
+      "Inserire città, date e numero di viaggiatori.",
+      "Avviare la ricerca e scegliere un alloggio adatto.",
+      "Cliccare su Prenota e compilare le informazioni richieste.",
+      "Confermare la prenotazione e annotare i dettagli del soggiorno."
+    ],
+    "aPrevoir": [
+      "Le date del soggiorno e la città desiderata.",
+      "Il numero di persone e di camere.",
+      "Un metodo di pagamento accettato, se necessario."
+    ],
+    "pointsVigilance": [
+      "Verificare date, prezzo e condizioni di cancellazione.",
+      "Leggere le recensioni principali e il voto dell’alloggio.",
+      "Controllare nome e recapiti del viaggiatore prima di confermare."
+    ],
+    "comprendre": [
+      "prenotazione = accordo per tenere una camera in una data precisa",
+      "condizioni di cancellazione = regole se devi annullare o modificare",
+      "account utente = spazio personale con le tue prenotazioni"
+    ]
   },
   "audio": {}
 }

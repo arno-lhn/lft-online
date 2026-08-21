@@ -1,14 +1,36 @@
 {
   "slug": "activer-les-options-d-accessibilite-sur-smartphone",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Activer les options d'accessibilité sur smartphone",
+  "description": "Activer les fonctions d’accessibilité comme le lecteur d’écran sur son smartphone.",
+  "tags": [
+    "accessibilite",
+    "talkback",
+    "smartphone",
+    "handicap"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir les paramètres du smartphone.",
+      "Aller dans le menu Accessibilité.",
+      "Activer le lecteur d’écran (comme TalkBack).",
+      "Suivre les consignes pour apprendre les gestes de base.",
+      "Ajuster la taille du texte ou d’autres aides si besoin."
+    ],
+    "aPrevoir": [
+      "Un moment au calme pour faire les essais.",
+      "Assez de batterie pour tester les réglages.",
+      "Une aide d’une autre personne si l’on a peur de se tromper."
+    ],
+    "pointsVigilance": [
+      "Se rappeler que les gestes changent quand le lecteur d’écran est activé.",
+      "Ne pas appuyer partout trop vite pour éviter de se perdre dans les menus.",
+      "Noter comment désactiver l’option si l’on n’y arrive plus."
+    ],
+    "comprendre": [
+      "accessibilité = réglages qui aident si l’on voit ou entend mal",
+      "lecteur d’écran = voix qui lit ce qui est affiché sur l’écran",
+      "gestes = mouvements du doigt pour se déplacer et valider"
+    ]
   },
   "audio": {}
 }

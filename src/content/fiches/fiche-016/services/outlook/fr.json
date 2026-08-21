@@ -1,7 +1,6 @@
 {
   "nom": "Outlook",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Créer une adresse Outlook gratuite pour envoyer et recevoir des emails.",
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

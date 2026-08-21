@@ -1,14 +1,22 @@
 {
   "id": "fiche-002",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "sante",
+  "intentionPrincipale": "sante",
+  "intentionSecondaire": "demarches_administratives",
+  "actions": [
+    "se_connecter"
+  ],
+  "blocages": [
+    "connexion",
+    "ne_fonctionne_plus"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
   "multiService": false
 }

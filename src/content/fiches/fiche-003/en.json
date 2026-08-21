@@ -1,14 +1,36 @@
 {
   "slug": "download-an-ameli-proof-of-entitlement",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Download an Ameli proof of entitlement",
+  "description": "Quickly retrieve your Ameli proof of entitlement as a PDF.",
+  "tags": [
+    "ameli",
+    "sante",
+    "attestation",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Sign in to your Ameli account.",
+      "Click on the Proof of entitlement section.",
+      "Select the relevant person in the household.",
+      "Download the proof of entitlement as a PDF.",
+      "Print the document or send it by email."
+    ],
+    "aPrevoir": [
+      "Have your Ameli username and password ready.",
+      "Have access to your inbox if you want to send the document.",
+      "Have a printer available if you need a paper copy."
+    ],
+    "pointsVigilance": [
+      "Make sure to select the right person in the household before confirming.",
+      "Do not close the page while the PDF is downloading.",
+      "On a smartphone, check where the downloaded file is stored."
+    ],
+    "comprendre": [
+      "proof of entitlement = document confirming you are insured",
+      "PDF = convenient file format to read and print a document",
+      "Ameli account = online space to manage your dealings with the Assurance Maladie"
+    ]
   },
   "audio": {}
 }

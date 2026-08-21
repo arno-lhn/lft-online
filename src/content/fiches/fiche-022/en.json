@@ -1,14 +1,36 @@
 {
   "slug": "scan-a-document-with-your-smartphone",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Scan a document with your smartphone",
+  "description": "Take a photo of a document and save it as a PDF with your phone.",
+  "tags": [
+    "smartphone",
+    "scanner",
+    "documents",
+    "pdf"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Place the document flat on a well-lit surface.",
+      "Open the scan app on the phone.",
+      "Point the camera at the document and take the photo.",
+      "Adjust the frame if needed.",
+      "Save the document as a PDF on the phone."
+    ],
+    "aPrevoir": [
+      "A bright place to see the document clearly.",
+      "A flat surface to place the document on.",
+      "Enough battery to finish the scan."
+    ],
+    "pointsVigilance": [
+      "Avoid shadows and reflections on the document.",
+      "Frame it well so all the text is visible.",
+      "Check that it is readable before saving or sending."
+    ],
+    "comprendre": [
+      "scan = take a photo of a document to make a file",
+      "digitise = turn a paper document into a digital file",
+      "PDF = file format that keeps the document layout"
+    ]
   },
   "audio": {}
 }

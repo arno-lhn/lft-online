@@ -1,7 +1,8 @@
 {
   "type": "youtube",
-  "url": "",
-  "videoId": "",
-  "auteur": "",
-  "auteurUrl": ""
+  "url": "https://www.youtube.com/watch?v=8nqdzbm-9Yc",
+  "videoId": "8nqdzbm-9Yc",
+  "auteur": "le mode d'emploi du pc",
+  "auteurUrl": "https://www.youtube.com/@lemodedemploidupc",
+  "dureeSecondes": 360
 }

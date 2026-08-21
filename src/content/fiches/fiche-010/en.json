@@ -1,14 +1,36 @@
 {
   "slug": "apply-for-your-carte-grise-online",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Apply for your carte grise online",
+  "description": "Apply online for a carte grise for a vehicle.",
+  "tags": [
+    "ants",
+    "carte-grise",
+    "vehicule",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Enter the number plate and the department.",
+      "Check and complete the vehicle information.",
+      "Enter the information about the carte grise holder.",
+      "Pay for the carte grise request online.",
+      "Upload the requested supporting documents, then confirm the file."
+    ],
+    "aPrevoir": [
+      "Old carte grise and certificate of sale.",
+      "ID document, driving licence and proof of address.",
+      "Insurance certificate and valid technical inspection."
+    ],
+    "pointsVigilance": [
+      "Enter the number plate and vehicle details exactly.",
+      "Attach readable documents, without crossing-out.",
+      "Keep the proof of payment and the request tracking information."
+    ],
+    "comprendre": [
+      "certificate of sale = document proving the vehicle sale",
+      "proof of address = document proving where you live",
+      "upload = send a document from your computer to the website"
+    ]
   },
   "audio": {}
 }

@@ -1,12 +1,29 @@
 {
   "nom": "Outlook",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Send an email with one or more attachments from Outlook.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Open Outlook and click New message.",
+      "Enter the recipient address and subject.",
+      "Write a simple message.",
+      "Click Attach and choose the file.",
+      "Check the attachment, then click Send."
+    ],
+    "aPrevoir": [
+      "Know the recipient email address.",
+      "Know where the file is saved on the computer.",
+      "Have an active Internet connection."
+    ],
+    "pointsVigilance": [
+      "Do not send files that are too large.",
+      "Check that it is the right attached file.",
+      "Reread the recipient address before sending."
+    ],
+    "comprendre": [
+      "attachment = file added to the email",
+      "recipient = person who receives the email",
+      "paperclip icon = button used to attach a file"
+    ]
   },
   "audio": {}
 }

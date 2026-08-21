@@ -1,12 +1,29 @@
 {
   "nom": "Gmail",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Open Gmail and log in to read your messages.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Open a browser or the Gmail app.",
+      "Enter your Gmail address, then press Next.",
+      "Enter your password and confirm the login.",
+      "Wait for the inbox to appear.",
+      "Click a message to read it."
+    ],
+    "aPrevoir": [
+      "Your full Gmail address.",
+      "Your Google account password.",
+      "An active Internet connection."
+    ],
+    "pointsVigilance": [
+      "Check that you are on the official Gmail page.",
+      "Never share your password with anyone.",
+      "Log out on a shared computer."
+    ],
+    "comprendre": [
+      "Gmail address = name followed by @gmail.com to receive emails",
+      "password = secret code used to access your account",
+      "inbox = place where new messages arrive"
+    ]
   },
   "audio": {}
 }

@@ -1,14 +1,22 @@
 {
   "id": "fiche-012",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "securite",
+  "intentionPrincipale": "securite_en_ligne",
+  "intentionSecondaire": "email_messages",
+  "actions": [
+    "proteger"
+  ],
+  "blocages": [
+    "peur_erreur",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
   "multiService": false
 }

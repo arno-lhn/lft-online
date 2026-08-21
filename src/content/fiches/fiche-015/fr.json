@@ -1,14 +1,36 @@
 {
   "slug": "eviter-le-piratage-et-les-arnaques-en-ligne",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Éviter le piratage et les arnaques en ligne",
+  "description": "Adopter de bons réflexes pour se protéger du piratage et des arnaques.",
+  "tags": [
+    "piratage",
+    "arnaques",
+    "antivirus",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Vérifier l’expéditeur avant d’ouvrir un mail ou une pièce jointe.",
+      "Ne pas cliquer sur un lien reçu si l’on a un doute.",
+      "Utiliser des mots de passe forts et différents pour les comptes importants.",
+      "Mettre à jour régulièrement ses appareils et son antivirus.",
+      "Vérifier que le site est sécurisé avant de saisir des informations sensibles."
+    ],
+    "aPrevoir": [
+      "Une adresse mail que l’on consulte régulièrement.",
+      "Un antivirus installé sur l’ordinateur ou le téléphone.",
+      "Une liste de ses comptes en ligne importants."
+    ],
+    "pointsVigilance": [
+      "Ne jamais donner ses codes ou mots de passe par mail ou téléphone.",
+      "Se méfier des messages qui demandent d’agir vite ou parlent d’urgence.",
+      "Vérifier l’adresse du site (orthographe, https) avant de payer ou se connecter."
+    ],
+    "comprendre": [
+      "phishing = faux message qui imite un service pour voler des informations",
+      "site sécurisé = adresse qui commence par https et montre un cadenas",
+      "antivirus = programme qui aide à bloquer les logiciels malveillants"
+    ]
   },
   "audio": {}
 }

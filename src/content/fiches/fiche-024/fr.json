@@ -1,14 +1,36 @@
 {
   "slug": "telecharger-et-ouvrir-un-fichier-sur-son-ordinateur",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Télécharger et ouvrir un fichier sur son ordinateur",
+  "description": "Télécharger un fichier depuis Internet et l’ouvrir sur son ordinateur.",
+  "tags": [
+    "ordinateur",
+    "telechargement",
+    "fichiers",
+    "internet"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Cliquer sur le lien ou le bouton pour télécharger le fichier.",
+      "Attendre la fin du téléchargement dans le navigateur.",
+      "Ouvrir le dossier Téléchargements sur l’ordinateur.",
+      "Repérer le fichier dans la liste.",
+      "Double-cliquer sur le fichier pour l’ouvrir."
+    ],
+    "aPrevoir": [
+      "De la place disponible sur le disque de l’ordinateur.",
+      "Le nom du fichier ou son type (PDF, image, document…).",
+      "Une connexion internet en état de marche."
+    ],
+    "pointsVigilance": [
+      "Télécharger seulement depuis des sites de confiance.",
+      "Vérifier le nom et l’extension du fichier avant de l’ouvrir.",
+      "Ne pas ouvrir un fichier si l’on ne sait pas d’où il vient."
+    ],
+    "comprendre": [
+      "téléchargement = copie d’un fichier depuis Internet vers l’ordinateur",
+      "dossier Téléchargements = endroit où les fichiers reçus sont rangés",
+      "extension de fichier = fin du nom du fichier qui indique son type (ex : .pdf)"
+    ]
   },
   "audio": {}
 }

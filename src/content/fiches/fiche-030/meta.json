@@ -1,14 +1,22 @@
 {
   "id": "fiche-030",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "vie-quotidienne",
+  "intentionPrincipale": "se_deplacer",
+  "intentionSecondaire": "vie_quotidienne",
+  "actions": [
+    "consulter"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
   "multiService": false
 }

@@ -1,12 +1,29 @@
 {
   "nom": "Outlook",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Download and open an attachment received in Outlook.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Open the message in Outlook.",
+      "Find the attachment in the email.",
+      "Click Download.",
+      "Wait for the download to finish.",
+      "Open the file from the Downloads folder."
+    ],
+    "aPrevoir": [
+      "Access to your Outlook inbox.",
+      "Enough space on the device.",
+      "A program able to open the document."
+    ],
+    "pointsVigilance": [
+      "Check the sender before opening an attachment.",
+      "Do not open an unexpected file.",
+      "Be careful with files that ask you to enable content."
+    ],
+    "comprendre": [
+      "attachment = file received with an email",
+      "download = save a file on your device",
+      "Downloads folder = usual place for downloaded files"
+    ]
   },
   "audio": {}
 }

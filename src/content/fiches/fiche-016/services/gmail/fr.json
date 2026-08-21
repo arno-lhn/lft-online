@@ -1,12 +1,29 @@
 {
   "nom": "Gmail",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Créer une adresse Gmail gratuite pour utiliser les services en ligne.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir la page de création de compte Google.",
+      "Renseigner son prénom, son nom et les champs obligatoires.",
+      "Choisir une adresse Gmail disponible.",
+      "Créer un mot de passe et le confirmer.",
+      "Valider pour terminer la création du compte."
+    ],
+    "aPrevoir": [
+      "Un prénom, un nom et une date de naissance à saisir.",
+      "Une idée d’adresse Gmail à utiliser.",
+      "Un mot de passe long et facile à retenir pour vous."
+    ],
+    "pointsVigilance": [
+      "Noter son adresse Gmail exacte et son mot de passe.",
+      "Ne pas partager son mot de passe avec d’autres personnes.",
+      "Choisir un mot de passe difficile à deviner."
+    ],
+    "comprendre": [
+      "adresse Gmail = nom d’utilisateur suivi de @gmail.com",
+      "mot de passe = code secret pour accéder à la messagerie",
+      "compte Google = compte qui permet d’utiliser Gmail et d’autres services Google"
+    ]
   },
   "audio": {}
 }

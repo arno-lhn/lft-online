@@ -1,14 +1,22 @@
 {
   "id": "fiche-034",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
-  "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "email",
+  "intentionPrincipale": "email_messages",
+  "intentionSecondaire": "vie_quotidienne",
+  "actions": [
+    "installer",
+    "utiliser"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "mobile"
+  ],
   "multiService": false
 }

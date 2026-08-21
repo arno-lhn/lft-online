@@ -1,14 +1,36 @@
 {
   "slug": "submit-an-mdph-application-online",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Submit an MDPH application online",
+  "description": "Create, fill in and submit an MDPH disability application online.",
+  "tags": [
+    "mdph",
+    "handicap",
+    "demande-aides",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Create an MDPH online account or sign in to your space.",
+      "Start a new application.",
+      "Fill in personal information and details about the disability.",
+      "Describe your needs and daily difficulties.",
+      "Attach supporting documents, sign online and submit the application."
+    ],
+    "aPrevoir": [
+      "ID document and proof of address.",
+      "A recent medical certificate and any relevant reports.",
+      "A list of the support or adjustments you are requesting."
+    ],
+    "pointsVigilance": [
+      "Check each page before moving to the next.",
+      "Keep a copy of the documents you submit.",
+      "Note your username and password so you can come back to the application."
+    ],
+    "comprendre": [
+      "MDPH = French body that assesses disability-related rights and support",
+      "medical certificate = document filled in by a doctor about your health",
+      "electronic signature = online validation that replaces a paper signature"
+    ]
   },
   "audio": {}
 }

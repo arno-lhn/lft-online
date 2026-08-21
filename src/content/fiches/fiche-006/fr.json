@@ -1,14 +1,36 @@
 {
   "slug": "se-connecter-a-son-compte-caf",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Se connecter à son compte CAF",
+  "description": "Se connecter à son compte CAF pour consulter et gérer son dossier.",
+  "tags": [
+    "caf",
+    "allocations",
+    "connexion",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aller sur le site de la CAF et cliquer sur Mon Compte.",
+      "Saisir les 13 chiffres de son numéro de sécurité sociale.",
+      "Entrer son mot de passe puis cliquer sur Se connecter.",
+      "Accéder à la page d’accueil du compte.",
+      "Ouvrir les rubriques pour voir ses paiements et ses démarches."
+    ],
+    "aPrevoir": [
+      "Avoir son numéro de sécurité sociale à portée de main.",
+      "Connaître son mot de passe CAF ou pouvoir le récupérer.",
+      "Être dans un endroit calme pour saisir ses informations."
+    ],
+    "pointsVigilance": [
+      "Vérifier les chiffres du numéro de sécurité sociale avant de valider.",
+      "Ne pas entrer son mot de passe sur un ordinateur partagé non sécurisé.",
+      "Se déconnecter après consultation surtout sur un poste public."
+    ],
+    "comprendre": [
+      "Mon Compte = espace en ligne pour suivre son dossier CAF.",
+      "numero de securite sociale = identifiant utilisé pour se connecter.",
+      "mot de passe = code secret pour protéger l’accès au compte."
+    ]
   },
   "audio": {}
 }

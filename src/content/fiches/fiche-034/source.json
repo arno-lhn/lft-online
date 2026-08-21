@@ -1,7 +1,8 @@
 {
   "type": "youtube",
-  "url": "",
-  "videoId": "",
-  "auteur": "",
-  "auteurUrl": ""
+  "url": "https://www.youtube.com/watch?v=R3jwQ3bauYE",
+  "videoId": "R3jwQ3bauYE",
+  "auteur": "Labo Des Réseaux",
+  "auteurUrl": "https://www.youtube.com/@labodesreseaux",
+  "dureeSecondes": 890
 }

@@ -1,14 +1,36 @@
 {
   "slug": "creare-un-fascicolo-mdph-online",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Creare un fascicolo MDPH online",
+  "description": "Creare, compilare e inviare un fascicolo MDPH online.",
+  "tags": [
+    "mdph",
+    "handicap",
+    "demande-aides",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Creare un account MDPH online o accedere al proprio spazio.",
+      "Iniziare un nuovo fascicolo di richiesta.",
+      "Compilare le informazioni personali e la situazione di disabilità.",
+      "Descrivere i propri bisogni e le difficoltà quotidiane.",
+      "Allegare i giustificativi, firmare online e inviare il fascicolo."
+    ],
+    "aPrevoir": [
+      "Documento di identità e giustificativo di domicilio.",
+      "Certificato medico recente ed eventuali referti.",
+      "Lista degli aiuti o adattamenti richiesti."
+    ],
+    "pointsVigilance": [
+      "Verificare ogni pagina prima di passare alla successiva.",
+      "Conservare una copia dei documenti inviati.",
+      "Annotare i propri identificativi e password per tornare sul fascicolo."
+    ],
+    "comprendre": [
+      "MDPH = ente francese che valuta i diritti legati alla disabilità",
+      "certificato medico = documento compilato da un medico sulla tua salute",
+      "firma elettronica = validazione online che sostituisce la firma cartacea"
+    ]
   },
   "audio": {}
 }

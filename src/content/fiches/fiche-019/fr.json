@@ -1,6 +1,11 @@
 {
   "slug": "recevoir-et-telecharger-une-piece-jointe",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Recevoir et télécharger une pièce jointe",
+  "serviceQuestion": "Vous utilisez quelle messagerie ?",
+  "tags": [
+    "email",
+    "pieces-jointes",
+    "telechargement",
+    "messagerie"
+  ]
 }

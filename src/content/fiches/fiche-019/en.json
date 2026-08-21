@@ -1,6 +1,11 @@
 {
   "slug": "receive-and-download-an-attachment",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Receive and download an attachment",
+  "serviceQuestion": "Which email service do you use?",
+  "tags": [
+    "email",
+    "pieces-jointes",
+    "telechargement",
+    "messagerie"
+  ]
 }

@@ -1,14 +1,36 @@
 {
   "slug": "scanner-un-document-avec-son-smartphone",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Scanner un document avec son smartphone",
+  "description": "Prendre un document en photo et l’enregistrer en PDF avec son téléphone.",
+  "tags": [
+    "smartphone",
+    "scanner",
+    "documents",
+    "pdf"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Poser le document à plat sur une surface bien éclairée.",
+      "Ouvrir l’application de scan présente sur le téléphone.",
+      "Pointer l’appareil photo vers le document et prendre la photo.",
+      "Ajuster le cadre si nécessaire.",
+      "Enregistrer le document en PDF sur le téléphone."
+    ],
+    "aPrevoir": [
+      "Un endroit lumineux pour voir clairement le document.",
+      "Une surface plane pour poser le document.",
+      "Assez de batterie pour terminer la numérisation."
+    ],
+    "pointsVigilance": [
+      "Éviter les ombres et les reflets sur le document.",
+      "Bien cadrer pour que tout le texte soit visible.",
+      "Vérifier la lisibilité avant d’enregistrer ou d’envoyer."
+    ],
+    "comprendre": [
+      "scanner = prendre un document en photo pour en faire un fichier",
+      "numériser = transformer un document papier en fichier numérique",
+      "PDF = format de fichier qui garde la mise en page du document"
+    ]
   },
   "audio": {}
 }

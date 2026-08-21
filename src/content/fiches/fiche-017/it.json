@@ -1,6 +1,11 @@
 {
   "slug": "accedere-alla-propria-casella-email",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Accedere alla propria casella email",
+  "serviceQuestion": "Quale servizio email usi?",
+  "tags": [
+    "email",
+    "connexion",
+    "messagerie",
+    "numerique"
+  ]
 }

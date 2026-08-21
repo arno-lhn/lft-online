@@ -1,14 +1,36 @@
 {
   "slug": "scan-a-document-with-a-printer",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Scan a document with a printer",
+  "description": "Digitise a paper document with a printer connected to the computer.",
+  "tags": [
+    "ordinateur",
+    "scanner",
+    "imprimante",
+    "documents"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Connect the printer to the computer and turn it on.",
+      "Place the document flat on the printer glass.",
+      "Open the Windows scanning tool.",
+      "Choose the scanner, then start the scan.",
+      "Save the scanned document on the computer."
+    ],
+    "aPrevoir": [
+      "Printer installed and connected to the computer.",
+      "Clean and readable paper document.",
+      "A folder where you can save the scanned file."
+    ],
+    "pointsVigilance": [
+      "Align the document well on the glass so nothing is cut off.",
+      "Wait for the scan to finish before opening the lid.",
+      "Note where the file is saved so you can find it again."
+    ],
+    "comprendre": [
+      "digitise = turn a paper document into a file on the computer",
+      "scanner = part of the printer that reads the document",
+      "PDF file = common format to send or store a document"
+    ]
   },
   "audio": {}
 }

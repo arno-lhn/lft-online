@@ -1,12 +1,29 @@
 {
   "nom": "Outlook",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Ouvrir Outlook et se connecter pour consulter ses messages.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir un navigateur et aller sur la page de connexion Outlook.",
+      "Cliquer sur Connexion puis entrer son adresse email.",
+      "Saisir son mot de passe et valider.",
+      "Attendre l’affichage de la boîte de réception.",
+      "Cliquer sur un message pour le lire."
+    ],
+    "aPrevoir": [
+      "Son adresse email Microsoft (Outlook, Hotmail, Live, MSN).",
+      "Son mot de passe de compte Microsoft.",
+      "Une connexion Internet active."
+    ],
+    "pointsVigilance": [
+      "Vérifier que l’on est bien sur la page officielle d’Outlook.",
+      "Ne jamais partager son mot de passe avec quelqu’un.",
+      "Se déconnecter sur un ordinateur partagé."
+    ],
+    "comprendre": [
+      "compte Microsoft = compte qui permet d’utiliser Outlook et d’autres services Microsoft",
+      "boîte de réception = page où s’affichent les nouveaux messages",
+      "mot de passe = code secret pour accéder à sa boîte mail"
+    ]
   },
   "audio": {}
 }

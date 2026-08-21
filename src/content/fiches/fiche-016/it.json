@@ -1,6 +1,11 @@
 {
   "slug": "creare-un-indirizzo-email",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Creare un indirizzo email",
+  "serviceQuestion": "Su quale servizio vuoi creare un indirizzo?",
+  "tags": [
+    "email",
+    "creation-compte",
+    "messagerie",
+    "numerique"
+  ]
 }

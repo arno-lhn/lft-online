@@ -1,14 +1,21 @@
 {
   "id": "fiche-015",
-  "actif": null,
+  "actif": true,
   "recommandable": null,
-  "niveau": "",
-  "theme": "",
-  "sousTheme": "",
-  "intentionPrincipale": "",
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "securite",
+  "intentionPrincipale": "securite_en_ligne",
   "intentionSecondaire": null,
-  "actions": [],
-  "blocages": [],
-  "devices": [],
+  "actions": [
+    "proteger"
+  ],
+  "blocages": [
+    "peur_erreur",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "les_deux"
+  ],
   "multiService": false
 }

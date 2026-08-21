@@ -1,12 +1,29 @@
 {
   "nom": "Yahoo",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Send an email with one or more attachments from Yahoo Mail.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Open Yahoo Mail and click Compose.",
+      "Enter the recipient address and subject.",
+      "Write a short message.",
+      "Click the paperclip to attach the file.",
+      "Check the attachments, then click Send."
+    ],
+    "aPrevoir": [
+      "Have the files already saved on the computer.",
+      "Know the recipient email address.",
+      "Have Internet access."
+    ],
+    "pointsVigilance": [
+      "Check that the right files are attached.",
+      "Do not exceed the maximum attachment size.",
+      "Check the spelling of the recipient address."
+    ],
+    "comprendre": [
+      "attachment = file added to the message",
+      "paperclip = button used to attach a file",
+      "recipient = person who receives the email"
+    ]
   },
   "audio": {}
 }

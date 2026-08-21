@@ -1,14 +1,36 @@
 {
   "slug": "scaricare-e-aprire-un-file-sul-computer",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Scaricare e aprire un file sul computer",
+  "description": "Scaricare un file da Internet e aprirlo sul computer.",
+  "tags": [
+    "ordinateur",
+    "telechargement",
+    "fichiers",
+    "internet"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Cliccare sul link o sul pulsante per scaricare il file.",
+      "Attendere la fine del download nel browser.",
+      "Aprire la cartella Download sul computer.",
+      "Trovare il file nella lista.",
+      "Fare doppio clic sul file per aprirlo."
+    ],
+    "aPrevoir": [
+      "Spazio disponibile sul disco del computer.",
+      "Il nome del file o il suo tipo: PDF, immagine, documento...",
+      "Una connessione Internet funzionante."
+    ],
+    "pointsVigilance": [
+      "Scaricare solo da siti affidabili.",
+      "Verificare il nome e l’estensione del file prima di aprirlo.",
+      "Non aprire un file se non si sa da dove proviene."
+    ],
+    "comprendre": [
+      "download = copia di un file da Internet al computer",
+      "cartella Download = luogo dove vengono salvati i file ricevuti",
+      "estensione del file = fine del nome del file che indica il tipo, per esempio .pdf"
+    ]
   },
   "audio": {}
 }

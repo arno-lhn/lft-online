@@ -1,6 +1,11 @@
 {
   "slug": "create-an-email-address",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Create an email address",
+  "serviceQuestion": "Which service do you want to create an address with?",
+  "tags": [
+    "email",
+    "creation-compte",
+    "messagerie",
+    "numerique"
+  ]
 }

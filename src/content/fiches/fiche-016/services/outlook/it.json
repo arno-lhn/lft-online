@@ -1,12 +1,29 @@
 {
   "nom": "Outlook",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Creare un indirizzo Outlook gratuito per inviare e ricevere email.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire la pagina di creazione dell'account Outlook o Microsoft.",
+      "Scegliere un nuovo indirizzo email.",
+      "Inserire le informazioni richieste.",
+      "Creare una password sicura.",
+      "Confermare per terminare la creazione dell'account."
+    ],
+    "aPrevoir": [
+      "Un'idea per l'indirizzo Outlook desiderato.",
+      "Una password lunga e facile da ricordare per te.",
+      "Un numero di telefono o un'altra email se Microsoft chiede una verifica."
+    ],
+    "pointsVigilance": [
+      "Controllare l'indirizzo email esatto prima di confermare.",
+      "Conservare la password in un luogo sicuro.",
+      "Non condividere un codice di verifica con nessuno."
+    ],
+    "comprendre": [
+      "Outlook = servizio email di Microsoft",
+      "account Microsoft = account usato per Outlook e altri servizi Microsoft",
+      "password = codice segreto per proteggere l'account"
+    ]
   },
   "audio": {}
 }

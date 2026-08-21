@@ -1,14 +1,36 @@
 {
   "slug": "create-a-caf-account",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Create a CAF account",
+  "description": "Create your CAF account online to manage your rights and benefits.",
+  "tags": [
+    "caf",
+    "allocations",
+    "compte-en-ligne",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Go to the CAF website and open the My Account page.",
+      "Click Create an Account.",
+      "Fill in your civil status and contact information.",
+      "Receive a code by email and enter it on the website.",
+      "Choose a password to complete the creation."
+    ],
+    "aPrevoir": [
+      "Have your French social security number if possible.",
+      "Have access to your email inbox during registration.",
+      "Prepare a password that is easy to remember and hard to guess."
+    ],
+    "pointsVigilance": [
+      "Enter the information exactly as it appears on official papers.",
+      "Check the email address before confirming.",
+      "Keep your password in a safe place."
+    ],
+    "comprendre": [
+      "CAF account = online space to follow your rights and payments.",
+      "verification code = code received by email to confirm your identity.",
+      "password = series of characters used to secure access to the account."
+    ]
   },
   "audio": {}
 }

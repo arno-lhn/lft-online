@@ -1,14 +1,37 @@
 {
   "slug": "reconnaitre-un-faux-sms-smishing",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Reconnaître un faux SMS (smishing)",
+  "description": "Reconnaître un SMS frauduleux et savoir comment réagir.",
+  "tags": [
+    "smishing",
+    "sms-frauduleux",
+    "arnaques",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ne clique jamais sur un lien dans un SMS douteux",
+      "Les organismes officiels ne demandent jamais tes codes par SMS",
+      "Vérifie toujours l’expéditeur du message",
+      "En cas de doute, contacte directement l’organisme"
+    ],
+    "aPrevoir": [
+      "Prendre le temps de lire le message sans se précipiter",
+      "Avoir le réflexe de vérifier sur le site officiel",
+      "Connaître le numéro 33700 pour signaler un SMS suspect"
+    ],
+    "pointsVigilance": [
+      "Un SMS peut afficher un faux nom d’expéditeur",
+      "Ne rappelle jamais un numéro inconnu dans un SMS",
+      "Si tu as cliqué, change tes mots de passe immédiatement"
+    ],
+    "comprendre": [
+      "Smishing = arnaque par SMS pour voler tes informations",
+      "Hameçonnage = technique pour te piéger en imitant un service officiel",
+      "33700 = numéro officiel pour signaler les SMS suspects"
+    ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/arnaques_sms.mp3"
+  }
 }

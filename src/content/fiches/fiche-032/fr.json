@@ -1,14 +1,37 @@
 {
   "slug": "s-inscrire-et-prendre-rdv-sur-doctolib",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "S'inscrire et prendre rdv sur Doctolib",
+  "description": "Créer un compte Doctolib et prendre rendez-vous avec un médecin en ligne.",
+  "tags": [
+    "doctolib",
+    "rendez-vous-medical",
+    "rdv",
+    "medecin",
+    "sante"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aller sur le site Doctolib et cliquer sur Se connecter.",
+      "Cliquer sur S’inscrire et remplir ses informations personnelles.",
+      "Valider son numéro de téléphone avec le code reçu par SMS.",
+      "Se connecter à son compte puis chercher un médecin ou un spécialiste.",
+      "Choisir un créneau disponible et confirmer le rendez-vous."
+    ],
+    "aPrevoir": [
+      "Une adresse e-mail et un numéro de téléphone valides.",
+      "Ses informations personnelles (nom, date de naissance, adresse).",
+      "Un moment calme pour lire et valider les étapes."
+    ],
+    "pointsVigilance": [
+      "Vérifier que l’on est bien sur le site officiel de Doctolib.",
+      "Contrôler le nom du médecin, la date et l’horaire avant de confirmer.",
+      "Garder le SMS ou l’e-mail de confirmation pour retrouver le rendez-vous."
+    ],
+    "comprendre": [
+      "compte Doctolib = espace personnel pour gérer ses rendez-vous médicaux",
+      "créneau = date et heure précises proposées pour un rendez-vous",
+      "confirmation = message qui prouve que le rendez-vous est bien réservé"
+    ]
   },
   "audio": {}
 }

@@ -1,14 +1,36 @@
 {
   "slug": "book-a-hotel-on-booking",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Book a hotel on Booking",
+  "description": "Create an account and book a hotel room on Booking.",
+  "tags": [
+    "booking",
+    "reserver",
+    "voyages",
+    "hotel"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Log in or create an account on the website.",
+      "Enter the city, dates and number of travellers.",
+      "Start the search and choose suitable accommodation.",
+      "Click Book and fill in the requested information.",
+      "Confirm the booking and note the stay details."
+    ],
+    "aPrevoir": [
+      "The stay dates and the city you want.",
+      "The number of people and rooms.",
+      "An accepted payment method if needed."
+    ],
+    "pointsVigilance": [
+      "Check the dates, price and cancellation conditions.",
+      "Read the main reviews and the accommodation rating.",
+      "Check the traveller’s name and contact details before confirming."
+    ],
+    "comprendre": [
+      "booking = agreement to keep a room for a given date",
+      "cancellation conditions = rules if you need to cancel or change",
+      "user account = personal space with your bookings"
+    ]
   },
   "audio": {}
 }

@@ -1,6 +1,11 @@
 {
   "slug": "ricevere-e-scaricare-un-allegato",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Ricevere e scaricare un allegato",
+  "serviceQuestion": "Quale servizio email usi?",
+  "tags": [
+    "email",
+    "pieces-jointes",
+    "telechargement",
+    "messagerie"
+  ]
 }

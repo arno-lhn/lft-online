@@ -1,14 +1,36 @@
 {
   "slug": "attivare-le-opzioni-di-accessibilita-su-smartphone",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Attivare le opzioni di accessibilità su smartphone",
+  "description": "Attivare le funzioni di accessibilità, come il lettore schermo, sullo smartphone.",
+  "tags": [
+    "accessibilite",
+    "talkback",
+    "smartphone",
+    "handicap"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire le impostazioni dello smartphone.",
+      "Andare nel menu Accessibilità.",
+      "Attivare il lettore schermo, come TalkBack.",
+      "Seguire le istruzioni per imparare i gesti di base.",
+      "Regolare la dimensione del testo o altri aiuti se necessario."
+    ],
+    "aPrevoir": [
+      "Un momento tranquillo per fare le prove.",
+      "Batteria sufficiente per testare le impostazioni.",
+      "L’aiuto di un’altra persona se si ha paura di sbagliare."
+    ],
+    "pointsVigilance": [
+      "Ricordare che i gesti cambiano quando il lettore schermo è attivato.",
+      "Non premere ovunque troppo in fretta, per non perdersi nei menu.",
+      "Annotare come disattivare l’opzione se non si riesce più a usarla."
+    ],
+    "comprendre": [
+      "accessibilità = impostazioni che aiutano se si vede o si sente male",
+      "lettore schermo = voce che legge ciò che appare sullo schermo",
+      "gesti = movimenti del dito per spostarsi e confermare"
+    ]
   },
   "audio": {}
 }

@@ -1,14 +1,36 @@
 {
   "slug": "riconoscere-una-falsa-email-phishing",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Riconoscere una falsa email (phishing)",
+  "description": "Individuare una falsa email per evitare le truffe online.",
+  "tags": [
+    "phishing",
+    "email-frauduleux",
+    "arnaques",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Verificare l’indirizzo del mittente.",
+      "Leggere il messaggio senza cliccare.",
+      "Non dare mai informazioni sensibili.",
+      "Non aprire un link sospetto.",
+      "Diffidare di un tono urgente."
+    ],
+    "aPrevoir": [
+      "Prendersi il tempo necessario.",
+      "Avere accesso alla propria casella email.",
+      "Poter confrontare con un messaggio abituale."
+    ],
+    "pointsVigilance": [
+      "Indirizzo strano o diverso.",
+      "Richiesta di denaro o di codici.",
+      "Link strano o abbreviato."
+    ],
+    "comprendre": [
+      "phishing = truffa tramite messaggio per rubare informazioni.",
+      "mittente = persona o servizio che invia l’email.",
+      "link sospetto = indirizzo web che non sembra normale."
+    ]
   },
   "audio": {}
 }

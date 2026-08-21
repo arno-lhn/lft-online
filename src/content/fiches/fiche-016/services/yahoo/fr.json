@@ -1,7 +1,6 @@
 {
   "nom": "Yahoo",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Créer une adresse Yahoo Mail gratuite pour envoyer et recevoir des emails.",
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

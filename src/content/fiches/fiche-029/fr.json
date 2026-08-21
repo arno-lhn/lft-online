@@ -1,14 +1,36 @@
 {
   "slug": "reserver-et-acheter-un-billet-sncf-connect",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Réserver et acheter un billet SNCF Connect",
+  "description": "Chercher un trajet, choisir un billet, payer et récupérer son billet de train.",
+  "tags": [
+    "sncf",
+    "billets-de-train",
+    "mobilite",
+    "vie-quotidienne"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Entrer la gare de départ, d’arrivée, la date et l’heure.",
+      "Choisir un train et un tarif adapté.",
+      "Saisir les informations du voyageur.",
+      "Vérifier le récapitulatif du trajet et du prix.",
+      "Payer en ligne et garder la confirmation."
+    ],
+    "aPrevoir": [
+      "Avoir sa carte bancaire à portée de main.",
+      "Connaître les gares de départ et d’arrivée.",
+      "Avoir accès à sa boîte mail ou à son compte."
+    ],
+    "pointsVigilance": [
+      "Vérifier la date et le sens du trajet avant de payer.",
+      "Contrôler le nombre de voyageurs et la classe.",
+      "S’assurer que le prix et les conditions vous conviennent."
+    ],
+    "comprendre": [
+      "e-billet = billet de train numérique à montrer sur écran.",
+      "compte client = espace personnel avec vos informations.",
+      "référence de commande = code pour retrouver votre billet."
+    ]
   },
   "audio": {}
 }

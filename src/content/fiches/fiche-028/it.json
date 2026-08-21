@@ -1,14 +1,36 @@
 {
   "slug": "salvare-i-dati-su-un-disco-esterno",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Salvare i dati su un disco esterno",
+  "description": "Copiare i documenti importanti su un disco rigido esterno o una chiavetta USB.",
+  "tags": [
+    "ordinateur",
+    "sauvegarde",
+    "disque-externe",
+    "securite"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Collegare il disco esterno o la chiavetta USB al computer.",
+      "Aprire l’esploratore file e trovare il disco esterno.",
+      "Creare una cartella di backup su questo disco.",
+      "Selezionare i documenti importanti e copiarli in questa cartella.",
+      "Verificare che i file siano copiati sul disco esterno."
+    ],
+    "aPrevoir": [
+      "Un disco esterno o una chiavetta USB con spazio sufficiente.",
+      "Una lista delle cartelle o dei file importanti da salvare.",
+      "Un momento tranquillo per lasciare terminare la copia dei file."
+    ],
+    "pointsVigilance": [
+      "Non scollegare il disco durante la copia.",
+      "Espellere sempre il disco correttamente prima di rimuoverlo.",
+      "Verificare di copiare verso il disco esterno e non al contrario."
+    ],
+    "comprendre": [
+      "backup = copia di sicurezza dei file importanti",
+      "disco esterno = supporto collegato via USB per conservare dati",
+      "esploratore file = finestra che mostra le cartelle del computer"
+    ]
   },
   "audio": {}
 }

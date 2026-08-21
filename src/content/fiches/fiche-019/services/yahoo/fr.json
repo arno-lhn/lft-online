@@ -1,7 +1,6 @@
 {
   "nom": "Yahoo",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Télécharger et ouvrir une pièce jointe reçue dans Yahoo Mail.",
   "ficheSynthetique": {
     "essentiel": [],
     "aPrevoir": [],

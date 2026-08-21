@@ -1,14 +1,36 @@
 {
   "slug": "trouver-un-itineraire-avec-google-maps",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Trouver un itinéraire avec Google Maps",
+  "description": "Chercher une adresse, lancer un itinéraire et suivre le trajet avec Google Maps.",
+  "tags": [
+    "google-maps",
+    "itineraire",
+    "carte",
+    "vie-quotidienne"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Ouvrir Google Maps sur son ordinateur ou son téléphone.",
+      "Saisir l’adresse ou le lieu recherché dans la barre de recherche.",
+      "Cliquer sur Itinéraire puis vérifier le point de départ.",
+      "Choisir le mode de transport (voiture, transports, à pied…).",
+      "Lancer le trajet et suivre les indications jusqu’à l’arrivée."
+    ],
+    "aPrevoir": [
+      "Une connexion internet active.",
+      "L’adresse exacte ou le nom du lieu à rejoindre.",
+      "Assez de batterie si l’on utilise le téléphone en déplacement."
+    ],
+    "pointsVigilance": [
+      "Vérifier le bon point de départ avant de lancer l’itinéraire.",
+      "Regarder la durée du trajet et l’heure d’arrivée estimée.",
+      "Ne pas manipuler le téléphone en conduisant, utiliser un support ou un passager."
+    ],
+    "comprendre": [
+      "itinéraire = chemin proposé pour aller d’un point A à un point B",
+      "mode de transport = façon de se déplacer (voiture, bus, à pied, vélo)",
+      "position actuelle = lieu où vous êtes selon la localisation de l’appareil"
+    ]
   },
   "audio": {}
 }

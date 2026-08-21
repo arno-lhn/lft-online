@@ -1,14 +1,36 @@
 {
   "slug": "trovare-un-itinerario-con-google-maps",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Trovare un itinerario con Google Maps",
+  "description": "Cercare un indirizzo, avviare un itinerario e seguire il percorso con Google Maps.",
+  "tags": [
+    "google-maps",
+    "itineraire",
+    "carte",
+    "vie-quotidienne"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire Google Maps sul computer o sul telefono.",
+      "Inserire l’indirizzo o il luogo cercato nella barra di ricerca.",
+      "Cliccare su Indicazioni, poi verificare il punto di partenza.",
+      "Scegliere il mezzo di trasporto: auto, trasporti pubblici, a piedi...",
+      "Avviare il percorso e seguire le indicazioni fino all’arrivo."
+    ],
+    "aPrevoir": [
+      "Una connessione Internet attiva.",
+      "L’indirizzo esatto o il nome del luogo da raggiungere.",
+      "Batteria sufficiente se si usa il telefono durante lo spostamento."
+    ],
+    "pointsVigilance": [
+      "Verificare il punto di partenza giusto prima di avviare l’itinerario.",
+      "Guardare la durata del percorso e l’ora di arrivo stimata.",
+      "Non usare il telefono mentre si guida; usare un supporto o chiedere a un passeggero."
+    ],
+    "comprendre": [
+      "itinerario = percorso proposto per andare da un punto A a un punto B",
+      "mezzo di trasporto = modo di spostarsi, per esempio auto, bus, a piedi o bici",
+      "posizione attuale = luogo in cui ti trovi secondo la localizzazione del dispositivo"
+    ]
   },
   "audio": {}
 }

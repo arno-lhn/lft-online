@@ -1,14 +1,36 @@
 {
   "slug": "download-and-open-a-file-on-your-computer",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Download and open a file on your computer",
+  "description": "Download a file from the Internet and open it on your computer.",
+  "tags": [
+    "ordinateur",
+    "telechargement",
+    "fichiers",
+    "internet"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Click the link or button to download the file.",
+      "Wait for the download to finish in the browser.",
+      "Open the Downloads folder on the computer.",
+      "Find the file in the list.",
+      "Double-click the file to open it."
+    ],
+    "aPrevoir": [
+      "Available space on the computer disk.",
+      "The file name or type: PDF, image, document...",
+      "A working Internet connection."
+    ],
+    "pointsVigilance": [
+      "Only download from trusted websites.",
+      "Check the file name and extension before opening it.",
+      "Do not open a file if you do not know where it comes from."
+    ],
+    "comprendre": [
+      "download = copy a file from the Internet to the computer",
+      "Downloads folder = place where received files are stored",
+      "file extension = end of the file name that shows its type, for example .pdf"
+    ]
   },
   "audio": {}
 }

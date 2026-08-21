@@ -1,12 +1,29 @@
 {
   "nom": "Outlook",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Open Outlook and log in to check your messages.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Open a browser and go to the Outlook login page.",
+      "Click Sign in, then enter your email address.",
+      "Enter your password and confirm.",
+      "Wait for the inbox to appear.",
+      "Click a message to read it."
+    ],
+    "aPrevoir": [
+      "Your Microsoft email address: Outlook, Hotmail, Live or MSN.",
+      "Your Microsoft account password.",
+      "An active Internet connection."
+    ],
+    "pointsVigilance": [
+      "Check that you are on the official Outlook page.",
+      "Never share your password with anyone.",
+      "Log out on a shared computer."
+    ],
+    "comprendre": [
+      "Microsoft account = account used for Outlook and other Microsoft services",
+      "inbox = page where new messages appear",
+      "password = secret code used to access your inbox"
+    ]
   },
   "audio": {}
 }

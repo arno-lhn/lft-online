@@ -1,12 +1,29 @@
 {
   "nom": "Yahoo",
-  "description": "",
-  "descriptionMediation": "",
+  "description": "Inviare un email con uno o più allegati da Yahoo Mail.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire Yahoo Mail e cliccare su Scrivi.",
+      "Inserire l'indirizzo del destinatario e l'oggetto.",
+      "Scrivere un breve messaggio.",
+      "Cliccare sulla graffetta per allegare il file.",
+      "Verificare gli allegati, poi cliccare su Invia."
+    ],
+    "aPrevoir": [
+      "Avere i file già salvati sul computer.",
+      "Conoscere l'indirizzo email del destinatario.",
+      "Avere accesso a Internet."
+    ],
+    "pointsVigilance": [
+      "Controllare che siano allegati i file giusti.",
+      "Non superare la dimensione massima degli allegati.",
+      "Verificare l'ortografia dell'indirizzo del destinatario."
+    ],
+    "comprendre": [
+      "allegato = file aggiunto al messaggio",
+      "graffetta = pulsante usato per allegare un file",
+      "destinatario = persona che riceve l'email"
+    ]
   },
   "audio": {}
 }

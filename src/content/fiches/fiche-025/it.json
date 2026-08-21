@@ -1,14 +1,36 @@
 {
   "slug": "organizzare-file-e-cartelle",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Organizzare file e cartelle",
+  "description": "Creare cartelle chiare per archiviare e ritrovare facilmente i documenti.",
+  "tags": [
+    "ordinateur",
+    "organisation",
+    "dossiers",
+    "documents"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aprire l’esploratore file del computer.",
+      "Creare una nuova cartella nel posto giusto.",
+      "Rinominare la cartella con un nome chiaro, per esempio Impôts 2025.",
+      "Spostare i file nelle cartelle adatte.",
+      "Mettere le cartelle importanti in accesso rapido o sul desktop."
+    ],
+    "aPrevoir": [
+      "Un’idea semplice di classificazione, per tema o per anno.",
+      "Un po’ di tempo per organizzare le prime cartelle.",
+      "Una lista di documenti importanti da raggruppare."
+    ],
+    "pointsVigilance": [
+      "Evitare di moltiplicare sottocartelle troppo profonde.",
+      "Dare nomi precisi alle cartelle per ritrovarsi facilmente.",
+      "Non spostare un file se poi non si sa più dove ritrovarlo."
+    ],
+    "comprendre": [
+      "cartella = scatola virtuale che contiene file",
+      "esploratore file = strumento che permette di vedere cartelle e file",
+      "accesso rapido = scorciatoia verso una cartella usata spesso"
+    ]
   },
   "audio": {}
 }

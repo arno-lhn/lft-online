@@ -1,14 +1,37 @@
 {
   "slug": "iscriversi-e-prendere-appuntamento-su-doctolib",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Iscriversi e prendere appuntamento su Doctolib",
+  "description": "Creare un account Doctolib e prendere appuntamento con un medico online.",
+  "tags": [
+    "doctolib",
+    "rendez-vous-medical",
+    "rdv",
+    "medecin",
+    "sante"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Andare sul sito Doctolib e cliccare su Accedi.",
+      "Cliccare su Iscriviti e inserire le informazioni personali.",
+      "Confermare il numero di telefono con il codice ricevuto via SMS.",
+      "Accedere all’account, poi cercare un medico o uno specialista.",
+      "Scegliere una fascia oraria disponibile e confermare l’appuntamento."
+    ],
+    "aPrevoir": [
+      "Un indirizzo email e un numero di telefono validi.",
+      "Le informazioni personali: nome, data di nascita, indirizzo.",
+      "Un momento tranquillo per leggere e confermare i passaggi."
+    ],
+    "pointsVigilance": [
+      "Verificare di essere sul sito ufficiale di Doctolib.",
+      "Controllare nome del medico, data e ora prima di confermare.",
+      "Conservare SMS o email di conferma per ritrovare l’appuntamento."
+    ],
+    "comprendre": [
+      "account Doctolib = spazio personale per gestire gli appuntamenti medici",
+      "fascia oraria = data e ora precise proposte per un appuntamento",
+      "conferma = messaggio che prova che l’appuntamento è prenotato"
+    ]
   },
   "audio": {}
 }

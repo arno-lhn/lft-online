@@ -1,6 +1,11 @@
 {
   "slug": "send-an-email-with-attachments",
-  "titre": "",
-  "serviceQuestion": "",
-  "tags": []
+  "titre": "Send an email with attachments",
+  "serviceQuestion": "Which email service do you use?",
+  "tags": [
+    "email",
+    "pieces-jointes",
+    "envoi-email",
+    "messagerie"
+  ]
 }

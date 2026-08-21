@@ -1,14 +1,36 @@
 {
   "slug": "utiliser-franceconnect-pour-se-connecter",
-  "titre": "",
-  "description": "",
-  "descriptionMediation": "",
-  "tags": [],
+  "titre": "Utiliser FranceConnect pour se connecter",
+  "description": "Se connecter à un service public en ligne avec FranceConnect.",
+  "tags": [
+    "franceconnect",
+    "services-publics",
+    "connexion",
+    "demarches"
+  ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Aller sur le site du service souhaité.",
+      "Cliquer sur le bouton FranceConnect.",
+      "Choisir un compte proposé (impôts, Ameli, La Poste…).",
+      "Saisir ses identifiants de ce compte et valider.",
+      "Accepter la connexion pour accéder au service."
+    ],
+    "aPrevoir": [
+      "Au moins un compte déjà créé (impôts, Ameli, La Poste…).",
+      "Identifiant et mot de passe de ce compte.",
+      "Accès à sa messagerie si un code de sécurité est envoyé."
+    ],
+    "pointsVigilance": [
+      "Vérifier que l’adresse du site est correcte avant de se connecter.",
+      "Ne jamais donner son mot de passe par téléphone ou par mail.",
+      "Se déconnecter après usage sur un ordinateur partagé."
+    ],
+    "comprendre": [
+      "FranceConnect = bouton pour se connecter avec un compte déjà existant",
+      "identifiants = nom d’utilisateur et mot de passe d’un compte en ligne",
+      "FranceConnect+ = version plus sécurisée pour des démarches sensibles"
+    ]
   },
   "audio": {}
 }
