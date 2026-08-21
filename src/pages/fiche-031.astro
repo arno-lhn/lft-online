@@ -1,5 +1,10 @@
 ---
 import FicheContent from "../components/fiche/FicheContent.astro";
+import type {
+  FicheAudio,
+  FicheServiceLocale,
+  FicheSource,
+} from "../types/fiche";
 
 import meta from "../content/fiches/fiche-031/meta.json";
 import fr from "../content/fiches/fiche-031/fr.json";
@@ -12,20 +17,16 @@ const services = [
   {
     id: "credit-mutuel",
     nom: creditMutuelFr.nom,
-    source: creditMutuelSource,
-    content: creditMutuelFr,
-    audioFallbackFr: "resume" in creditMutuelFr.audio
-      ? creditMutuelFr.audio.resume
-      : undefined,
+    source: creditMutuelSource as FicheSource,
+    content: creditMutuelFr as FicheServiceLocale,
+    audioFallbackFr: (creditMutuelFr.audio as FicheAudio).resume,
   },
   {
     id: "credit-agricole",
     nom: creditAgricoleFr.nom,
-    source: creditAgricoleSource,
-    content: creditAgricoleFr,
-    audioFallbackFr: "resume" in creditAgricoleFr.audio
-      ? creditAgricoleFr.audio.resume
-      : undefined,
+    source: creditAgricoleSource as FicheSource,
+    content: creditAgricoleFr as FicheServiceLocale,
+    audioFallbackFr: (creditAgricoleFr.audio as FicheAudio).resume,
   },
 ];
 ---
