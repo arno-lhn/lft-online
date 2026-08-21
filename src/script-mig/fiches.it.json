@@ -1,0 +1,1362 @@
+{
+  "fiches": [],
+  "translations": [
+    {
+      "id": "fiche-002",
+      "slug": "accedere-al-proprio-account-ameli",
+      "titre": "Accedere al proprio account ameli",
+      "description": "Accedere al proprio account ameli usando un codice di sicurezza ricevuto via email.",
+      "descriptionMediation": "Questo tutorial mostra come accedere al proprio account ameli con identificativo e password. Spiega come ricevere un codice di sicurezza via email e dove trovarlo. Mostra come verificare che l'indirizzo email visualizzato sia quello corretto. Spiega come inserire il codice nella pagina di accesso. Spiega cosa fare se l'email non arriva o se il tempo indicato è scaduto. Mostra anche come attivare un accesso più semplice con la biometria su smartphone.",
+      "duree": "3 minuti e 52 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Andare sul sito dell'account ameli e inserire identificativo e password.",
+          "Verificare che l'indirizzo email visualizzato sia il proprio.",
+          "Richiedere l'invio del codice di sicurezza, poi aprire la propria email.",
+          "Leggere l'email ricevuta e annotare il codice di sicurezza.",
+          "Tornare sulla pagina ameli e inserire il codice per accedere."
+        ],
+        "aPrevoir": [
+          "Avere accesso alla casella email associata all'account ameli.",
+          "Tenere aperta la pagina di accesso mentre si consulta l'email.",
+          "Avere lo smartphone a portata di mano se si vuole attivare la biometria."
+        ],
+        "pointsVigilance": [
+          "Controllare anche la cartella spam se l'email non arriva.",
+          "Inserire il codice entro il tempo indicato, altrimenti richiedere un nuovo codice.",
+          "Evitare errori di digitazione per non bloccare l'account per alcuni minuti."
+        ],
+        "comprendre": [
+          "codice di sicurezza = serie di cifre inviata via email per verificare la tua identità.",
+          "biometria = accesso con impronta digitale o riconoscimento del viso.",
+          "spam = cartella in cui alcune email possono essere spostate automaticamente."
+        ]
+      }
+    },
+    {
+      "id": "fiche-003",
+      "slug": "scaricare-un-attestato-di-diritti-ameli",
+      "titre": "Scaricare un attestato di diritti Ameli",
+      "description": "Recuperare rapidamente il proprio attestato di diritti Ameli in formato PDF.",
+      "descriptionMediation": "Il tutorial mostra come aprire il proprio account online. Spiega dove cliccare per accedere alla sezione Attestato di diritti. Mostra come scegliere la persona giusta del nucleo familiare. Spiega come scaricare il documento in formato PDF. Mostra anche come ritrovarlo sullo smartphone per stamparlo o inviarlo per email.",
+      "duree": "1 minuto e 32 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Accedi al tuo account Ameli.",
+          "Clicca sulla sezione Attestato di diritti.",
+          "Seleziona la persona del nucleo familiare interessata.",
+          "Scarica l'attestato in formato PDF.",
+          "Stampa o invia l'attestato per email."
+        ],
+        "aPrevoir": [
+          "Avere il proprio identificativo e password Ameli.",
+          "Avere accesso alla propria casella di posta se si vuole inviare il documento.",
+          "Disporre di una stampante per una copia cartacea."
+        ],
+        "pointsVigilance": [
+          "Selezionare bene la persona giusta del nucleo prima di validare.",
+          "Non chiudere la pagina durante il download del PDF.",
+          "Su smartphone, verificare dove si trova il file scaricato."
+        ],
+        "comprendre": [
+          "attestato di diritti = documento che prova che sei effettivamente assicurato",
+          "PDF = formato di file pratico per leggere e stampare un documento",
+          "account Ameli = spazio online per gestire le pratiche con l'Assurance Maladie"
+        ]
+      }
+    },
+    {
+      "id": "fiche-004",
+      "slug": "attivare-mon-espace-sante",
+      "titre": "Attivare Mon Espace Santé",
+      "description": "Attivare il proprio spazio Mon Espace Santé per accedere ai propri documenti medici.",
+      "descriptionMediation": "Questo tutorial mostra come accedere al servizio con la carte Vitale. Spiega come inserire le informazioni personali. Mostra come ricevere un codice e inserirlo per confermare la propria identità. Spiega come creare un identificativo e una password. Mostra poi come accedere al proprio spazio per ritrovare e conservare i documenti sanitari.",
+      "duree": "2 minuti e 36 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Andare sul sito o sull'app Mon Espace Santé.",
+          "Inserire le informazioni richieste con la carte Vitale.",
+          "Scegliere di ricevere un codice, poi inserirlo per confermare l'identità.",
+          "Creare un identificativo e una password.",
+          "Aprire il proprio spazio per vedere e conservare i documenti sanitari."
+        ],
+        "aPrevoir": [
+          "Avere la carte Vitale a portata di mano.",
+          "Avere accesso al telefono o alla propria email.",
+          "Prevedere qualche minuto tranquillo per terminare l'attivazione."
+        ],
+        "pointsVigilance": [
+          "Inserire senza errori i numeri e le informazioni personali.",
+          "Verificare che i recapiti visualizzati siano corretti.",
+          "Rispettare le regole indicate per la password."
+        ],
+        "comprendre": [
+          "Mon Espace Santé = libretto sanitario digitale personale.",
+          "carte Vitale = carta che contiene le tue informazioni di assicurato.",
+          "codice di conferma = codice ricevuto per verificare la tua identità."
+        ]
+      }
+    },
+    {
+      "id": "fiche-005",
+      "slug": "creare-un-account-caf",
+      "titre": "Creare un account CAF",
+      "description": "Creare il proprio account CAF online per gestire i propri diritti e sussidi.",
+      "descriptionMediation": "Questo tutorial mostra come accedere al sito della CAF. Spiega come aprire la pagina di creazione dell'account. Mostra come compilare le informazioni di stato civile e di contatto. Spiega come ricevere un codice via email e inserirlo. Infine, mostra come scegliere una password per completare la creazione dell'account.",
+      "duree": "9 minuti e 28 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Andare sul sito della CAF e aprire la pagina Il mio account.",
+          "Cliccare su Creare un account.",
+          "Compilare le informazioni di stato civile e di contatto.",
+          "Ricevere un codice via email e inserirlo sul sito.",
+          "Scegliere una password per completare la creazione."
+        ],
+        "aPrevoir": [
+          "Avere il proprio numero di previdenza sociale, se possibile.",
+          "Avere accesso alla propria casella email durante l'iscrizione.",
+          "Preparare una password semplice da ricordare e difficile da indovinare."
+        ],
+        "pointsVigilance": [
+          "Inserire le informazioni esattamente come sui documenti ufficiali.",
+          "Verificare l'indirizzo email prima di confermare.",
+          "Conservare la password in un luogo sicuro."
+        ],
+        "comprendre": [
+          "account CAF = spazio online per seguire i propri diritti e pagamenti.",
+          "codice di verifica = codice ricevuto via email per confermare la propria identità.",
+          "password = serie di caratteri per proteggere l'accesso all'account."
+        ]
+      }
+    },
+    {
+      "id": "fiche-006",
+      "slug": "accedere-al-proprio-account-caf",
+      "titre": "Accedere al proprio account CAF",
+      "description": "Accedere al proprio account CAF per consultare e gestire il proprio fascicolo.",
+      "descriptionMediation": "Questo tutorial mostra come accedere alla pagina Il mio account della CAF. Spiega come inserire il proprio numero di previdenza sociale e la password. Mostra come arrivare alla home dell'account. Spiega come aprire le sezioni principali per vedere i pagamenti e le pratiche. Mostra come ritrovare le informazioni utili del proprio fascicolo.",
+      "duree": "2 minuti e 43 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Andare sul sito della CAF e cliccare su Il mio account.",
+          "Inserire le 13 cifre del proprio numero di previdenza sociale.",
+          "Inserire la password, poi cliccare su Accedere.",
+          "Accedere alla home dell'account.",
+          "Aprire le sezioni per vedere i pagamenti e le pratiche."
+        ],
+        "aPrevoir": [
+          "Avere il proprio numero di previdenza sociale a portata di mano.",
+          "Conoscere la password CAF o poterla recuperare.",
+          "Essere in un luogo tranquillo per inserire le informazioni."
+        ],
+        "pointsVigilance": [
+          "Verificare le cifre del numero di previdenza sociale prima di confermare.",
+          "Non inserire la password su un computer condiviso non sicuro.",
+          "Disconnettersi dopo la consultazione, soprattutto su un computer pubblico."
+        ],
+        "comprendre": [
+          "Il mio account = spazio online per seguire il proprio fascicolo CAF.",
+          "numero di previdenza sociale = identificativo usato per accedere.",
+          "password = codice segreto per proteggere l'accesso all'account."
+        ]
+      }
+    },
+    {
+      "id": "fiche-007",
+      "slug": "creare-un-account-impots-gouv",
+      "titre": "Creare un account impots.gouv",
+      "description": "Creare il proprio spazio personale su impots.gouv.fr per accedere ai servizi fiscali francesi.",
+      "descriptionMediation": "Crei il tuo spazio personale su impots.gouv.fr. Prima prepari le informazioni utili. Poi compili gli identificativi e il tuo indirizzo email. Scegli una password e confermi. Infine, confermi la creazione dell'account con l'email ricevuta.",
+      "duree": "4 minuti e 30 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Preparare il proprio numero fiscale, il reddito fiscale di riferimento e il numero di accesso online.",
+          "Andare su impots.gouv.fr e aprire lo spazio particulier.",
+          "Inserire il numero fiscale e la password.",
+          "Inserire l'indirizzo email, confermarlo, poi scegliere una password.",
+          "Confermare l'email ricevuta per terminare la creazione dell'account."
+        ],
+        "aPrevoir": [
+          "I propri avvisi o documenti fiscali francesi.",
+          "Un indirizzo email accessibile.",
+          "Qualcosa per annotare la password."
+        ],
+        "pointsVigilance": [
+          "Verificare le informazioni prima di validare.",
+          "Conservare la password in un luogo sicuro.",
+          "Aprire l'email di conferma e cliccare sul link."
+        ],
+        "comprendre": [
+          "numero fiscale = identificativo personale per il fisco francese",
+          "reddito fiscale di riferimento = importo indicato sull'avviso di imposta",
+          "password = codice segreto per accedere all'account"
+        ]
+      }
+    },
+    {
+      "id": "fiche-008",
+      "slug": "dichiarare-i-propri-redditi-online",
+      "titre": "Dichiarare i propri redditi online",
+      "description": "Compilare e inviare la propria dichiarazione dei redditi online su impots.gouv.fr.",
+      "descriptionMediation": "Accedi al tuo spazio online per dichiarare i redditi. Verifichi le informazioni già compilate. Modifichi la situazione familiare se necessario. Confronti gli importi con la busta paga. Correggi le caselle necessarie, poi confermi la dichiarazione.",
+      "duree": "3 minuti e 13 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Accedere al proprio spazio su impots.gouv.fr.",
+          "Aprire la dichiarazione online.",
+          "Verificare gli importi precompilati con la busta paga.",
+          "Adattare la situazione familiare se necessario.",
+          "Correggere le caselle necessarie, poi confermare la dichiarazione."
+        ],
+        "aPrevoir": [
+          "Identificativi per accedere al proprio account online.",
+          "Busta paga di dicembre dell'anno interessato.",
+          "Lista di eventuali conti bancari all'estero."
+        ],
+        "pointsVigilance": [
+          "Confrontare gli importi precompilati con la busta paga.",
+          "Verificare la situazione familiare: matrimonio, divorzio, figli.",
+          "Dichiarare i conti all'estero se se ne possiedono."
+        ],
+        "comprendre": [
+          "importi precompilati = cifre già inserite dall'amministrazione",
+          "situazione familiare = informazioni su coppia e figli",
+          "conti all'estero = conti bancari fuori dalla Francia"
+        ]
+      }
+    },
+    {
+      "id": "fiche-009",
+      "slug": "usare-franceconnect-per-accedere",
+      "titre": "Usare FranceConnect per accedere",
+      "description": "Accedere a un servizio pubblico online con FranceConnect.",
+      "descriptionMediation": "Impari a usare FranceConnect per accedere. Scegli un account già esistente per identificarti. Poi puoi accedere più facilmente a diversi servizi online. Vedi la differenza tra FranceConnect semplice e la versione rinforzata.",
+      "duree": "7 minuti",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Andare sul sito del servizio desiderato.",
+          "Cliccare sul pulsante FranceConnect.",
+          "Scegliere un account proposto: impots.gouv.fr, Ameli, La Poste...",
+          "Inserire gli identificativi di quell'account e confermare.",
+          "Accettare la connessione per accedere al servizio."
+        ],
+        "aPrevoir": [
+          "Almeno un account già creato: impots.gouv.fr, Ameli, La Poste...",
+          "Identificativo e password di quell'account.",
+          "Accesso alla propria email se viene inviato un codice di sicurezza."
+        ],
+        "pointsVigilance": [
+          "Verificare che l'indirizzo del sito sia corretto prima di accedere.",
+          "Non dare mai la password per telefono o via email.",
+          "Disconnettersi dopo l'uso su un computer condiviso."
+        ],
+        "comprendre": [
+          "FranceConnect = pulsante per accedere con un account già esistente",
+          "identificativi = nome utente e password di un account online",
+          "FranceConnect+ = versione più sicura per pratiche sensibili"
+        ]
+      }
+    },
+    {
+      "id": "fiche-010",
+      "slug": "fare-la-carte-grise-online",
+      "titre": "Fare la carte grise online",
+      "description": "Richiedere online la carte grise per un veicolo.",
+      "descriptionMediation": "Vedi come fare una richiesta di carte grise online. Inizi indicando la targa e il dipartimento. Completi le informazioni sul veicolo e sul titolare. Paghi online. Carichi i documenti richiesti per finalizzare il fascicolo.",
+      "duree": "5 minuti e 46 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Indicare la targa e il dipartimento.",
+          "Verificare e completare le informazioni sul veicolo.",
+          "Inserire le informazioni del titolare della carte grise.",
+          "Pagare online la richiesta di carte grise.",
+          "Caricare i giustificativi richiesti, poi confermare il fascicolo."
+        ],
+        "aPrevoir": [
+          "Vecchia carte grise e certificato di cessione.",
+          "Documento d'identità, patente di guida e giustificativo di domicilio.",
+          "Attestato di assicurazione e controllo tecnico valido."
+        ],
+        "pointsVigilance": [
+          "Inserire esattamente la targa e i dati del veicolo.",
+          "Allegare documenti leggibili, senza cancellature.",
+          "Conservare la prova di pagamento e il tracciamento della richiesta."
+        ],
+        "comprendre": [
+          "certificato di cessione = documento che prova la vendita del veicolo",
+          "giustificativo di domicilio = documento che prova dove abiti",
+          "caricare = inviare un documento dal computer al sito"
+        ]
+      }
+    },
+    {
+      "id": "fiche-011",
+      "slug": "creare-un-fascicolo-mdph-online",
+      "titre": "Creare un fascicolo MDPH online",
+      "description": "Creare, compilare e inviare un fascicolo MDPH online.",
+      "descriptionMediation": "Crei il tuo account per accedere al servizio MDPH online. Ti connetti al tuo spazio personale. Compili le pagine del fascicolo passo dopo passo. Aggiungi i documenti richiesti. Firmi il fascicolo online e lo invii.",
+      "duree": "17 minuti e 16 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Creare un account MDPH online o accedere al proprio spazio.",
+          "Iniziare un nuovo fascicolo di richiesta.",
+          "Compilare le informazioni personali e la situazione di disabilità.",
+          "Descrivere i propri bisogni e le difficoltà quotidiane.",
+          "Allegare i giustificativi, firmare online e inviare il fascicolo."
+        ],
+        "aPrevoir": [
+          "Documento di identità e giustificativo di domicilio.",
+          "Certificato medico recente ed eventuali referti.",
+          "Lista degli aiuti o adattamenti richiesti."
+        ],
+        "pointsVigilance": [
+          "Verificare ogni pagina prima di passare alla successiva.",
+          "Conservare una copia dei documenti inviati.",
+          "Annotare i propri identificativi e password per tornare sul fascicolo."
+        ],
+        "comprendre": [
+          "MDPH = ente francese che valuta i diritti legati alla disabilità",
+          "certificato medico = documento compilato da un medico sulla tua salute",
+          "firma elettronica = validazione online che sostituisce la firma cartacea"
+        ]
+      }
+    },
+    {
+      "id": "fiche-012",
+      "slug": "riconoscere-una-falsa-email-phishing",
+      "titre": "Riconoscere una falsa email (phishing)",
+      "description": "Individuare una falsa email per evitare le truffe online.",
+      "descriptionMediation": "Impari a riconoscere un messaggio sospetto. Guardi l’indirizzo del mittente e il contenuto dell’email. Verifichi i link prima di cliccare. Eviti di dare informazioni personali. Mantieni l’abitudine di non agire di fretta.",
+      "duree": "Guida testuale",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Verificare l’indirizzo del mittente.",
+          "Leggere il messaggio senza cliccare.",
+          "Non dare mai informazioni sensibili.",
+          "Non aprire un link sospetto.",
+          "Diffidare di un tono urgente."
+        ],
+        "aPrevoir": [
+          "Prendersi il tempo necessario.",
+          "Avere accesso alla propria casella email.",
+          "Poter confrontare con un messaggio abituale."
+        ],
+        "pointsVigilance": [
+          "Indirizzo strano o diverso.",
+          "Richiesta di denaro o di codici.",
+          "Link strano o abbreviato."
+        ],
+        "comprendre": [
+          "phishing = truffa tramite messaggio per rubare informazioni.",
+          "mittente = persona o servizio che invia l’email.",
+          "link sospetto = indirizzo web che non sembra normale."
+        ]
+      }
+    },
+    {
+      "id": "fiche-013",
+      "slug": "riconoscere-un-falso-sms-smishing",
+      "titre": "Riconoscere un falso SMS (smishing)",
+      "description": "Riconoscere un SMS fraudolento e sapere come reagire.",
+      "descriptionMediation": "Impari a riconoscere i falsi SMS ricevuti. Impari come proteggerti e come segnalarli. L’obiettivo è evitare di cliccare troppo in fretta e verificare il messaggio prima di agire.",
+      "duree": "8 minuti e 27 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Non cliccare mai su un link in un SMS dubbio.",
+          "Gli organismi ufficiali non chiedono mai i tuoi codici via SMS.",
+          "Verifica sempre il mittente del messaggio.",
+          "In caso di dubbio, contatta direttamente l’organismo."
+        ],
+        "aPrevoir": [
+          "Prendersi il tempo di leggere il messaggio senza fretta.",
+          "Avere il riflesso di verificare sul sito ufficiale.",
+          "Conoscere il numero 33700 per segnalare un SMS sospetto."
+        ],
+        "pointsVigilance": [
+          "Un SMS può mostrare un falso nome di mittente.",
+          "Non richiamare mai un numero sconosciuto indicato in un SMS.",
+          "Se hai cliccato, cambia subito le password."
+        ],
+        "comprendre": [
+          "smishing = truffa via SMS per rubare le tue informazioni",
+          "phishing = tecnica per ingannarti imitando un servizio ufficiale",
+          "33700 = numero ufficiale per segnalare gli SMS sospetti"
+        ]
+      },
+      "resumeAudio": "/audio/fiches/it/test_it.mp3"
+    },
+    {
+      "id": "fiche-014",
+      "slug": "gestire-le-password-con-una-cassaforte",
+      "titre": "Gestire le password con una cassaforte",
+      "description": "Usare un gestore per tenere le password al sicuro.",
+      "descriptionMediation": "Scopri una cassaforte per conservare le password. Crei una password principale solida. Salvi i tuoi identificativi nella cassaforte. Lasci che lo strumento compili le password al tuo posto. Così hai meno password da ricordare.",
+      "duree": "5 minuti e 03 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Installare un gestore di password sul proprio dispositivo.",
+          "Creare una password principale lunga e difficile da indovinare.",
+          "Aprire la cassaforte con la password principale.",
+          "Aggiungere gli identificativi: sito, nome utente e password.",
+          "Lasciare che il gestore compili le password sui siti."
+        ],
+        "aPrevoir": [
+          "Una frase facile da ricordare per creare la password principale.",
+          "La lista di alcuni siti usati spesso.",
+          "Una sola password principale da memorizzare."
+        ],
+        "pointsVigilance": [
+          "Non condividere mai la password principale.",
+          "Non conservare la password principale scritta in chiaro su un foglio.",
+          "Bloccare la cassaforte quando si lascia il computer o il telefono."
+        ],
+        "comprendre": [
+          "gestore di password = cassaforte che conserva i tuoi codici",
+          "password principale = unica password per aprire la cassaforte",
+          "identificativi = nome utente e password di un account"
+        ]
+      }
+    },
+    {
+      "id": "fiche-015",
+      "slug": "evitare-pirataggio-e-truffe-online",
+      "titre": "Evitare pirataggio e truffe online",
+      "description": "Adottare buone abitudini per proteggersi dal pirataggio e dalle truffe.",
+      "descriptionMediation": "Impari a riconoscere i messaggi sospetti. Verifichi i mittenti prima di aprire un’email o un link. Adotti buone abitudini per le password. Aggiorni i dispositivi e l’antivirus. Usi preferibilmente siti e connessioni sicuri.",
+      "duree": "10 minuti e 08 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Verificare il mittente prima di aprire un’email o un allegato.",
+          "Non cliccare su un link ricevuto se si ha un dubbio.",
+          "Usare password forti e diverse per gli account importanti.",
+          "Aggiornare regolarmente dispositivi e antivirus.",
+          "Verificare che il sito sia sicuro prima di inserire informazioni sensibili."
+        ],
+        "aPrevoir": [
+          "Un indirizzo email che si consulta regolarmente.",
+          "Un antivirus installato sul computer o sul telefono.",
+          "Una lista dei propri account online importanti."
+        ],
+        "pointsVigilance": [
+          "Non dare mai codici o password via email o telefono.",
+          "Diffidare dei messaggi che chiedono di agire in fretta o parlano di urgenza.",
+          "Verificare l’indirizzo del sito, l’ortografia e https prima di pagare o accedere."
+        ],
+        "comprendre": [
+          "phishing = falso messaggio che imita un servizio per rubare informazioni",
+          "sito sicuro = indirizzo che inizia con https e mostra un lucchetto",
+          "antivirus = programma che aiuta a bloccare i software dannosi"
+        ]
+      }
+    },
+    {
+      "id": "fiche-016",
+      "slug": "creare-un-indirizzo-email",
+      "titre": "Creare un indirizzo email",
+      "description": "Creare un indirizzo email gratuito per usare i servizi online.",
+      "descriptionMediation": "Apri la pagina di creazione dell'account. Inserisci le informazioni richieste, come nome e cognome. Scegli un indirizzo Gmail. Crei una password abbastanza sicura. Confermi per attivare il nuovo indirizzo email.",
+      "duree": "3 minuti e 40 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Aprire la pagina di creazione dell'account.",
+          "Inserire le informazioni personali richieste.",
+          "Scegliere un indirizzo email disponibile.",
+          "Creare una password sicura.",
+          "Confermare per attivare il nuovo indirizzo email."
+        ],
+        "aPrevoir": [
+          "Nome, cognome e data di nascita da inserire.",
+          "Un'idea per l'indirizzo email desiderato.",
+          "Una password lunga e facile da ricordare per te."
+        ],
+        "pointsVigilance": [
+          "Annotare l'indirizzo email esatto e la password.",
+          "Non condividere la password con altre persone.",
+          "Scegliere una password difficile da indovinare."
+        ],
+        "comprendre": [
+          "indirizzo email = indirizzo usato per inviare e ricevere messaggi",
+          "password = codice segreto per accedere alla casella email",
+          "account = spazio personale per accedere a un servizio"
+        ]
+      },
+      "serviceQuestion": "Su quale servizio vuoi creare un indirizzo?",
+      "services": {
+        "gmail": {
+          "description": "Creare un indirizzo Gmail gratuito per usare i servizi online.",
+          "descriptionMediation": "Apri la pagina di creazione dell'account Google. Inserisci nome, cognome e i campi richiesti. Scegli il nuovo indirizzo Gmail. Crei una password e la confermi. Completi gli ultimi passaggi per attivare l'account.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire la pagina di creazione dell'account Google.",
+              "Inserire nome, cognome e campi obbligatori.",
+              "Scegliere un indirizzo Gmail disponibile.",
+              "Creare una password e confermarla.",
+              "Confermare per terminare la creazione dell'account."
+            ],
+            "aPrevoir": [
+              "Nome, cognome e data di nascita da inserire.",
+              "Un'idea di indirizzo Gmail da usare.",
+              "Una password lunga e facile da ricordare per te."
+            ],
+            "pointsVigilance": [
+              "Annotare l'indirizzo Gmail esatto e la password.",
+              "Non condividere la password con altre persone.",
+              "Scegliere una password difficile da indovinare."
+            ],
+            "comprendre": [
+              "indirizzo Gmail = nome utente seguito da @gmail.com",
+              "password = codice segreto per accedere alla posta",
+              "account Google = account che permette di usare Gmail e altri servizi Google"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Creare un indirizzo Yahoo Mail gratuito per inviare e ricevere email.",
+          "descriptionMediation": "Il tutorial mostra come creare un indirizzo Yahoo Mail. Vai sul sito Yahoo, compili il modulo, scegli un indirizzo email, crei una password sicura e confermi l'account.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire la pagina di creazione dell'account Yahoo Mail.",
+              "Inserire le informazioni personali richieste.",
+              "Scegliere un indirizzo Yahoo disponibile.",
+              "Creare una password sicura.",
+              "Confermare per terminare la creazione dell'account."
+            ],
+            "aPrevoir": [
+              "Nome, cognome e data di nascita da inserire.",
+              "Un'idea per l'indirizzo Yahoo desiderato.",
+              "Un numero di telefono se Yahoo chiede una verifica."
+            ],
+            "pointsVigilance": [
+              "Controllare l'indirizzo email esatto prima di confermare.",
+              "Conservare la password in un luogo sicuro.",
+              "Non condividere il codice di verifica se viene inviato."
+            ],
+            "comprendre": [
+              "Yahoo Mail = servizio email di Yahoo",
+              "codice di verifica = codice usato per controllare la tua identità",
+              "casella di posta = luogo dove arrivano le nuove email"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Creare un indirizzo Outlook gratuito per inviare e ricevere email.",
+          "descriptionMediation": "Il tutorial mostra come creare un indirizzo Outlook. Vai sulla pagina Outlook o account Microsoft, compili il modulo, scegli un indirizzo email, crei una password sicura e confermi l'account.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire la pagina di creazione dell'account Outlook o Microsoft.",
+              "Scegliere un nuovo indirizzo email.",
+              "Inserire le informazioni richieste.",
+              "Creare una password sicura.",
+              "Confermare per terminare la creazione dell'account."
+            ],
+            "aPrevoir": [
+              "Un'idea per l'indirizzo Outlook desiderato.",
+              "Una password lunga e facile da ricordare per te.",
+              "Un numero di telefono o un'altra email se Microsoft chiede una verifica."
+            ],
+            "pointsVigilance": [
+              "Controllare l'indirizzo email esatto prima di confermare.",
+              "Conservare la password in un luogo sicuro.",
+              "Non condividere un codice di verifica con nessuno."
+            ],
+            "comprendre": [
+              "Outlook = servizio email di Microsoft",
+              "account Microsoft = account usato per Outlook e altri servizi Microsoft",
+              "password = codice segreto per proteggere l'account"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-017",
+      "slug": "accedere-alla-propria-casella-email",
+      "titre": "Accedere alla propria casella email",
+      "description": "Accedere alla propria casella email per leggere e gestire i messaggi.",
+      "descriptionMediation": "Apri la posta elettronica su computer o dispositivo mobile. Inserisci indirizzo email e password. Accedi alla casella di posta per leggere i messaggi. Poi puoi rispondere, eliminare o archiviare le email.",
+      "duree": "2 minuti e 32 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Aprire il sito o l'app della posta elettronica.",
+          "Inserire l'indirizzo email.",
+          "Inserire la password.",
+          "Accedere alla casella di posta.",
+          "Aprire un messaggio per leggerlo."
+        ],
+        "aPrevoir": [
+          "Il proprio indirizzo email completo.",
+          "La password della posta elettronica.",
+          "Una connessione Internet attiva."
+        ],
+        "pointsVigilance": [
+          "Verificare di essere sulla pagina ufficiale.",
+          "Non condividere mai la password con nessuno.",
+          "Disconnettersi su un computer condiviso."
+        ],
+        "comprendre": [
+          "indirizzo email = indirizzo usato per ricevere messaggi",
+          "password = codice segreto per accedere all'account",
+          "casella di posta = luogo dove arrivano i nuovi messaggi"
+        ]
+      },
+      "serviceQuestion": "Quale servizio email usi?",
+      "services": {
+        "gmail": {
+          "description": "Aprire Gmail e accedere per leggere i messaggi.",
+          "descriptionMediation": "Accedi a Gmail da un browser o dall'app. Inserisci indirizzo Gmail e password. Confermi per arrivare alla casella di posta. Apri un messaggio per leggerlo. Poi puoi rispondere o eliminare il messaggio.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire un browser o l'app Gmail.",
+              "Inserire l'indirizzo Gmail, poi premere Avanti.",
+              "Inserire la password e confermare l'accesso.",
+              "Attendere la visualizzazione della casella di posta.",
+              "Cliccare su un messaggio per leggerlo."
+            ],
+            "aPrevoir": [
+              "Il proprio indirizzo Gmail completo.",
+              "La password dell'account Google.",
+              "Una connessione Internet attiva."
+            ],
+            "pointsVigilance": [
+              "Verificare di essere sulla pagina ufficiale di Gmail.",
+              "Non condividere mai la password con nessuno.",
+              "Disconnettersi su un computer condiviso."
+            ],
+            "comprendre": [
+              "indirizzo Gmail = nome seguito da @gmail.com per ricevere email",
+              "password = codice segreto per accedere all'account",
+              "casella di posta = luogo dove arrivano i nuovi messaggi"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Aprire Yahoo Mail e accedere per consultare i messaggi.",
+          "descriptionMediation": "Accedi a Yahoo Mail da un browser o dall'app. Inserisci indirizzo Yahoo e password. Confermi per arrivare alla casella di posta. Apri un messaggio per leggerlo. Poi puoi rispondere o eliminare i messaggi che non servono più.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire un browser o l'app Yahoo Mail.",
+              "Inserire l'indirizzo Yahoo, poi cliccare su Avanti o Accedi.",
+              "Inserire la password e confermare.",
+              "Attendere la visualizzazione della casella di posta.",
+              "Cliccare su un messaggio per leggerlo."
+            ],
+            "aPrevoir": [
+              "Il proprio indirizzo Yahoo completo.",
+              "La password di Yahoo Mail.",
+              "Una connessione Internet attiva."
+            ],
+            "pointsVigilance": [
+              "Verificare di essere sulla pagina ufficiale di Yahoo Mail.",
+              "Non condividere mai la password con nessuno.",
+              "Disconnettersi su un computer condiviso."
+            ],
+            "comprendre": [
+              "indirizzo Yahoo = indirizzo email che spesso termina con @yahoo.com",
+              "password = codice segreto per accedere alla casella email",
+              "casella di posta = pagina dove si vedono i nuovi messaggi"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Aprire Outlook e accedere per consultare i messaggi.",
+          "descriptionMediation": "Accedi a Outlook da un browser. Inserisci indirizzo email Microsoft e password. Confermi l'accesso. Arrivi alla casella di posta. Apri un messaggio per leggerlo, poi puoi rispondere o eliminarlo.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire un browser e andare alla pagina di accesso Outlook.",
+              "Cliccare su Accedi, poi inserire l'indirizzo email.",
+              "Inserire la password e confermare.",
+              "Attendere la visualizzazione della casella di posta.",
+              "Cliccare su un messaggio per leggerlo."
+            ],
+            "aPrevoir": [
+              "Il proprio indirizzo email Microsoft: Outlook, Hotmail, Live o MSN.",
+              "La password dell'account Microsoft.",
+              "Una connessione Internet attiva."
+            ],
+            "pointsVigilance": [
+              "Verificare di essere sulla pagina ufficiale di Outlook.",
+              "Non condividere mai la password con nessuno.",
+              "Disconnettersi su un computer condiviso."
+            ],
+            "comprendre": [
+              "account Microsoft = account usato per Outlook e altri servizi Microsoft",
+              "casella di posta = pagina dove si vedono i nuovi messaggi",
+              "password = codice segreto per accedere alla casella email"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-018",
+      "slug": "inviare-un-email-con-allegati",
+      "titre": "Inviare un email con allegati",
+      "description": "Inviare un email con un documento, una foto o più file.",
+      "descriptionMediation": "Impari a scrivere un nuovo messaggio. Aggiungi l'indirizzo del destinatario, un oggetto e poche parole. Clicchi sulla graffetta per scegliere un file dal computer. Aspetti che il file venga caricato. Poi invii il messaggio con il suo allegato.",
+      "duree": "5 minuti",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Creare un nuovo messaggio.",
+          "Inserire l'indirizzo del destinatario e l'oggetto.",
+          "Scrivere un breve messaggio.",
+          "Cliccare sulla graffetta e scegliere il file.",
+          "Attendere il caricamento, poi inviare."
+        ],
+        "aPrevoir": [
+          "Avere il file già salvato sul dispositivo.",
+          "Conoscere l'indirizzo email del destinatario.",
+          "Essere connessi al proprio account email."
+        ],
+        "pointsVigilance": [
+          "Verificare il destinatario giusto prima di inviare.",
+          "Controllare che sia allegato il file corretto.",
+          "Non chiudere la finestra durante il caricamento."
+        ],
+        "comprendre": [
+          "allegato = file aggiunto all'email",
+          "graffetta = pulsante usato per aggiungere un file",
+          "destinatario = persona che riceve l'email"
+        ]
+      },
+      "serviceQuestion": "Quale servizio email usi?",
+      "services": {
+        "gmail": {
+          "description": "Inviare un email con uno o più allegati da Gmail.",
+          "descriptionMediation": "Apri Gmail e crei un nuovo messaggio. Scrivi indirizzo del destinatario, oggetto e testo. Clicchi sulla graffetta per scegliere uno o più file. Aspetti la fine del caricamento. Verifichi messaggio e allegati, poi clicchi su Invia.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire Gmail e cliccare su Nuovo messaggio.",
+              "Inserire l'indirizzo del destinatario e l'oggetto.",
+              "Scrivere qualche parola nel messaggio.",
+              "Cliccare sulla graffetta e scegliere il file.",
+              "Attendere il caricamento, poi cliccare su Invia."
+            ],
+            "aPrevoir": [
+              "Avere il file già salvato sul computer.",
+              "Conoscere l'indirizzo email del destinatario.",
+              "Essere connessi al proprio account Gmail."
+            ],
+            "pointsVigilance": [
+              "Verificare il destinatario giusto prima di inviare.",
+              "Controllare che sia allegato il file corretto.",
+              "Non chiudere la finestra durante il caricamento."
+            ],
+            "comprendre": [
+              "allegato = file aggiunto all'email",
+              "graffetta = pulsante usato per aggiungere un file",
+              "destinatario = persona che riceve l'email"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Inviare un email con uno o più allegati da Yahoo Mail.",
+          "descriptionMediation": "Apri Yahoo Mail e clicchi su Scrivi. Aggiungi destinatario, oggetto e un breve messaggio. Clicchi sulla graffetta per allegare uno o più file. Aspetti che gli allegati appaiano sotto il messaggio. Clicchi su Invia per inviare l'email con gli allegati.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire Yahoo Mail e cliccare su Scrivi.",
+              "Inserire l'indirizzo del destinatario e l'oggetto.",
+              "Scrivere un breve messaggio.",
+              "Cliccare sulla graffetta per allegare il file.",
+              "Verificare gli allegati, poi cliccare su Invia."
+            ],
+            "aPrevoir": [
+              "Avere i file già salvati sul computer.",
+              "Conoscere l'indirizzo email del destinatario.",
+              "Avere accesso a Internet."
+            ],
+            "pointsVigilance": [
+              "Controllare che siano allegati i file giusti.",
+              "Non superare la dimensione massima degli allegati.",
+              "Verificare l'ortografia dell'indirizzo del destinatario."
+            ],
+            "comprendre": [
+              "allegato = file aggiunto al messaggio",
+              "graffetta = pulsante usato per allegare un file",
+              "destinatario = persona che riceve l'email"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Inviare un email con uno o più allegati da Outlook.",
+          "descriptionMediation": "Impari a creare un nuovo messaggio in Outlook. Aggiungi indirizzo del destinatario, oggetto e testo. Clicchi sul pulsante per allegare un file. Scegli il documento o la foto da inviare. Verifichi che l'allegato sia stato aggiunto, poi invii l'email.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire Outlook e cliccare su Nuovo messaggio.",
+              "Inserire l'indirizzo del destinatario e l'oggetto.",
+              "Scrivere un messaggio semplice.",
+              "Cliccare su Allega e scegliere il file.",
+              "Verificare l'allegato, poi cliccare su Invia."
+            ],
+            "aPrevoir": [
+              "Conoscere l'indirizzo email del destinatario.",
+              "Sapere dove è salvato il file sul computer.",
+              "Avere una connessione Internet attiva."
+            ],
+            "pointsVigilance": [
+              "Non inviare file troppo pesanti.",
+              "Controllare che sia il file giusto.",
+              "Rileggere l'indirizzo del destinatario prima di inviare."
+            ],
+            "comprendre": [
+              "allegato = file aggiunto all'email",
+              "destinatario = persona che riceve l'email",
+              "icona graffetta = pulsante usato per allegare un file"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-019",
+      "slug": "ricevere-e-scaricare-un-allegato",
+      "titre": "Ricevere e scaricare un allegato",
+      "description": "Scaricare e aprire un allegato ricevuto via email.",
+      "descriptionMediation": "Il tutorial spiega come riconoscere un allegato in un email ricevuta, scaricarlo sul dispositivo e ritrovarlo poi per aprirlo.",
+      "duree": "4 minuti (estratto)",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Aprire l'email che contiene l'allegato.",
+          "Trovare il file allegato sotto o dentro il messaggio.",
+          "Cliccare su Scarica.",
+          "Aspettare la fine del download.",
+          "Aprire il file dalla cartella Download."
+        ],
+        "aPrevoir": [
+          "Avere accesso alla casella email.",
+          "Sapere dove vengono salvati i download sul dispositivo.",
+          "Avere un programma capace di aprire il file."
+        ],
+        "pointsVigilance": [
+          "Aprire solo allegati di mittenti fidati.",
+          "Controllare il nome del file prima di aprirlo.",
+          "Non aprire un file se il messaggio sembra sospetto."
+        ],
+        "comprendre": [
+          "allegato = file aggiunto a un email",
+          "scaricare = salvare un file sul dispositivo",
+          "cartella Download = luogo dove spesso arrivano i file scaricati"
+        ]
+      },
+      "serviceQuestion": "Quale servizio email usi?",
+      "services": {
+        "gmail": {
+          "description": "Scaricare e aprire un allegato ricevuto in Gmail.",
+          "descriptionMediation": "Il tutorial spiega come individuare un allegato in un email Gmail, scaricarlo sul computer e aprirlo in seguito.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire il messaggio in Gmail.",
+              "Trovare il file allegato nel messaggio.",
+              "Cliccare sul pulsante di download.",
+              "Aspettare che il file sia salvato.",
+              "Aprire il file dalla cartella Download."
+            ],
+            "aPrevoir": [
+              "Accesso alla casella Gmail.",
+              "Spazio sufficiente sul computer.",
+              "Un programma capace di aprire quel tipo di file."
+            ],
+            "pointsVigilance": [
+              "Controllare chi ha inviato l'email prima di aprire il file.",
+              "Non aprire un allegato inatteso.",
+              "Controllare il file se il computer lo richiede."
+            ],
+            "comprendre": [
+              "allegato = file inviato con un email",
+              "scaricare = salvare il file sul computer",
+              "cartella Download = cartella dove spesso arrivano i file scaricati"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Scaricare e aprire un allegato ricevuto in Yahoo Mail.",
+          "descriptionMediation": "Il tutorial spiega come identificare un allegato in un email Yahoo Mail, scaricarlo sul dispositivo e ritrovarlo per aprirlo.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire il messaggio in Yahoo Mail.",
+              "Trovare l'allegato nel messaggio.",
+              "Cliccare sul pulsante di download.",
+              "Aspettare che il file finisca di scaricarsi.",
+              "Ritrovare il file e aprirlo."
+            ],
+            "aPrevoir": [
+              "Accesso alla casella Yahoo Mail.",
+              "Spazio sufficiente sul dispositivo.",
+              "Un programma capace di leggere il file."
+            ],
+            "pointsVigilance": [
+              "Aprire solo file di mittenti fidati.",
+              "Controllare che il nome del file sembri normale.",
+              "Non aprire un file se l'email sembra sospetta."
+            ],
+            "comprendre": [
+              "allegato = file inviato con un email",
+              "scaricare = salvare il file sul dispositivo",
+              "nome del file = nome usato per riconoscere il documento"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Scaricare e aprire un allegato ricevuto in Outlook.",
+          "descriptionMediation": "Il tutorial spiega come individuare un allegato in un email Outlook, scaricarlo sul dispositivo e poi aprirlo.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Aprire il messaggio in Outlook.",
+              "Trovare l'allegato nell'email.",
+              "Cliccare su Scarica.",
+              "Aspettare la fine del download.",
+              "Aprire il file dalla cartella Download."
+            ],
+            "aPrevoir": [
+              "Accesso alla casella Outlook.",
+              "Spazio sufficiente sul dispositivo.",
+              "Un programma capace di aprire il documento."
+            ],
+            "pointsVigilance": [
+              "Controllare il mittente prima di aprire un allegato.",
+              "Non aprire un file inatteso.",
+              "Fare attenzione ai file che chiedono di abilitare contenuti."
+            ],
+            "comprendre": [
+              "allegato = file ricevuto con un email",
+              "scaricare = salvare un file sul dispositivo",
+              "cartella Download = luogo abituale per i file scaricati"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-020",
+      "slug": "installare-un-app-dal-play-store",
+      "titre": "Installare un app dal Play Store",
+      "description": "Cercare e installare un app sul proprio smartphone Android.",
+      "descriptionMediation": "Apri il Play Store sul telefono Android. Cerchi un app con la barra di ricerca. Verifichi nome e icona prima di installare. Premi il pulsante per avviare l'installazione. Poi apri l'app installata sul telefono.",
+      "duree": "1 minuto",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Aprire l'app Play Store sullo smartphone.",
+          "Digitare il nome dell'app nella barra di ricerca.",
+          "Scegliere l'app nella lista dei risultati.",
+          "Premere il pulsante Installa.",
+          "Aprire l'app quando l'installazione è terminata."
+        ],
+        "aPrevoir": [
+          "Connessione Internet attiva: Wi-Fi o dati mobili.",
+          "Abbastanza spazio libero sul telefono.",
+          "Account Google già configurato sul telefono."
+        ],
+        "pointsVigilance": [
+          "Verificare il nome dello sviluppatore prima di installare.",
+          "Leggere la valutazione generale se si ha un dubbio.",
+          "Non installare app di cui non si conosce l'origine."
+        ],
+        "comprendre": [
+          "Play Store = negozio di app per telefoni Android",
+          "account Google = identificativo per usare i servizi Google",
+          "installare = scaricare e aggiungere l'app sul telefono"
+        ]
+      }
+    },
+    {
+      "id": "fiche-021",
+      "slug": "connettersi-a-una-rete-wi-fi-su-smartphone",
+      "titre": "Connettersi a una rete Wi-Fi su smartphone",
+      "description": "Attivare il Wi-Fi e connettersi a una rete con lo smartphone.",
+      "descriptionMediation": "Attivi il Wi-Fi sullo smartphone. Visualizzi la lista delle reti disponibili. Scegli la rete giusta. Inserisci la password se necessario. Verifichi che il telefono sia connesso al Wi-Fi.",
+      "duree": "3 minuti e 02 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Attivare il Wi-Fi dalle impostazioni rapide o dalle impostazioni.",
+          "Aprire la lista delle reti Wi-Fi disponibili.",
+          "Scegliere la rete a cui connettersi.",
+          "Inserire la password del Wi-Fi se richiesta.",
+          "Verificare che lo stato della rete indichi Connesso."
+        ],
+        "aPrevoir": [
+          "Il nome della rete Wi-Fi da usare.",
+          "La password del Wi-Fi.",
+          "Batteria sufficiente per completare la connessione."
+        ],
+        "pointsVigilance": [
+          "Verificare di connettersi alla rete Wi-Fi corretta.",
+          "Non condividere la password del Wi-Fi con persone sconosciute.",
+          "Fare attenzione alle reti Wi-Fi pubbliche non protette per le operazioni sensibili."
+        ],
+        "comprendre": [
+          "Wi-Fi = connessione senza fili per accedere a Internet",
+          "rete Wi-Fi = nome della box o del punto di accesso disponibile",
+          "password Wi-Fi = codice segreto che permette di usare la rete"
+        ]
+      }
+    },
+    {
+      "id": "fiche-022",
+      "slug": "scansionare-un-documento-con-lo-smartphone",
+      "titre": "Scansionare un documento con lo smartphone",
+      "description": "Fotografare un documento e salvarlo in PDF con il telefono.",
+      "descriptionMediation": "Usi il telefono al posto di uno scanner. Apri l’app che permette di scansionare un documento. Fotografii il documento inquadrandolo bene. Regoli i bordi dell’immagine se necessario. Salvi il documento in PDF sul telefono.",
+      "duree": "5 minuti e 38 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Mettere il documento in piano su una superficie ben illuminata.",
+          "Aprire l’app di scansione presente sul telefono.",
+          "Puntare la fotocamera verso il documento e scattare la foto.",
+          "Regolare il riquadro se necessario.",
+          "Salvare il documento in PDF sul telefono."
+        ],
+        "aPrevoir": [
+          "Un luogo luminoso per vedere bene il documento.",
+          "Una superficie piana su cui appoggiare il documento.",
+          "Batteria sufficiente per completare la scansione."
+        ],
+        "pointsVigilance": [
+          "Evitare ombre e riflessi sul documento.",
+          "Inquadrare bene per rendere visibile tutto il testo.",
+          "Verificare che sia leggibile prima di salvare o inviare."
+        ],
+        "comprendre": [
+          "scanner = fotografare un documento per farne un file",
+          "scansionare = trasformare un documento cartaceo in un file digitale",
+          "PDF = formato di file che conserva l’impaginazione del documento"
+        ]
+      }
+    },
+    {
+      "id": "fiche-023",
+      "slug": "attivare-le-opzioni-di-accessibilita-su-smartphone",
+      "titre": "Attivare le opzioni di accessibilità su smartphone",
+      "description": "Attivare le funzioni di accessibilità, come il lettore schermo, sullo smartphone.",
+      "descriptionMediation": "Apri le impostazioni dello smartphone. Vai al menu Accessibilità. Attivi il lettore schermo per ascoltare ciò che appare. Regoli alcune opzioni utili, come la dimensione del testo o i gesti. Provi la navigazione con questi nuovi aiuti.",
+      "duree": "8 minuti",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Aprire le impostazioni dello smartphone.",
+          "Andare nel menu Accessibilità.",
+          "Attivare il lettore schermo, come TalkBack.",
+          "Seguire le istruzioni per imparare i gesti di base.",
+          "Regolare la dimensione del testo o altri aiuti se necessario."
+        ],
+        "aPrevoir": [
+          "Un momento tranquillo per fare le prove.",
+          "Batteria sufficiente per testare le impostazioni.",
+          "L’aiuto di un’altra persona se si ha paura di sbagliare."
+        ],
+        "pointsVigilance": [
+          "Ricordare che i gesti cambiano quando il lettore schermo è attivato.",
+          "Non premere ovunque troppo in fretta, per non perdersi nei menu.",
+          "Annotare come disattivare l’opzione se non si riesce più a usarla."
+        ],
+        "comprendre": [
+          "accessibilità = impostazioni che aiutano se si vede o si sente male",
+          "lettore schermo = voce che legge ciò che appare sullo schermo",
+          "gesti = movimenti del dito per spostarsi e confermare"
+        ]
+      }
+    },
+    {
+      "id": "fiche-024",
+      "slug": "scaricare-e-aprire-un-file-sul-computer",
+      "titre": "Scaricare e aprire un file sul computer",
+      "description": "Scaricare un file da Internet e aprirlo sul computer.",
+      "descriptionMediation": "Impari a scaricare un file da una pagina web. Clicchi sul link o sul pulsante di download. Ritrovi il file nella cartella Download. Poi apri il file con il software giusto. Verifichi che il file si visualizzi correttamente.",
+      "duree": "5 minuti e 10 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Cliccare sul link o sul pulsante per scaricare il file.",
+          "Attendere la fine del download nel browser.",
+          "Aprire la cartella Download sul computer.",
+          "Trovare il file nella lista.",
+          "Fare doppio clic sul file per aprirlo."
+        ],
+        "aPrevoir": [
+          "Spazio disponibile sul disco del computer.",
+          "Il nome del file o il suo tipo: PDF, immagine, documento...",
+          "Una connessione Internet funzionante."
+        ],
+        "pointsVigilance": [
+          "Scaricare solo da siti affidabili.",
+          "Verificare il nome e l’estensione del file prima di aprirlo.",
+          "Non aprire un file se non si sa da dove proviene."
+        ],
+        "comprendre": [
+          "download = copia di un file da Internet al computer",
+          "cartella Download = luogo dove vengono salvati i file ricevuti",
+          "estensione del file = fine del nome del file che indica il tipo, per esempio .pdf"
+        ]
+      }
+    },
+    {
+      "id": "fiche-025",
+      "slug": "organizzare-file-e-cartelle",
+      "titre": "Organizzare file e cartelle",
+      "description": "Creare cartelle chiare per archiviare e ritrovare facilmente i documenti.",
+      "descriptionMediation": "Usi l’esploratore file del computer. Crei nuove cartelle per archiviare i documenti. Rinomini file e cartelle con nomi semplici. Organizzi le cartelle per tema o per anno. Metti le cartelle importanti in accesso rapido per aprirle velocemente.",
+      "duree": "6 minuti",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Aprire l’esploratore file del computer.",
+          "Creare una nuova cartella nel posto giusto.",
+          "Rinominare la cartella con un nome chiaro, per esempio Impôts 2025.",
+          "Spostare i file nelle cartelle adatte.",
+          "Mettere le cartelle importanti in accesso rapido o sul desktop."
+        ],
+        "aPrevoir": [
+          "Un’idea semplice di classificazione, per tema o per anno.",
+          "Un po’ di tempo per organizzare le prime cartelle.",
+          "Una lista di documenti importanti da raggruppare."
+        ],
+        "pointsVigilance": [
+          "Evitare di moltiplicare sottocartelle troppo profonde.",
+          "Dare nomi precisi alle cartelle per ritrovarsi facilmente.",
+          "Non spostare un file se poi non si sa più dove ritrovarlo."
+        ],
+        "comprendre": [
+          "cartella = scatola virtuale che contiene file",
+          "esploratore file = strumento che permette di vedere cartelle e file",
+          "accesso rapido = scorciatoia verso una cartella usata spesso"
+        ]
+      }
+    },
+    {
+      "id": "fiche-026",
+      "slug": "stampare-un-documento-dal-computer",
+      "titre": "Stampare un documento dal computer",
+      "description": "Stampare un documento dal computer.",
+      "descriptionMediation": "Il tutorial spiega come aprire un documento, accedere al menu di stampa, selezionare la stampante e le impostazioni, come numero di pagine e qualità, poi avviare la stampa.",
+      "duree": "Non precisata (varia secondo la stampante)",
+      "ficheSynthetique": {
+        "essentiel": [],
+        "aPrevoir": [],
+        "pointsVigilance": [],
+        "comprendre": []
+      }
+    },
+    {
+      "id": "fiche-027",
+      "slug": "scansionare-un-documento-con-una-stampante",
+      "titre": "Scansionare un documento con una stampante",
+      "description": "Scansionare un documento cartaceo con una stampante collegata al computer.",
+      "descriptionMediation": "Prepari la stampante e il documento da scansionare. Colleghi la stampante al computer e la accendi. Metti il documento sul vetro della stampante. Apri lo strumento di scansione di Windows. Avvii la scansione, poi salvi il documento sul computer.",
+      "duree": "4 minuti e 30 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Collegare la stampante al computer e accenderla.",
+          "Mettere il documento in piano sul vetro della stampante.",
+          "Aprire lo strumento di scansione di Windows.",
+          "Scegliere lo scanner, poi avviare la scansione.",
+          "Salvare il documento scansionato sul computer."
+        ],
+        "aPrevoir": [
+          "Stampante installata e collegata al computer.",
+          "Documento cartaceo pulito e leggibile.",
+          "Una cartella dove salvare il file scansionato."
+        ],
+        "pointsVigilance": [
+          "Allineare bene il documento sul vetro per non tagliare nulla.",
+          "Aspettare la fine della scansione prima di aprire il coperchio.",
+          "Annotare dove viene salvato il file per ritrovarlo."
+        ],
+        "comprendre": [
+          "scansionare = trasformare un documento cartaceo in un file sul computer",
+          "scanner = parte della stampante che legge il documento",
+          "file PDF = formato comune per inviare o archiviare un documento"
+        ]
+      }
+    },
+    {
+      "id": "fiche-028",
+      "slug": "salvare-i-dati-su-un-disco-esterno",
+      "titre": "Salvare i dati su un disco esterno",
+      "description": "Copiare i documenti importanti su un disco rigido esterno o una chiavetta USB.",
+      "descriptionMediation": "Colleghi un disco esterno al computer. Apri l’esploratore file per vedere le cartelle. Crei una cartella di backup sul disco esterno. Copi i documenti importanti in questa cartella. Verifichi che i file siano presenti sul disco prima di rimuoverlo.",
+      "duree": "8 minuti",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Collegare il disco esterno o la chiavetta USB al computer.",
+          "Aprire l’esploratore file e trovare il disco esterno.",
+          "Creare una cartella di backup su questo disco.",
+          "Selezionare i documenti importanti e copiarli in questa cartella.",
+          "Verificare che i file siano copiati sul disco esterno."
+        ],
+        "aPrevoir": [
+          "Un disco esterno o una chiavetta USB con spazio sufficiente.",
+          "Una lista delle cartelle o dei file importanti da salvare.",
+          "Un momento tranquillo per lasciare terminare la copia dei file."
+        ],
+        "pointsVigilance": [
+          "Non scollegare il disco durante la copia.",
+          "Espellere sempre il disco correttamente prima di rimuoverlo.",
+          "Verificare di copiare verso il disco esterno e non al contrario."
+        ],
+        "comprendre": [
+          "backup = copia di sicurezza dei file importanti",
+          "disco esterno = supporto collegato via USB per conservare dati",
+          "esploratore file = finestra che mostra le cartelle del computer"
+        ]
+      }
+    },
+    {
+      "id": "fiche-029",
+      "slug": "prenotare-e-acquistare-un-biglietto-sncf-connect",
+      "titre": "Prenotare e acquistare un biglietto SNCF Connect",
+      "description": "Cercare un percorso, scegliere un biglietto, pagare e recuperare il proprio biglietto del treno.",
+      "descriptionMediation": "Impari a cercare un percorso semplice. Scegli il treno che ti conviene. Crei o usi un account se necessario. Paghi il biglietto online. Poi ritrovi il biglietto nel tuo spazio personale o nella tua email.",
+      "duree": "24 minuti e 09 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Inserire la stazione di partenza, di arrivo, la data e l'ora.",
+          "Scegliere un treno e una tariffa adatta.",
+          "Inserire le informazioni del viaggiatore.",
+          "Verificare il riepilogo del viaggio e del prezzo.",
+          "Pagare online e conservare la conferma."
+        ],
+        "aPrevoir": [
+          "Avere la carta di credito a portata di mano.",
+          "Conoscere le stazioni di partenza e di arrivo.",
+          "Avere accesso alla propria email o al proprio account."
+        ],
+        "pointsVigilance": [
+          "Verificare la data e il senso del viaggio prima di pagare.",
+          "Controllare il numero di viaggiatori e la classe.",
+          "Assicurarsi che il prezzo e le condizioni siano adeguati."
+        ],
+        "comprendre": [
+          "e-biglietto = biglietto del treno digitale da mostrare sullo schermo",
+          "account cliente = spazio personale con le tue informazioni",
+          "riferimento di prenotazione = codice per ritrovare il tuo biglietto"
+        ]
+      }
+    },
+    {
+      "id": "fiche-030",
+      "slug": "trovare-un-itinerario-con-google-maps",
+      "titre": "Trovare un itinerario con Google Maps",
+      "description": "Cercare un indirizzo, avviare un itinerario e seguire il percorso con Google Maps.",
+      "descriptionMediation": "Apri Google Maps sul computer o sullo smartphone. Inserisci un indirizzo o un luogo da raggiungere. Avvii un itinerario scegliendo il mezzo di trasporto. Guardi le diverse proposte di percorso. Poi segui il percorso indicato fino alla destinazione.",
+      "duree": "21 minuti e 31 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Aprire Google Maps sul computer o sul telefono.",
+          "Inserire l’indirizzo o il luogo cercato nella barra di ricerca.",
+          "Cliccare su Indicazioni, poi verificare il punto di partenza.",
+          "Scegliere il mezzo di trasporto: auto, trasporti pubblici, a piedi...",
+          "Avviare il percorso e seguire le indicazioni fino all’arrivo."
+        ],
+        "aPrevoir": [
+          "Una connessione Internet attiva.",
+          "L’indirizzo esatto o il nome del luogo da raggiungere.",
+          "Batteria sufficiente se si usa il telefono durante lo spostamento."
+        ],
+        "pointsVigilance": [
+          "Verificare il punto di partenza giusto prima di avviare l’itinerario.",
+          "Guardare la durata del percorso e l’ora di arrivo stimata.",
+          "Non usare il telefono mentre si guida; usare un supporto o chiedere a un passeggero."
+        ],
+        "comprendre": [
+          "itinerario = percorso proposto per andare da un punto A a un punto B",
+          "mezzo di trasporto = modo di spostarsi, per esempio auto, bus, a piedi o bici",
+          "posizione attuale = luogo in cui ti trovi secondo la localizzazione del dispositivo"
+        ]
+      }
+    },
+    {
+      "id": "fiche-032",
+      "slug": "iscriversi-e-prendere-appuntamento-su-doctolib",
+      "titre": "Iscriversi e prendere appuntamento su Doctolib",
+      "description": "Creare un account Doctolib e prendere appuntamento con un medico online.",
+      "descriptionMediation": "Crei il tuo account Doctolib con le informazioni personali. Confermi il numero di telefono con un codice ricevuto via SMS. Accedi al tuo spazio. Cerchi un medico o uno specialista. Scegli una fascia oraria e confermi l’appuntamento.",
+      "duree": "1 minuto e 05 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Andare sul sito Doctolib e cliccare su Accedi.",
+          "Cliccare su Iscriviti e inserire le informazioni personali.",
+          "Confermare il numero di telefono con il codice ricevuto via SMS.",
+          "Accedere all’account, poi cercare un medico o uno specialista.",
+          "Scegliere una fascia oraria disponibile e confermare l’appuntamento."
+        ],
+        "aPrevoir": [
+          "Un indirizzo email e un numero di telefono validi.",
+          "Le informazioni personali: nome, data di nascita, indirizzo.",
+          "Un momento tranquillo per leggere e confermare i passaggi."
+        ],
+        "pointsVigilance": [
+          "Verificare di essere sul sito ufficiale di Doctolib.",
+          "Controllare nome del medico, data e ora prima di confermare.",
+          "Conservare SMS o email di conferma per ritrovare l’appuntamento."
+        ],
+        "comprendre": [
+          "account Doctolib = spazio personale per gestire gli appuntamenti medici",
+          "fascia oraria = data e ora precise proposte per un appuntamento",
+          "conferma = messaggio che prova che l’appuntamento è prenotato"
+        ]
+      }
+    },
+    {
+      "id": "fiche-033",
+      "slug": "prenotare-un-hotel-su-booking",
+      "titre": "Prenotare un hotel su Booking",
+      "description": "Creare un account e prenotare una camera d’hotel su Booking.",
+      "descriptionMediation": "Crei o usi un account per accedere. Cerchi un alloggio nella città e nelle date desiderate. Scegli un hotel e un tipo di camera. Verifichi il riepilogo della prenotazione. Confermi la prenotazione seguendo i passaggi indicati.",
+      "duree": "5 minuti e 05 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Accedere o creare un account sul sito.",
+          "Inserire città, date e numero di viaggiatori.",
+          "Avviare la ricerca e scegliere un alloggio adatto.",
+          "Cliccare su Prenota e compilare le informazioni richieste.",
+          "Confermare la prenotazione e annotare i dettagli del soggiorno."
+        ],
+        "aPrevoir": [
+          "Le date del soggiorno e la città desiderata.",
+          "Il numero di persone e di camere.",
+          "Un metodo di pagamento accettato, se necessario."
+        ],
+        "pointsVigilance": [
+          "Verificare date, prezzo e condizioni di cancellazione.",
+          "Leggere le recensioni principali e il voto dell’alloggio.",
+          "Controllare nome e recapiti del viaggiatore prima di confermare."
+        ],
+        "comprendre": [
+          "prenotazione = accordo per tenere una camera in una data precisa",
+          "condizioni di cancellazione = regole se devi annullare o modificare",
+          "account utente = spazio personale con le tue prenotazioni"
+        ]
+      }
+    },
+    {
+      "id": "fiche-034",
+      "slug": "imparare-a-usare-whatsapp",
+      "titre": "Imparare a usare WhatsApp",
+      "description": "Installare WhatsApp, inviare messaggi e fare chiamate con lo smartphone.",
+      "descriptionMediation": "Installi WhatsApp sul telefono e crei l’account con il tuo numero. Aggiungi o ritrovi i contatti nell’app. Impari a inviare messaggi semplici o con foto. Fai chiamate vocali o video. Scopri anche i gruppi di discussione per parlare con più persone.",
+      "duree": "14 minuti e 50 secondi",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Installare WhatsApp dalla boutique di app del telefono.",
+          "Aprire WhatsApp e creare l’account con il numero di telefono.",
+          "Aggiungere o verificare i contatti nell’app.",
+          "Inviare un messaggio e una foto a un contatto.",
+          "Fare una chiamata vocale o video a un contatto."
+        ],
+        "aPrevoir": [
+          "Uno smartphone con connessione Internet.",
+          "Il numero di telefono attivo per ricevere il codice.",
+          "I numeri di telefono delle persone da contattare."
+        ],
+        "pointsVigilance": [
+          "Verificare il contatto giusto prima di inviare un messaggio o una foto.",
+          "Non condividere informazioni sensibili nei gruppi.",
+          "Controllare l’uso dei dati mobili per le videochiamate."
+        ],
+        "comprendre": [
+          "messaggistica istantanea = sistema per scambiare messaggi in diretta",
+          "videochiamata = chiamata in cui si vede la persona sullo schermo",
+          "gruppo WhatsApp = conversazione con più persone nello stesso momento"
+        ]
+      }
+    },
+    {
+      "id": "fiche-035"
+    }
+  ]
+}

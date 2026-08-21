@@ -1,0 +1,14 @@
+---
+import FicheContent from "../../../components/fiche/FicheContent.astro";
+import { loadSimpleFiche } from "../../../lib/loadFiche";
+
+const fiche = loadSimpleFiche("fiche-001", "fr");
+---
+
+<FicheContent
+  locale={fiche.locale}
+  content={fiche.content}
+  source={fiche.source}
+  audioFallbackFr={fiche.audioFallbackFr}
+  seoPaths={fiche.seoPaths}
+/>

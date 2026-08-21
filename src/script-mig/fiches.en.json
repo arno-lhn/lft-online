@@ -1,0 +1,1361 @@
+{
+  "fiches": [],
+  "translations": [
+    {
+      "id": "fiche-002",
+      "slug": "log-in-to-your-ameli-account",
+      "titre": "Log in to your ameli account",
+      "description": "Log in to your ameli account using a security code received by email.",
+      "descriptionMediation": "This tutorial shows how to log in to your ameli account with your username and password. It explains how to receive a security code by email and where to find it. It shows how to check that the email address displayed is the right one. It details how to enter the code on the login page. It explains what to do if the email does not arrive or if the time limit has passed. It also shows how to activate an easier login with biometrics on a smartphone.",
+      "duree": "3 minutes 52 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Go to the ameli account website and enter your username and password.",
+          "Check that the email address displayed is yours.",
+          "Ask for the security code to be sent, then open your email inbox.",
+          "Read the email received and note the security code.",
+          "Go back to the ameli page and enter the code to log in."
+        ],
+        "aPrevoir": [
+          "Have access to the email inbox linked to the ameli account.",
+          "Keep the login page open while checking the email.",
+          "Have your smartphone nearby if you want to activate biometrics."
+        ],
+        "pointsVigilance": [
+          "Also check the spam folder if the email does not arrive.",
+          "Enter the code within the indicated time, otherwise ask for a new code.",
+          "Avoid typing mistakes so the account is not blocked for several minutes."
+        ],
+        "comprendre": [
+          "security code = series of numbers sent by email to check your identity.",
+          "biometrics = login with a fingerprint or face recognition.",
+          "spam = folder where some emails may be placed automatically."
+        ]
+      }
+    },
+    {
+      "id": "fiche-003",
+      "slug": "download-an-ameli-proof-of-entitlement",
+      "titre": "Download an Ameli proof of entitlement",
+      "description": "Quickly retrieve your Ameli proof of entitlement as a PDF.",
+      "descriptionMediation": "This tutorial shows how to open your online account. It explains where to click to reach the Proof of entitlement section. It shows how to choose the right person in the household. It explains how to download the document as a PDF. It also shows how to find it again on a smartphone to print it or send it by email.",
+      "duree": "1 minute 32 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Sign in to your Ameli account.",
+          "Click on the Proof of entitlement section.",
+          "Select the relevant person in the household.",
+          "Download the proof of entitlement as a PDF.",
+          "Print the document or send it by email."
+        ],
+        "aPrevoir": [
+          "Have your Ameli username and password ready.",
+          "Have access to your inbox if you want to send the document.",
+          "Have a printer available if you need a paper copy."
+        ],
+        "pointsVigilance": [
+          "Make sure to select the right person in the household before confirming.",
+          "Do not close the page while the PDF is downloading.",
+          "On a smartphone, check where the downloaded file is stored."
+        ],
+        "comprendre": [
+          "proof of entitlement = document confirming you are insured",
+          "PDF = convenient file format to read and print a document",
+          "Ameli account = online space to manage your dealings with the Assurance Maladie"
+        ]
+      }
+    },
+    {
+      "id": "fiche-004",
+      "slug": "activate-mon-espace-sante",
+      "titre": "Activate Mon Espace Santé",
+      "description": "Activate your Mon Espace Santé space to access your medical documents.",
+      "descriptionMediation": "This tutorial shows how to access the service with your carte Vitale. It explains how to enter your personal information. It shows how to receive a code and enter it to confirm your identity. It explains how to create a username and password. It then shows how to access your space to find and store your health documents.",
+      "duree": "2 minutes 36 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Go to the Mon Espace Santé website or app.",
+          "Enter the requested information using your carte Vitale.",
+          "Choose to receive a code, then enter it to confirm your identity.",
+          "Create a username and password.",
+          "Open your space to view and keep your health documents."
+        ],
+        "aPrevoir": [
+          "Have your carte Vitale within reach.",
+          "Have access to your phone or email inbox.",
+          "Allow a few quiet minutes to complete the activation."
+        ],
+        "pointsVigilance": [
+          "Enter numbers and personal information without mistakes.",
+          "Check that the contact details displayed are correct.",
+          "Follow the rules shown for the password."
+        ],
+        "comprendre": [
+          "Mon Espace Santé = personal digital health record.",
+          "carte Vitale = card that contains your insured person information.",
+          "confirmation code = code received to check your identity."
+        ]
+      }
+    },
+    {
+      "id": "fiche-005",
+      "slug": "create-a-caf-account",
+      "titre": "Create a CAF account",
+      "description": "Create your CAF account online to manage your rights and benefits.",
+      "descriptionMediation": "This tutorial shows how to access the CAF website. It explains how to open the account creation page. It shows how to fill in civil status and contact information. It explains how to receive a code by email and enter it. Finally, it shows how to choose a password to complete the account creation.",
+      "duree": "9 minutes 28 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Go to the CAF website and open the My Account page.",
+          "Click Create an Account.",
+          "Fill in your civil status and contact information.",
+          "Receive a code by email and enter it on the website.",
+          "Choose a password to complete the creation."
+        ],
+        "aPrevoir": [
+          "Have your French social security number if possible.",
+          "Have access to your email inbox during registration.",
+          "Prepare a password that is easy to remember and hard to guess."
+        ],
+        "pointsVigilance": [
+          "Enter the information exactly as it appears on official papers.",
+          "Check the email address before confirming.",
+          "Keep your password in a safe place."
+        ],
+        "comprendre": [
+          "CAF account = online space to follow your rights and payments.",
+          "verification code = code received by email to confirm your identity.",
+          "password = series of characters used to secure access to the account."
+        ]
+      }
+    },
+    {
+      "id": "fiche-006",
+      "slug": "log-in-to-your-caf-account",
+      "titre": "Log in to your CAF account",
+      "description": "Log in to your CAF account to view and manage your file.",
+      "descriptionMediation": "This tutorial shows how to access the My Account page on the CAF website. It explains how to enter your French social security number and your password. It shows how to reach the account home page. It explains how to open the main sections to view your payments and procedures. It shows how to find the useful information in your file.",
+      "duree": "2 minutes 43 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Go to the CAF website and click My Account.",
+          "Enter the 13 digits of your French social security number.",
+          "Enter your password, then click Log In.",
+          "Access the account home page.",
+          "Open the sections to view your payments and procedures."
+        ],
+        "aPrevoir": [
+          "Have your French social security number within reach.",
+          "Know your CAF password or be able to recover it.",
+          "Be in a quiet place to enter your information."
+        ],
+        "pointsVigilance": [
+          "Check the digits of your French social security number before confirming.",
+          "Do not enter your password on a shared computer that is not secure.",
+          "Log out after checking your account, especially on a public computer."
+        ],
+        "comprendre": [
+          "My Account = online space to follow your CAF file.",
+          "French social security number = identifier used to log in.",
+          "password = secret code to protect access to the account."
+        ]
+      }
+    },
+    {
+      "id": "fiche-007",
+      "slug": "create-an-impots-gouv-account",
+      "titre": "Create an impots.gouv account",
+      "description": "Create your personal account on impots.gouv.fr to access French tax services.",
+      "descriptionMediation": "You create your personal account on impots.gouv.fr. First you prepare the useful information. Then you fill in your identifiers and your email address. You choose a password and confirm. Finally, you confirm the account creation with the email you receive.",
+      "duree": "4 minutes 30 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Prepare your numéro fiscal, your revenu fiscal de référence and your online access number.",
+          "Go to impots.gouv.fr and open the 'espace particulier'.",
+          "Enter your numéro fiscal and password.",
+          "Enter your email address, confirm it, then choose a password.",
+          "Click the confirmation email to complete the account creation."
+        ],
+        "aPrevoir": [
+          "Your French tax notices or documents.",
+          "An accessible email address.",
+          "Something to write your password down."
+        ],
+        "pointsVigilance": [
+          "Check the information before confirming.",
+          "Keep your password in a safe place.",
+          "Open the confirmation email and click the link."
+        ],
+        "comprendre": [
+          "numéro fiscal = personal identifier for French taxes",
+          "revenu fiscal de référence = figure shown on the French tax notice",
+          "password = secret code to access the account"
+        ]
+      }
+    },
+    {
+      "id": "fiche-008",
+      "slug": "declare-your-income-online",
+      "titre": "Declare your income online",
+      "description": "Fill in and submit your income tax return online on impots.gouv.fr.",
+      "descriptionMediation": "You access your online space to declare your income. You check the information that has already been filled in. You adjust your family situation if needed. You compare the amounts with your payslip. You correct the necessary fields, then confirm the tax return.",
+      "duree": "3 minutes 13 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Log in to your space on impots.gouv.fr.",
+          "Open the online tax return.",
+          "Check the pre-filled amounts against your payslip.",
+          "Adjust your family situation if needed.",
+          "Correct the necessary boxes, then confirm the tax return."
+        ],
+        "aPrevoir": [
+          "Login details for your online account.",
+          "December payslip for the year concerned.",
+          "List of any bank accounts you may have abroad."
+        ],
+        "pointsVigilance": [
+          "Compare the pre-filled amounts with the payslip.",
+          "Check the family situation: marriage, divorce, children.",
+          "Declare foreign bank accounts if you have any."
+        ],
+        "comprendre": [
+          "pre-filled amounts = figures already entered by the administration",
+          "family situation = information about partner and children",
+          "foreign accounts = bank accounts outside France"
+        ]
+      }
+    },
+    {
+      "id": "fiche-009",
+      "slug": "use-franceconnect-to-log-in",
+      "titre": "Use FranceConnect to log in",
+      "description": "Log in to an online public service with FranceConnect.",
+      "descriptionMediation": "You learn how to use FranceConnect to log in. You choose an existing account to identify yourself. You can then access several online services more easily. You see the difference between standard FranceConnect and the stronger version.",
+      "duree": "7 minutes",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Go to the website of the service you want to use.",
+          "Click the FranceConnect button.",
+          "Choose one of the accounts offered: impots.gouv.fr, Ameli, La Poste...",
+          "Enter the login details for that account and confirm.",
+          "Accept the connection to access the service."
+        ],
+        "aPrevoir": [
+          "At least one account already created: impots.gouv.fr, Ameli, La Poste...",
+          "Username and password for that account.",
+          "Access to your email inbox if a security code is sent."
+        ],
+        "pointsVigilance": [
+          "Check that the website address is correct before logging in.",
+          "Never give your password by phone or email.",
+          "Log out after use on a shared computer."
+        ],
+        "comprendre": [
+          "FranceConnect = button to log in with an existing account",
+          "login details = username and password for an online account",
+          "FranceConnect+ = more secure version for sensitive procedures"
+        ]
+      }
+    },
+    {
+      "id": "fiche-010",
+      "slug": "apply-for-your-carte-grise-online",
+      "titre": "Apply for your carte grise online",
+      "description": "Apply online for a carte grise for a vehicle.",
+      "descriptionMediation": "You see how to apply for a carte grise online. You start by entering the number plate and the department. You complete the information about the vehicle and the holder. You pay online. You upload the requested documents to finalise the file.",
+      "duree": "5 minutes 46 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Enter the number plate and the department.",
+          "Check and complete the vehicle information.",
+          "Enter the information about the carte grise holder.",
+          "Pay for the carte grise request online.",
+          "Upload the requested supporting documents, then confirm the file."
+        ],
+        "aPrevoir": [
+          "Old carte grise and certificate of sale.",
+          "ID document, driving licence and proof of address.",
+          "Insurance certificate and valid technical inspection."
+        ],
+        "pointsVigilance": [
+          "Enter the number plate and vehicle details exactly.",
+          "Attach readable documents, without crossing-out.",
+          "Keep the proof of payment and the request tracking information."
+        ],
+        "comprendre": [
+          "certificate of sale = document proving the vehicle sale",
+          "proof of address = document proving where you live",
+          "upload = send a document from your computer to the website"
+        ]
+      }
+    },
+    {
+      "id": "fiche-011",
+      "slug": "submit-an-mdph-application-online",
+      "titre": "Submit an MDPH application online",
+      "description": "Create, fill in and submit an MDPH disability application online.",
+      "descriptionMediation": "You create your account to access the MDPH online service. You sign in to your personal area. You fill in the pages of the application step by step. You attach the required documents. You sign the application online and submit it.",
+      "duree": "17 minutes 16 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Create an MDPH online account or sign in to your space.",
+          "Start a new application.",
+          "Fill in personal information and details about the disability.",
+          "Describe your needs and daily difficulties.",
+          "Attach supporting documents, sign online and submit the application."
+        ],
+        "aPrevoir": [
+          "ID document and proof of address.",
+          "A recent medical certificate and any relevant reports.",
+          "A list of the support or adjustments you are requesting."
+        ],
+        "pointsVigilance": [
+          "Check each page before moving to the next.",
+          "Keep a copy of the documents you submit.",
+          "Note your username and password so you can come back to the application."
+        ],
+        "comprendre": [
+          "MDPH = French body that assesses disability-related rights and support",
+          "medical certificate = document filled in by a doctor about your health",
+          "electronic signature = online validation that replaces a paper signature"
+        ]
+      }
+    },
+    {
+      "id": "fiche-012",
+      "slug": "recognise-a-fake-email-phishing",
+      "titre": "Recognise a fake email (phishing)",
+      "description": "Spot a fake email to avoid online scams.",
+      "descriptionMediation": "You learn how to spot a suspicious message. You look at the sender address and the content of the email. You check links before clicking. You avoid giving personal information. You keep the habit of not acting in a hurry.",
+      "duree": "Text guide",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Check the sender address.",
+          "Read the message without clicking.",
+          "Never give sensitive information.",
+          "Do not open a suspicious link.",
+          "Be careful with messages that sound urgent."
+        ],
+        "aPrevoir": [
+          "Take your time.",
+          "Have access to your email inbox.",
+          "Be able to compare with a usual message."
+        ],
+        "pointsVigilance": [
+          "Strange or different address.",
+          "Request for money or codes.",
+          "Odd or shortened link."
+        ],
+        "comprendre": [
+          "phishing = scam message used to steal information.",
+          "sender = person or service that sends the email.",
+          "suspicious link = web address that does not look normal."
+        ]
+      }
+    },
+    {
+      "id": "fiche-013",
+      "slug": "recognise-a-fake-sms-smishing",
+      "titre": "Recognise a fake SMS (smishing)",
+      "description": "Recognise a fraudulent SMS and know how to react.",
+      "descriptionMediation": "You learn how to recognise fake SMS messages you receive. You learn how to protect yourself from them and how to report them. The goal is to avoid clicking too quickly and to check the message before acting.",
+      "duree": "8 minutes 27 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Never click a link in a doubtful SMS.",
+          "Official organisations never ask for your codes by SMS.",
+          "Always check who sent the message.",
+          "If in doubt, contact the organisation directly."
+        ],
+        "aPrevoir": [
+          "Take time to read the message without rushing.",
+          "Get into the habit of checking on the official website.",
+          "Know the number 33700 to report a suspicious SMS."
+        ],
+        "pointsVigilance": [
+          "An SMS can show a fake sender name.",
+          "Never call back an unknown number from an SMS.",
+          "If you clicked, change your passwords immediately."
+        ],
+        "comprendre": [
+          "smishing = SMS scam used to steal your information",
+          "phishing = technique used to trick you by copying an official service",
+          "33700 = official number to report suspicious SMS messages"
+        ]
+      }
+    },
+    {
+      "id": "fiche-014",
+      "slug": "manage-your-passwords-with-a-vault",
+      "titre": "Manage your passwords with a vault",
+      "description": "Use a manager to keep your passwords safe.",
+      "descriptionMediation": "You discover a vault for storing your passwords. You create a strong master password. You save your login details in the vault. You let the tool fill in your passwords for you. This means you have fewer passwords to remember.",
+      "duree": "5 minutes 03 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Install a password manager on your device.",
+          "Create a long master password that is hard to guess.",
+          "Open the vault with the master password.",
+          "Add your login details: website, username and password.",
+          "Let the manager fill in passwords on websites."
+        ],
+        "aPrevoir": [
+          "A sentence that is easy to remember for creating the master password.",
+          "A list of a few websites you use often.",
+          "One master password to memorise."
+        ],
+        "pointsVigilance": [
+          "Never share your master password.",
+          "Do not store the master password clearly written on paper.",
+          "Lock the vault when you leave the computer or phone."
+        ],
+        "comprendre": [
+          "password manager = vault that keeps your codes safe",
+          "master password = only password used to open the vault",
+          "login details = username and password for an account"
+        ]
+      }
+    },
+    {
+      "id": "fiche-015",
+      "slug": "avoid-hacking-and-online-scams",
+      "titre": "Avoid hacking and online scams",
+      "description": "Use good habits to protect yourself from hacking and scams.",
+      "descriptionMediation": "You learn how to spot suspicious messages. You check senders before opening an email or a link. You use good habits for your passwords. You update your devices and your antivirus. You preferably use secure websites and connections.",
+      "duree": "10 minutes 08 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Check the sender before opening an email or attachment.",
+          "Do not click a link you receive if you have doubts.",
+          "Use strong and different passwords for important accounts.",
+          "Update your devices and antivirus regularly.",
+          "Check that the website is secure before entering sensitive information."
+        ],
+        "aPrevoir": [
+          "An email address that you check regularly.",
+          "An antivirus installed on the computer or phone.",
+          "A list of your important online accounts."
+        ],
+        "pointsVigilance": [
+          "Never give your codes or passwords by email or phone.",
+          "Be wary of messages asking you to act quickly or talking about urgency.",
+          "Check the website address, spelling and https before paying or logging in."
+        ],
+        "comprendre": [
+          "phishing = fake message that imitates a service to steal information",
+          "secure website = address that starts with https and shows a padlock",
+          "antivirus = program that helps block malicious software"
+        ]
+      }
+    },
+    {
+      "id": "fiche-016",
+      "slug": "create-an-email-address",
+      "titre": "Create an email address",
+      "description": "Create a free email address to use online services.",
+      "descriptionMediation": "You open the account creation page. You fill in the requested information, such as first name and last name. You choose a Gmail address. You create a password that is strong enough. You confirm to activate your new email address.",
+      "duree": "3 minutes 40 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Open the account creation page.",
+          "Fill in the requested personal information.",
+          "Choose an available email address.",
+          "Create a strong password.",
+          "Confirm to activate the new email address."
+        ],
+        "aPrevoir": [
+          "A first name, last name and date of birth to enter.",
+          "An idea for the email address you want.",
+          "A long password that is easy for you to remember."
+        ],
+        "pointsVigilance": [
+          "Write down the exact email address and password.",
+          "Do not share your password with other people.",
+          "Choose a password that is hard to guess."
+        ],
+        "comprendre": [
+          "email address = address used to send and receive messages",
+          "password = secret code used to access the inbox",
+          "account = personal space used to access a service"
+        ]
+      },
+      "serviceQuestion": "Which service do you want to create an address with?",
+      "services": {
+        "gmail": {
+          "description": "Create a free Gmail address to use online services.",
+          "descriptionMediation": "You open the Google account creation page. You fill in your first name, last name and the requested fields. You choose your new Gmail address. You create a password and confirm it. You complete the last steps to activate the account.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open the Google account creation page.",
+              "Enter your first name, last name and required fields.",
+              "Choose an available Gmail address.",
+              "Create a password and confirm it.",
+              "Confirm to finish creating the account."
+            ],
+            "aPrevoir": [
+              "A first name, last name and date of birth to enter.",
+              "An idea for the Gmail address you want to use.",
+              "A long password that is easy for you to remember."
+            ],
+            "pointsVigilance": [
+              "Write down your exact Gmail address and password.",
+              "Do not share your password with other people.",
+              "Choose a password that is hard to guess."
+            ],
+            "comprendre": [
+              "Gmail address = username followed by @gmail.com",
+              "password = secret code used to access email",
+              "Google account = account used for Gmail and other Google services"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Create a free Yahoo Mail address to send and receive emails.",
+          "descriptionMediation": "The tutorial shows how to create a Yahoo Mail address. You go to the Yahoo website, fill in the form, choose an email address, create a secure password and confirm the account.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open the Yahoo Mail account creation page.",
+              "Fill in the requested personal information.",
+              "Choose an available Yahoo email address.",
+              "Create a secure password.",
+              "Confirm to finish creating the account."
+            ],
+            "aPrevoir": [
+              "A first name, last name and date of birth to enter.",
+              "An idea for the Yahoo address you want.",
+              "A phone number if Yahoo asks for verification."
+            ],
+            "pointsVigilance": [
+              "Check the exact email address before confirming.",
+              "Keep the password in a safe place.",
+              "Do not share the verification code if one is sent."
+            ],
+            "comprendre": [
+              "Yahoo Mail = email service from Yahoo",
+              "verification code = code used to check your identity",
+              "inbox = place where new emails arrive"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Create a free Outlook address to send and receive emails.",
+          "descriptionMediation": "The tutorial shows how to create an Outlook address. You go to the Outlook or Microsoft account page, fill in the form, choose an email address, create a secure password and confirm the account.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open the Outlook or Microsoft account creation page.",
+              "Choose a new email address.",
+              "Fill in the requested information.",
+              "Create a secure password.",
+              "Confirm to finish creating the account."
+            ],
+            "aPrevoir": [
+              "An idea for the Outlook address you want.",
+              "A long password that is easy for you to remember.",
+              "A phone number or another email if Microsoft asks for verification."
+            ],
+            "pointsVigilance": [
+              "Check the exact email address before confirming.",
+              "Keep the password in a safe place.",
+              "Do not share a verification code with anyone."
+            ],
+            "comprendre": [
+              "Outlook = email service from Microsoft",
+              "Microsoft account = account used for Outlook and other Microsoft services",
+              "password = secret code used to protect the account"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-017",
+      "slug": "log-in-to-your-email-inbox",
+      "titre": "Log in to your email inbox",
+      "description": "Log in to your email inbox to read and manage your messages.",
+      "descriptionMediation": "You open your email service on a computer or mobile device. You enter your email address and password. You access your inbox to read your messages. You can then reply, delete or archive your emails.",
+      "duree": "2 minutes 32 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Open the email website or app.",
+          "Enter your email address.",
+          "Enter your password.",
+          "Access the inbox.",
+          "Open a message to read it."
+        ],
+        "aPrevoir": [
+          "Your full email address.",
+          "Your email password.",
+          "An active Internet connection."
+        ],
+        "pointsVigilance": [
+          "Check that you are on the official page.",
+          "Never share your password with anyone.",
+          "Log out on a shared computer."
+        ],
+        "comprendre": [
+          "email address = address used to receive messages",
+          "password = secret code used to access the account",
+          "inbox = place where new messages arrive"
+        ]
+      },
+      "serviceQuestion": "Which email service do you use?",
+      "services": {
+        "gmail": {
+          "description": "Open Gmail and log in to read your messages.",
+          "descriptionMediation": "You access Gmail from a browser or the app. You enter your Gmail address and password. You confirm to reach your inbox. You open a message to read it. You can then reply to or delete the message.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open a browser or the Gmail app.",
+              "Enter your Gmail address, then press Next.",
+              "Enter your password and confirm the login.",
+              "Wait for the inbox to appear.",
+              "Click a message to read it."
+            ],
+            "aPrevoir": [
+              "Your full Gmail address.",
+              "Your Google account password.",
+              "An active Internet connection."
+            ],
+            "pointsVigilance": [
+              "Check that you are on the official Gmail page.",
+              "Never share your password with anyone.",
+              "Log out on a shared computer."
+            ],
+            "comprendre": [
+              "Gmail address = name followed by @gmail.com to receive emails",
+              "password = secret code used to access your account",
+              "inbox = place where new messages arrive"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Open Yahoo Mail and log in to check your messages.",
+          "descriptionMediation": "You access Yahoo Mail from a browser or the app. You enter your Yahoo address and password. You confirm to reach your inbox. You open a message to read it. You can then reply or delete messages you no longer need.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open a browser or the Yahoo Mail app.",
+              "Enter your Yahoo address, then click Next or Sign in.",
+              "Enter your password and confirm.",
+              "Wait for the inbox to appear.",
+              "Click a message to read it."
+            ],
+            "aPrevoir": [
+              "Your full Yahoo address.",
+              "Your Yahoo Mail password.",
+              "An active Internet connection."
+            ],
+            "pointsVigilance": [
+              "Check that you are on the official Yahoo Mail page.",
+              "Never share your password with anyone.",
+              "Log out on a shared computer."
+            ],
+            "comprendre": [
+              "Yahoo address = email address that often ends with @yahoo.com",
+              "password = secret code used to access your inbox",
+              "inbox = page where new messages appear"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Open Outlook and log in to check your messages.",
+          "descriptionMediation": "You access Outlook from a browser. You enter your Microsoft email address and password. You confirm the login. You reach your inbox. You open a message to read it, then you can reply or delete it.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open a browser and go to the Outlook login page.",
+              "Click Sign in, then enter your email address.",
+              "Enter your password and confirm.",
+              "Wait for the inbox to appear.",
+              "Click a message to read it."
+            ],
+            "aPrevoir": [
+              "Your Microsoft email address: Outlook, Hotmail, Live or MSN.",
+              "Your Microsoft account password.",
+              "An active Internet connection."
+            ],
+            "pointsVigilance": [
+              "Check that you are on the official Outlook page.",
+              "Never share your password with anyone.",
+              "Log out on a shared computer."
+            ],
+            "comprendre": [
+              "Microsoft account = account used for Outlook and other Microsoft services",
+              "inbox = page where new messages appear",
+              "password = secret code used to access your inbox"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-018",
+      "slug": "send-an-email-with-attachments",
+      "titre": "Send an email with attachments",
+      "description": "Send an email with a document, photo or several files.",
+      "descriptionMediation": "You learn how to write a new message. You add the recipient address, a subject and a few words. You click the paperclip to choose a file from your computer. You wait for the file to upload. You then send the message with its attachment.",
+      "duree": "5 minutes",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Create a new message.",
+          "Enter the recipient address and subject.",
+          "Write a short message.",
+          "Click the paperclip and choose the file.",
+          "Wait for upload, then send."
+        ],
+        "aPrevoir": [
+          "Have the file already saved on the device.",
+          "Know the recipient email address.",
+          "Be logged in to your email account."
+        ],
+        "pointsVigilance": [
+          "Check the right recipient before sending.",
+          "Check that the right file is attached.",
+          "Do not close the window while the file uploads."
+        ],
+        "comprendre": [
+          "attachment = file added to the email",
+          "paperclip = button used to add a file",
+          "recipient = person who receives the email"
+        ]
+      },
+      "serviceQuestion": "Which email service do you use?",
+      "services": {
+        "gmail": {
+          "description": "Send an email with one or more attachments from Gmail.",
+          "descriptionMediation": "You open Gmail and create a new message. You write the recipient address, subject and text. You click the paperclip to choose one or more files. You wait for the upload to finish. You check the message and attachments, then click Send.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open Gmail and click New message.",
+              "Enter the recipient address and subject.",
+              "Write a few words in the message.",
+              "Click the paperclip and choose the file.",
+              "Wait for upload, then click Send."
+            ],
+            "aPrevoir": [
+              "Have the file already saved on the computer.",
+              "Know the recipient email address.",
+              "Be logged in to your Gmail account."
+            ],
+            "pointsVigilance": [
+              "Check the right recipient before sending.",
+              "Check that the right file is attached.",
+              "Do not close the window during upload."
+            ],
+            "comprendre": [
+              "attachment = file added to the email",
+              "paperclip = button used to add a file",
+              "recipient = person who receives the email"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Send an email with one or more attachments from Yahoo Mail.",
+          "descriptionMediation": "You open Yahoo Mail and click Compose. You add the recipient, subject and a short message. You click the paperclip to attach one or more files. You wait for the attachments to appear under the message. You click Send to send the email with its attachments.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open Yahoo Mail and click Compose.",
+              "Enter the recipient address and subject.",
+              "Write a short message.",
+              "Click the paperclip to attach the file.",
+              "Check the attachments, then click Send."
+            ],
+            "aPrevoir": [
+              "Have the files already saved on the computer.",
+              "Know the recipient email address.",
+              "Have Internet access."
+            ],
+            "pointsVigilance": [
+              "Check that the right files are attached.",
+              "Do not exceed the maximum attachment size.",
+              "Check the spelling of the recipient address."
+            ],
+            "comprendre": [
+              "attachment = file added to the message",
+              "paperclip = button used to attach a file",
+              "recipient = person who receives the email"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Send an email with one or more attachments from Outlook.",
+          "descriptionMediation": "You learn how to create a new message in Outlook. You add the recipient address, subject and text. You click the button to attach a file. You choose the document or photo to send. You check that the attachment has been added, then send the email.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open Outlook and click New message.",
+              "Enter the recipient address and subject.",
+              "Write a simple message.",
+              "Click Attach and choose the file.",
+              "Check the attachment, then click Send."
+            ],
+            "aPrevoir": [
+              "Know the recipient email address.",
+              "Know where the file is saved on the computer.",
+              "Have an active Internet connection."
+            ],
+            "pointsVigilance": [
+              "Do not send files that are too large.",
+              "Check that it is the right attached file.",
+              "Reread the recipient address before sending."
+            ],
+            "comprendre": [
+              "attachment = file added to the email",
+              "recipient = person who receives the email",
+              "paperclip icon = button used to attach a file"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-019",
+      "slug": "receive-and-download-an-attachment",
+      "titre": "Receive and download an attachment",
+      "description": "Download and open an attachment received by email.",
+      "descriptionMediation": "The tutorial explains how to identify an attachment in a received email, download it to your device and find it again to open it.",
+      "duree": "4 minutes (excerpt)",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Open the email that contains the attachment.",
+          "Find the attached file under or inside the message.",
+          "Click Download.",
+          "Wait for the download to finish.",
+          "Open the file from the Downloads folder."
+        ],
+        "aPrevoir": [
+          "Have access to your email inbox.",
+          "Know where downloads are saved on the device.",
+          "Have a program able to open the file."
+        ],
+        "pointsVigilance": [
+          "Only open attachments from trusted senders.",
+          "Check the file name before opening it.",
+          "Do not open a file if the message looks suspicious."
+        ],
+        "comprendre": [
+          "attachment = file added to an email",
+          "download = save a file on your device",
+          "Downloads folder = place where downloaded files often arrive"
+        ]
+      },
+      "serviceQuestion": "Which email service do you use?",
+      "services": {
+        "gmail": {
+          "description": "Download and open an attachment received in Gmail.",
+          "descriptionMediation": "The tutorial explains how to spot an attachment in a Gmail email, download it to your computer and open it afterwards.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open the message in Gmail.",
+              "Find the attached file in the message.",
+              "Click the download button.",
+              "Wait until the file is saved.",
+              "Open the file from the Downloads folder."
+            ],
+            "aPrevoir": [
+              "Access to your Gmail inbox.",
+              "Enough space on the computer.",
+              "A program able to open the file type."
+            ],
+            "pointsVigilance": [
+              "Check who sent the email before opening the file.",
+              "Do not open an unexpected attachment.",
+              "Scan the file if your computer asks you to."
+            ],
+            "comprendre": [
+              "attachment = file sent with an email",
+              "download = save the file on the computer",
+              "Downloads folder = folder where downloaded files often arrive"
+            ]
+          }
+        },
+        "yahoo": {
+          "description": "Download and open an attachment received in Yahoo Mail.",
+          "descriptionMediation": "The tutorial explains how to identify an attachment in a Yahoo Mail email, download it to your device and find it again to open it.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open the message in Yahoo Mail.",
+              "Find the attachment in the message.",
+              "Click the download button.",
+              "Wait for the file to finish downloading.",
+              "Find the file and open it."
+            ],
+            "aPrevoir": [
+              "Access to your Yahoo Mail inbox.",
+              "Enough space on the device.",
+              "A program able to read the file."
+            ],
+            "pointsVigilance": [
+              "Only open files from trusted senders.",
+              "Check that the file name looks normal.",
+              "Do not open a file if the email seems suspicious."
+            ],
+            "comprendre": [
+              "attachment = file sent with an email",
+              "download = save the file on your device",
+              "file name = name used to recognise the document"
+            ]
+          }
+        },
+        "outlook": {
+          "description": "Download and open an attachment received in Outlook.",
+          "descriptionMediation": "The tutorial explains how to spot an attachment in an Outlook email, download it to your device and then open it.",
+          "ficheSynthetique": {
+            "essentiel": [
+              "Open the message in Outlook.",
+              "Find the attachment in the email.",
+              "Click Download.",
+              "Wait for the download to finish.",
+              "Open the file from the Downloads folder."
+            ],
+            "aPrevoir": [
+              "Access to your Outlook inbox.",
+              "Enough space on the device.",
+              "A program able to open the document."
+            ],
+            "pointsVigilance": [
+              "Check the sender before opening an attachment.",
+              "Do not open an unexpected file.",
+              "Be careful with files that ask you to enable content."
+            ],
+            "comprendre": [
+              "attachment = file received with an email",
+              "download = save a file on your device",
+              "Downloads folder = usual place for downloaded files"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "fiche-020",
+      "slug": "install-an-app-from-the-play-store",
+      "titre": "Install an app from the Play Store",
+      "description": "Search for and install an app on your Android smartphone.",
+      "descriptionMediation": "You open the Play Store on your Android phone. You search for an app with the search bar. You check the name and icon before installing. You press the button to start the installation. You then open the installed app on your phone.",
+      "duree": "1 minute",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Open the Play Store app on the smartphone.",
+          "Type the app name in the search bar.",
+          "Choose the app from the results list.",
+          "Press the Install button.",
+          "Open the app when installation is finished."
+        ],
+        "aPrevoir": [
+          "Internet connection turned on: Wi-Fi or mobile data.",
+          "Enough free space on the phone.",
+          "Your Google account already set up on the phone."
+        ],
+        "pointsVigilance": [
+          "Check the publisher name before installing.",
+          "Read the overall rating if you are unsure.",
+          "Do not install apps if you do not know where they come from."
+        ],
+        "comprendre": [
+          "Play Store = app store for Android phones",
+          "Google account = identifier used for Google services",
+          "install = download and add the app to the phone"
+        ]
+      }
+    },
+    {
+      "id": "fiche-021",
+      "slug": "connect-to-a-wi-fi-network-on-a-smartphone",
+      "titre": "Connect to a Wi-Fi network on a smartphone",
+      "description": "Turn on Wi-Fi and connect to a network with your smartphone.",
+      "descriptionMediation": "You turn on Wi-Fi on your smartphone. You display the list of available networks. You choose the right network. You enter the password if needed. You check that the phone is connected to Wi-Fi.",
+      "duree": "3 minutes 02 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Turn on Wi-Fi in quick settings or settings.",
+          "Open the list of available Wi-Fi networks.",
+          "Choose the network you want to connect to.",
+          "Enter the Wi-Fi password if requested.",
+          "Check that the network status says Connected."
+        ],
+        "aPrevoir": [
+          "The name of the Wi-Fi network to use.",
+          "The Wi-Fi password.",
+          "Enough battery to finish the connection."
+        ],
+        "pointsVigilance": [
+          "Make sure you connect to the right Wi-Fi network.",
+          "Do not share the Wi-Fi password with unknown people.",
+          "Be careful with unprotected public Wi-Fi networks for sensitive actions."
+        ],
+        "comprendre": [
+          "Wi-Fi = wireless connection to access the Internet",
+          "Wi-Fi network = name of the box or access point available",
+          "Wi-Fi password = secret code used to access the network"
+        ]
+      }
+    },
+    {
+      "id": "fiche-022",
+      "slug": "scan-a-document-with-your-smartphone",
+      "titre": "Scan a document with your smartphone",
+      "description": "Take a photo of a document and save it as a PDF with your phone.",
+      "descriptionMediation": "You use your phone instead of a scanner. You open the app that can scan a document. You take a photo of the document and frame it well. You adjust the edges of the image if needed. You save the document as a PDF on your phone.",
+      "duree": "5 minutes 38 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Place the document flat on a well-lit surface.",
+          "Open the scan app on the phone.",
+          "Point the camera at the document and take the photo.",
+          "Adjust the frame if needed.",
+          "Save the document as a PDF on the phone."
+        ],
+        "aPrevoir": [
+          "A bright place to see the document clearly.",
+          "A flat surface to place the document on.",
+          "Enough battery to finish the scan."
+        ],
+        "pointsVigilance": [
+          "Avoid shadows and reflections on the document.",
+          "Frame it well so all the text is visible.",
+          "Check that it is readable before saving or sending."
+        ],
+        "comprendre": [
+          "scan = take a photo of a document to make a file",
+          "digitise = turn a paper document into a digital file",
+          "PDF = file format that keeps the document layout"
+        ]
+      }
+    },
+    {
+      "id": "fiche-023",
+      "slug": "turn-on-accessibility-options-on-a-smartphone",
+      "titre": "Turn on accessibility options on a smartphone",
+      "description": "Turn on accessibility features such as the screen reader on your smartphone.",
+      "descriptionMediation": "You open your smartphone settings. You go to the Accessibility menu. You turn on the screen reader to hear what is displayed. You adjust useful options such as text size or gestures. You test navigation with these new aids.",
+      "duree": "8 minutes",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Open the smartphone settings.",
+          "Go to the Accessibility menu.",
+          "Turn on the screen reader, such as TalkBack.",
+          "Follow the instructions to learn the basic gestures.",
+          "Adjust text size or other aids if needed."
+        ],
+        "aPrevoir": [
+          "A quiet moment to try the settings.",
+          "Enough battery to test the settings.",
+          "Help from another person if you are afraid of making a mistake."
+        ],
+        "pointsVigilance": [
+          "Remember that gestures change when the screen reader is turned on.",
+          "Do not tap everywhere too quickly, so you do not get lost in the menus.",
+          "Note how to turn the option off if you cannot manage it anymore."
+        ],
+        "comprendre": [
+          "accessibility = settings that help if you have difficulty seeing or hearing",
+          "screen reader = voice that reads what is shown on the screen",
+          "gestures = finger movements used to move around and confirm"
+        ]
+      }
+    },
+    {
+      "id": "fiche-024",
+      "slug": "download-and-open-a-file-on-your-computer",
+      "titre": "Download and open a file on your computer",
+      "description": "Download a file from the Internet and open it on your computer.",
+      "descriptionMediation": "You learn how to download a file from a web page. You click the download link or button. You find the file in the Downloads folder. You then open the file with the right software. You check that the file displays correctly.",
+      "duree": "5 minutes 10 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Click the link or button to download the file.",
+          "Wait for the download to finish in the browser.",
+          "Open the Downloads folder on the computer.",
+          "Find the file in the list.",
+          "Double-click the file to open it."
+        ],
+        "aPrevoir": [
+          "Available space on the computer disk.",
+          "The file name or type: PDF, image, document...",
+          "A working Internet connection."
+        ],
+        "pointsVigilance": [
+          "Only download from trusted websites.",
+          "Check the file name and extension before opening it.",
+          "Do not open a file if you do not know where it comes from."
+        ],
+        "comprendre": [
+          "download = copy a file from the Internet to the computer",
+          "Downloads folder = place where received files are stored",
+          "file extension = end of the file name that shows its type, for example .pdf"
+        ]
+      }
+    },
+    {
+      "id": "fiche-025",
+      "slug": "organise-your-files-and-folders",
+      "titre": "Organise your files and folders",
+      "description": "Create clear folders to store and easily find your documents.",
+      "descriptionMediation": "You use the file explorer on your computer. You create new folders to store your documents. You rename files and folders with simple names. You organise your folders by topic or by year. You place important folders in quick access so you can open them quickly.",
+      "duree": "6 minutes",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Open the file explorer on the computer.",
+          "Create a new folder in the right place.",
+          "Rename the folder with a clear name, for example Taxes 2025.",
+          "Move files into the right folders.",
+          "Put important folders in quick access or on the desktop."
+        ],
+        "aPrevoir": [
+          "A simple way to sort files, by topic or by year.",
+          "A little time to organise the first folders.",
+          "A list of important documents to group together."
+        ],
+        "pointsVigilance": [
+          "Avoid creating too many deep subfolders.",
+          "Give folders precise names so you can find your way.",
+          "Do not move a file if you no longer know where to find it."
+        ],
+        "comprendre": [
+          "folder = virtual box that contains files",
+          "file explorer = tool used to view folders and files",
+          "quick access = shortcut to a folder used often"
+        ]
+      }
+    },
+    {
+      "id": "fiche-026",
+      "slug": "print-a-document-from-your-computer",
+      "titre": "Print a document from your computer",
+      "description": "Print a document from your computer.",
+      "descriptionMediation": "The tutorial explains how to open a document, access the print menu, select the printer and settings such as number of pages and quality, then start printing.",
+      "duree": "Not specified (varies depending on the printer)",
+      "ficheSynthetique": {
+        "essentiel": [],
+        "aPrevoir": [],
+        "pointsVigilance": [],
+        "comprendre": []
+      }
+    },
+    {
+      "id": "fiche-027",
+      "slug": "scan-a-document-with-a-printer",
+      "titre": "Scan a document with a printer",
+      "description": "Digitise a paper document with a printer connected to the computer.",
+      "descriptionMediation": "You prepare the printer and the document to scan. You connect the printer to the computer and turn it on. You place the document on the printer glass. You open the Windows scanning tool. You start the scan, then save the document on the computer.",
+      "duree": "4 minutes 30 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Connect the printer to the computer and turn it on.",
+          "Place the document flat on the printer glass.",
+          "Open the Windows scanning tool.",
+          "Choose the scanner, then start the scan.",
+          "Save the scanned document on the computer."
+        ],
+        "aPrevoir": [
+          "Printer installed and connected to the computer.",
+          "Clean and readable paper document.",
+          "A folder where you can save the scanned file."
+        ],
+        "pointsVigilance": [
+          "Align the document well on the glass so nothing is cut off.",
+          "Wait for the scan to finish before opening the lid.",
+          "Note where the file is saved so you can find it again."
+        ],
+        "comprendre": [
+          "digitise = turn a paper document into a file on the computer",
+          "scanner = part of the printer that reads the document",
+          "PDF file = common format to send or store a document"
+        ]
+      }
+    },
+    {
+      "id": "fiche-028",
+      "slug": "back-up-your-data-on-an-external-drive",
+      "titre": "Back up your data on an external drive",
+      "description": "Copy your important documents to an external hard drive or USB stick.",
+      "descriptionMediation": "You connect an external drive to your computer. You open the file explorer to see your folders. You create a backup folder on the external drive. You copy your important documents into this folder. You check that the files are on the drive before removing it.",
+      "duree": "8 minutes",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Connect the external drive or USB stick to the computer.",
+          "Open the file explorer and find the external drive.",
+          "Create a backup folder on this drive.",
+          "Select your important documents and copy them into this folder.",
+          "Check that the files have been copied to the external drive."
+        ],
+        "aPrevoir": [
+          "An external drive or USB stick with enough space.",
+          "A list of important folders or files to back up.",
+          "A quiet moment to let the file copy finish."
+        ],
+        "pointsVigilance": [
+          "Do not unplug the drive while files are copying.",
+          "Always eject the drive properly before removing it.",
+          "Check that you are copying to the external drive, not the other way around."
+        ],
+        "comprendre": [
+          "backup = safety copy of important files",
+          "external drive = storage device connected by USB",
+          "file explorer = window that shows the computer folders"
+        ]
+      }
+    },
+    {
+      "id": "fiche-029",
+      "slug": "book-and-buy-a-sncf-connect-ticket",
+      "titre": "Book and buy a SNCF Connect ticket",
+      "description": "Search for a journey, choose a ticket, pay and retrieve your train ticket.",
+      "descriptionMediation": "You learn how to search for a simple journey. You choose the train that suits you. You create or use an account if needed. You pay for your ticket online. You then find your ticket in your account or in your inbox.",
+      "duree": "24 minutes 09 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Enter the departure station, arrival station, date and time.",
+          "Choose a train and a suitable fare.",
+          "Enter the traveller information.",
+          "Check the journey and price summary.",
+          "Pay online and keep the confirmation."
+        ],
+        "aPrevoir": [
+          "Have your bank card within reach.",
+          "Know the departure and arrival stations.",
+          "Have access to your inbox or your account."
+        ],
+        "pointsVigilance": [
+          "Check the date and direction of the journey before paying.",
+          "Check the number of travellers and the class.",
+          "Make sure the price and conditions suit you."
+        ],
+        "comprendre": [
+          "e-ticket = digital train ticket shown on a screen",
+          "customer account = personal space with your information",
+          "booking reference = code to find your ticket again"
+        ]
+      }
+    },
+    {
+      "id": "fiche-030",
+      "slug": "find-a-route-with-google-maps",
+      "titre": "Find a route with Google Maps",
+      "description": "Search for an address, start a route and follow the journey with Google Maps.",
+      "descriptionMediation": "You open Google Maps on your computer or smartphone. You enter an address or a place to reach. You start a route by choosing the transport mode. You look at the different journey options. You then follow the route shown until you arrive.",
+      "duree": "21 minutes 31 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Open Google Maps on your computer or phone.",
+          "Enter the address or place in the search bar.",
+          "Click Directions, then check the starting point.",
+          "Choose the transport mode: car, public transport, walking...",
+          "Start the journey and follow the directions until arrival."
+        ],
+        "aPrevoir": [
+          "An active Internet connection.",
+          "The exact address or name of the place to reach.",
+          "Enough battery if you use the phone while travelling."
+        ],
+        "pointsVigilance": [
+          "Check the correct starting point before starting the route.",
+          "Look at the journey time and estimated arrival time.",
+          "Do not handle the phone while driving; use a holder or ask a passenger."
+        ],
+        "comprendre": [
+          "route = path suggested to go from point A to point B",
+          "transport mode = way of travelling, such as car, bus, walking or bike",
+          "current location = place where you are according to the device location"
+        ]
+      }
+    },
+    {
+      "id": "fiche-032",
+      "slug": "sign-up-and-book-an-appointment-on-doctolib",
+      "titre": "Sign up and book an appointment on Doctolib",
+      "description": "Create a Doctolib account and book an appointment with a doctor online.",
+      "descriptionMediation": "You create your Doctolib account with your personal information. You confirm your phone number with a code received by SMS. You log in to your space. You search for a doctor or specialist. You choose a time slot and confirm the appointment.",
+      "duree": "1 minute 05 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Go to the Doctolib website and click Log in.",
+          "Click Sign up and fill in your personal information.",
+          "Confirm your phone number with the code received by SMS.",
+          "Log in to your account, then search for a doctor or specialist.",
+          "Choose an available time slot and confirm the appointment."
+        ],
+        "aPrevoir": [
+          "A valid email address and phone number.",
+          "Your personal information: name, date of birth, address.",
+          "A quiet moment to read and confirm the steps."
+        ],
+        "pointsVigilance": [
+          "Check that you are on the official Doctolib website.",
+          "Check the doctor’s name, date and time before confirming.",
+          "Keep the SMS or email confirmation so you can find the appointment again."
+        ],
+        "comprendre": [
+          "Doctolib account = personal space used to manage medical appointments",
+          "time slot = exact date and time offered for an appointment",
+          "confirmation = message proving that the appointment is booked"
+        ]
+      }
+    },
+    {
+      "id": "fiche-033",
+      "slug": "book-a-hotel-on-booking",
+      "titre": "Book a hotel on Booking",
+      "description": "Create an account and book a hotel room on Booking.",
+      "descriptionMediation": "You create or use an account to log in. You search for accommodation in the city and on the dates you want. You choose a hotel and a room type. You check the booking summary. You confirm the booking by following the steps shown.",
+      "duree": "5 minutes 05 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Log in or create an account on the website.",
+          "Enter the city, dates and number of travellers.",
+          "Start the search and choose suitable accommodation.",
+          "Click Book and fill in the requested information.",
+          "Confirm the booking and note the stay details."
+        ],
+        "aPrevoir": [
+          "The stay dates and the city you want.",
+          "The number of people and rooms.",
+          "An accepted payment method if needed."
+        ],
+        "pointsVigilance": [
+          "Check the dates, price and cancellation conditions.",
+          "Read the main reviews and the accommodation rating.",
+          "Check the traveller’s name and contact details before confirming."
+        ],
+        "comprendre": [
+          "booking = agreement to keep a room for a given date",
+          "cancellation conditions = rules if you need to cancel or change",
+          "user account = personal space with your bookings"
+        ]
+      }
+    },
+    {
+      "id": "fiche-034",
+      "slug": "learn-to-use-whatsapp",
+      "titre": "Learn to use WhatsApp",
+      "description": "Install WhatsApp, send messages and make calls with your smartphone.",
+      "descriptionMediation": "You install WhatsApp on your phone and create your account with your number. You add or find your contacts in the app. You learn how to send simple messages or messages with photos. You make voice or video calls. You also discover group chats to talk with several people.",
+      "duree": "14 minutes 50 seconds",
+      "ficheSynthetique": {
+        "essentiel": [
+          "Install WhatsApp from the phone’s app store.",
+          "Open WhatsApp and create your account with your phone number.",
+          "Add or check your contacts in the app.",
+          "Send a message and a photo to a contact.",
+          "Make a voice or video call to a contact."
+        ],
+        "aPrevoir": [
+          "A smartphone with an Internet connection.",
+          "Your active phone number to receive the code.",
+          "The phone numbers of people you want to contact."
+        ],
+        "pointsVigilance": [
+          "Check the right contact before sending a message or photo.",
+          "Do not share sensitive information in groups.",
+          "Watch mobile data use for video calls."
+        ],
+        "comprendre": [
+          "instant messaging = system used to exchange messages live",
+          "video call = call where you see the person on screen",
+          "WhatsApp group = chat with several people at the same time"
+        ]
+      }
+    },
+    {
+      "id": "fiche-035"
+    }
+  ]
+}

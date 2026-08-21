@@ -1,0 +1,39 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+---
+
+<AppLayout
+  title="Page introuvable — La Formation pour tous"
+  lang="fr"
+  description="La page demandée est introuvable."
+>
+  <section class="not-found">
+    <div class="lft-container lft-container--narrow">
+      <h1>Page introuvable</h1>
+
+      <p>
+        La page que vous cherchez n’existe pas ou n’est plus disponible.
+      </p>
+
+      <a href="/fr">
+        Retour à l’accueil
+      </a>
+    </div>
+  </section>
+</AppLayout>
+
+<style>
+  .not-found {
+    padding-block: var(--lft-space-8);
+  }
+
+  .not-found p {
+    margin-top: var(--lft-space-4);
+    max-width: var(--lft-reading-width);
+  }
+
+  .not-found a {
+    display: inline-block;
+    margin-top: var(--lft-space-5);
+  }
+</style>

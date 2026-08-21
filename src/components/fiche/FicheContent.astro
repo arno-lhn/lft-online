@@ -13,6 +13,8 @@ import type {
   Locale,
 } from "../../types/fiche";
 
+type FicheSeoPaths = Record<Locale, string>;
+
 interface LocalizedService {
   id: string;
   nom: string;
@@ -26,6 +28,7 @@ interface SimpleProps {
   content: FicheLocale;
   source: FicheSource;
   audioFallbackFr?: string;
+  seoPaths?: FicheSeoPaths;
   serviceQuestion?: never;
   serviceDefaut?: never;
   services?: never;
@@ -37,6 +40,7 @@ interface MultiServiceProps {
   serviceQuestion: string;
   serviceDefaut: string;
   services: LocalizedService[];
+  seoPaths?: FicheSeoPaths;
   source?: never;
 }
 
@@ -44,6 +48,7 @@ type Props = SimpleProps | MultiServiceProps;
 
 const props = Astro.props;
 const isMultiService = props.services !== undefined;
+
 const activeService = isMultiService
   ? props.services.find((service) => service.id === props.serviceDefaut)
   : undefined;
@@ -56,18 +61,29 @@ if (isMultiService && !activeService) {
 
 const locale = props.locale;
 const content = props.content;
+
 const displayedContent = isMultiService
   ? activeService!.content
   : props.content;
+
 const displayedSource = isMultiService
   ? activeService!.source
   : props.source;
+
 const displayedAudioFallbackFr = isMultiService
   ? activeService!.audioFallbackFr
   : props.audioFallbackFr;
+
+const canonicalPath = props.seoPaths?.[locale];
+const alternatePaths = props.seoPaths;
 ---
 
-<AppLayout title={`${content.titre} — La Formation pour tous`} lang={locale}>
+<AppLayout
+  title={`${content.titre} — La Formation pour tous`}
+  lang={locale}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
   <article class="fiche" data-fiche-content>
     <div class="lft-container lft-container--narrow">
       <h1>{content.titre}</h1>
