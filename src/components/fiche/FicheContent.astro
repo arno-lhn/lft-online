@@ -18,12 +18,14 @@ interface LocalizedService {
   nom: string;
   source: FicheSource;
   content: FicheServiceLocale;
+  audioFallbackFr?: string;
 }
 
 interface SimpleProps {
   locale: Locale;
   content: FicheLocale;
   source: FicheSource;
+  audioFallbackFr?: string;
   serviceQuestion?: never;
   serviceDefaut?: never;
   services?: never;
@@ -60,6 +62,9 @@ const displayedContent = isMultiService
 const displayedSource = isMultiService
   ? activeService!.source
   : props.source;
+const displayedAudioFallbackFr = isMultiService
+  ? activeService!.audioFallbackFr
+  : props.audioFallbackFr;
 ---
 
 <AppLayout title={`${content.titre} — La Formation pour tous`} lang={locale}>
@@ -101,6 +106,8 @@ const displayedSource = isMultiService
       <FicheSummary
         ficheSynthetique={displayedContent.ficheSynthetique}
         audioResume={displayedContent.audio.resume}
+        audioFallbackFr={displayedAudioFallbackFr}
+        locale={locale}
       />
     </div>
   </article>
@@ -154,6 +161,8 @@ const displayedSource = isMultiService
             detail: {
               ficheSynthetique: service.content.ficheSynthetique,
               audioResume: service.content.audio.resume,
+              audioFallbackFr: service.audioFallbackFr,
+              locale,
             },
           }),
         );

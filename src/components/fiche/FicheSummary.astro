@@ -1,12 +1,20 @@
 ---
-import type { FicheSynthetique } from "../../types/fiche";
+import type { FicheSynthetique, Locale } from "../../types/fiche";
 
 interface Props {
   ficheSynthetique: FicheSynthetique;
   audioResume?: string;
+  audioFallbackFr?: string;
+  locale: Locale;
 }
 
-const { ficheSynthetique, audioResume } = Astro.props;
+const {
+  ficheSynthetique,
+  audioResume,
+  audioFallbackFr,
+  locale,
+} = Astro.props;
+const selectedAudio = audioResume || audioFallbackFr;
 ---
 
 <section
@@ -18,15 +26,16 @@ const { ficheSynthetique, audioResume } = Astro.props;
     <h2 id="summary-title">Ce qu'il faut retenir</h2>
 
     <div class="fiche__actions">
-      <audio id="fiche-audio" preload="none" hidden={!audioResume}>
-        <source src={audioResume} type="audio/mpeg" />
+      <audio id="fiche-audio" preload="none" hidden={!selectedAudio}>
+        <source src={selectedAudio} type="audio/mpeg" />
       </audio>
 
       <button
         class="fiche-action"
         type="button"
         data-audio-trigger
-        hidden={!audioResume}
+        hidden={!selectedAudio}
+        data-audio-locale={locale}
       >
         <svg
           aria-hidden="true"
@@ -135,36 +144,190 @@ const { ficheSynthetique, audioResume } = Astro.props;
       return;
     }
 
+    const speechLanguage = {
+      fr: "fr-FR",
+      en: "en-GB",
+      it: "it-IT",
+    };
+    const speechSupported =
+      "speechSynthesis" in window &&
+      "SpeechSynthesisUtterance" in window;
+    let locale = audioTrigger.dataset.audioLocale ?? "fr";
+    let mp3Url = audioSource.getAttribute("src") || undefined;
+    let ficheSynthetique = readDisplayedSummary();
+    let speechUtterance: SpeechSynthesisUtterance | undefined;
+    let playbackRequested = false;
+    let strategyVersion = 0;
+
+    function readDisplayedSummary() {
+      return Object.fromEntries(
+        ["essentiel", "aPrevoir", "pointsVigilance", "comprendre"].map(
+          (key) => [
+            key,
+            Array.from(
+              summary.querySelectorAll(`[data-summary-list="${key}"] li`),
+            ).map((item) => item.textContent ?? ""),
+          ],
+        ),
+      );
+    }
+
+    function buildSpeechText() {
+      const sections = [
+        ["L'essentiel", ficheSynthetique.essentiel],
+        ["À prévoir", ficheSynthetique.aPrevoir],
+        ["Points de vigilance", ficheSynthetique.pointsVigilance],
+        ["À comprendre", ficheSynthetique.comprendre],
+      ];
+
+      return sections
+        .flatMap(([heading, items]) => [heading, ...items])
+        .join(". ");
+    }
+
     const resetAudioLabel = () => {
       audioTrigger.querySelector("span")!.textContent =
         "Écouter l'explication";
     };
 
-    audioTrigger.addEventListener("click", () => {
-      if (audio.paused) {
-        void audio.play();
+    function stopPlayback() {
+      playbackRequested = false;
+      audio.pause();
+
+      if (audio.currentTime !== 0) {
+        audio.currentTime = 0;
+      }
+
+      if (speechSupported) {
+        window.speechSynthesis.cancel();
+      }
+
+      speechUtterance = undefined;
+      resetAudioLabel();
+    }
+
+    function updateControlAvailability() {
+      const available = Boolean(mp3Url) || speechSupported;
+      audio.hidden = !mp3Url;
+      audioTrigger.hidden = !available;
+      audioTrigger.disabled = !available;
+    }
+
+    function startSpeech() {
+      if (!speechSupported) {
+        updateControlAvailability();
+        return;
+      }
+
+      window.speechSynthesis.cancel();
+
+      const utterance = new SpeechSynthesisUtterance(buildSpeechText());
+      utterance.lang = speechLanguage[locale as keyof typeof speechLanguage]
+        ?? "fr-FR";
+      utterance.addEventListener("end", () => {
+        if (speechUtterance === utterance) {
+          playbackRequested = false;
+          speechUtterance = undefined;
+          resetAudioLabel();
+        }
+      });
+      utterance.addEventListener("error", () => {
+        if (speechUtterance === utterance) {
+          playbackRequested = false;
+          speechUtterance = undefined;
+          resetAudioLabel();
+        }
+      });
+
+      speechUtterance = utterance;
+      playbackRequested = true;
+      audioTrigger.querySelector("span")!.textContent = "Mettre en pause";
+      window.speechSynthesis.speak(utterance);
+    }
+
+    function useSpeechFallback(startImmediately: boolean) {
+      audio.pause();
+      audioSource.removeAttribute("src");
+      mp3Url = undefined;
+      audio.load();
+      updateControlAvailability();
+
+      if (startImmediately) {
+        startSpeech();
+      } else {
+        resetAudioLabel();
+      }
+    }
+
+    audioTrigger.addEventListener("click", async () => {
+      if (playbackRequested) {
+        stopPlayback();
+        return;
+      }
+
+      playbackRequested = true;
+      const requestedVersion = strategyVersion;
+
+      if (!mp3Url) {
+        startSpeech();
+        return;
+      }
+
+      try {
+        await audio.play();
+
+        if (requestedVersion !== strategyVersion) {
+          audio.pause();
+          return;
+        }
+
         audioTrigger.querySelector("span")!.textContent =
           "Mettre en pause";
-      } else {
-        audio.pause();
-        resetAudioLabel();
+      } catch {
+        if (requestedVersion !== strategyVersion) {
+          return;
+        }
+
+        useSpeechFallback(true);
       }
     });
 
-    audio.addEventListener("ended", resetAudioLabel);
+    audio.addEventListener("ended", () => {
+      playbackRequested = false;
+      resetAudioLabel();
+    });
+
+    audio.addEventListener("error", () => {
+      if (!mp3Url) {
+        return;
+      }
+
+      const expectedUrl = new URL(mp3Url, document.baseURI).href;
+
+      if (audio.currentSrc && audio.currentSrc !== expectedUrl) {
+        return;
+      }
+
+      const startImmediately = playbackRequested;
+      useSpeechFallback(startImmediately);
+    });
 
     summary.addEventListener("fiche-summary:update", (event) => {
       if (!(event instanceof CustomEvent)) {
         return;
       }
 
-      const { ficheSynthetique, audioResume } = event.detail;
+      const {
+        ficheSynthetique: nextSummary,
+        audioResume,
+        audioFallbackFr,
+        locale: nextLocale,
+      } = event.detail;
 
-      audio.pause();
-      audio.currentTime = 0;
-      resetAudioLabel();
+      strategyVersion += 1;
+      stopPlayback();
 
-      for (const [key, items] of Object.entries(ficheSynthetique)) {
+      for (const [key, items] of Object.entries(nextSummary)) {
         const list = summary.querySelector(`[data-summary-list="${key}"]`);
 
         if (!(list instanceof HTMLUListElement) || !Array.isArray(items)) {
@@ -180,18 +343,26 @@ const { ficheSynthetique, audioResume } = Astro.props;
         );
       }
 
-      if (typeof audioResume === "string" && audioResume !== "") {
-        audioSource.src = audioResume;
-        audio.hidden = false;
-        audioTrigger.hidden = false;
+      ficheSynthetique = nextSummary;
+      locale = typeof nextLocale === "string" ? nextLocale : "fr";
+      audioTrigger.dataset.audioLocale = locale;
+      mp3Url =
+        (typeof audioResume === "string" && audioResume) ||
+        (typeof audioFallbackFr === "string" && audioFallbackFr) ||
+        undefined;
+
+      if (mp3Url) {
+        audioSource.src = mp3Url;
       } else {
         audioSource.removeAttribute("src");
-        audio.hidden = true;
-        audioTrigger.hidden = true;
       }
 
       audio.load();
+      updateControlAvailability();
     });
+
+    window.addEventListener("pagehide", stopPlayback, { once: true });
+    updateControlAvailability();
   });
 </script>
 
