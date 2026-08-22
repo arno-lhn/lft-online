@@ -1,0 +1,36 @@
+{
+  "slug": "accedere-al-proprio-account-caf",
+  "titre": "Accedere al proprio account CAF",
+  "description": "Accedere al proprio account CAF per consultare e gestire il proprio fascicolo.",
+  "tags": [
+    "caf",
+    "allocations",
+    "connexion",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Andare sul sito della CAF e cliccare su Il mio account.",
+      "Inserire le 13 cifre del proprio numero di previdenza sociale.",
+      "Inserire la password, poi cliccare su Accedere.",
+      "Accedere alla home dell'account.",
+      "Aprire le sezioni per vedere i pagamenti e le pratiche."
+    ],
+    "aPrevoir": [
+      "Avere il proprio numero di previdenza sociale a portata di mano.",
+      "Conoscere la password CAF o poterla recuperare.",
+      "Essere in un luogo tranquillo per inserire le informazioni."
+    ],
+    "pointsVigilance": [
+      "Verificare le cifre del numero di previdenza sociale prima di confermare.",
+      "Non inserire la password su un computer condiviso non sicuro.",
+      "Disconnettersi dopo la consultazione, soprattutto su un computer pubblico."
+    ],
+    "comprendre": [
+      "Il mio account = spazio online per seguire il proprio fascicolo CAF.",
+      "numero di previdenza sociale = identificativo usato per accedere.",
+      "password = codice segreto per proteggere l'accesso all'account."
+    ]
+  },
+  "audio": {}
+}

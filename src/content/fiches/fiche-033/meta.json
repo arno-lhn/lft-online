@@ -1,0 +1,21 @@
+{
+  "id": "fiche-033",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "voyages",
+  "intentionPrincipale": "se_deplacer",
+  "intentionSecondaire": null,
+  "actions": [
+    "reserver"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
+  "multiService": false
+}

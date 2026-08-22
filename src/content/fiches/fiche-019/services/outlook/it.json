@@ -1,0 +1,29 @@
+{
+  "nom": "Outlook",
+  "description": "Scaricare e aprire un allegato ricevuto in Outlook.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire il messaggio in Outlook.",
+      "Trovare l'allegato nell'email.",
+      "Cliccare su Scarica.",
+      "Aspettare la fine del download.",
+      "Aprire il file dalla cartella Download."
+    ],
+    "aPrevoir": [
+      "Accesso alla casella Outlook.",
+      "Spazio sufficiente sul dispositivo.",
+      "Un programma capace di aprire il documento."
+    ],
+    "pointsVigilance": [
+      "Controllare il mittente prima di aprire un allegato.",
+      "Non aprire un file inatteso.",
+      "Fare attenzione ai file che chiedono di abilitare contenuti."
+    ],
+    "comprendre": [
+      "allegato = file ricevuto con un email",
+      "scaricare = salvare un file sul dispositivo",
+      "cartella Download = luogo abituale per i file scaricati"
+    ]
+  },
+  "audio": {}
+}

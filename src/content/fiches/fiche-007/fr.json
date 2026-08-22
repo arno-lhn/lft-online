@@ -1,0 +1,36 @@
+{
+  "slug": "creer-un-compte-impots-gouv",
+  "titre": "Créer un compte impots.gouv",
+  "description": "Créer son espace particulier sur impots.gouv.fr pour accéder aux services fiscaux.",
+  "tags": [
+    "impots",
+    "fiscalite",
+    "compte-en-ligne",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Préparer son numéro fiscal, son revenu fiscal de référence et son numéro d'accès en ligne.",
+      "Aller sur impots.gouv.fr puis ouvrir l'espace particulier.",
+      "Entrer son numéro fiscal et son mot de passe.",
+      "Saisir son adresse e-mail, la confirmer, puis choisir un mot de passe.",
+      "Valider le mail reçu pour terminer la création du compte."
+    ],
+    "aPrevoir": [
+      "Ses avis ou documents fiscaux.",
+      "Une adresse e-mail accessible.",
+      "De quoi noter son mot de passe."
+    ],
+    "pointsVigilance": [
+      "Vérifier les informations avant de valider.",
+      "Garder le mot de passe en lieu sûr.",
+      "Ouvrir le mail de confirmation et cliquer sur le lien."
+    ],
+    "comprendre": [
+      "numéro fiscal = identifiant personnel pour les impôts",
+      "revenu fiscal de référence = chiffre indiqué sur l'avis d'imposition",
+      "mot de passe = code secret pour accéder au compte"
+    ]
+  },
+  "audio": {}
+}

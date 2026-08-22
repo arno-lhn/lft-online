@@ -1,0 +1,29 @@
+{
+  "nom": "Gmail",
+  "description": "Scaricare e aprire un allegato ricevuto in Gmail.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire il messaggio in Gmail.",
+      "Trovare il file allegato nel messaggio.",
+      "Cliccare sul pulsante di download.",
+      "Aspettare che il file sia salvato.",
+      "Aprire il file dalla cartella Download."
+    ],
+    "aPrevoir": [
+      "Accesso alla casella Gmail.",
+      "Spazio sufficiente sul computer.",
+      "Un programma capace di aprire quel tipo di file."
+    ],
+    "pointsVigilance": [
+      "Controllare chi ha inviato l'email prima di aprire il file.",
+      "Non aprire un allegato inatteso.",
+      "Controllare il file se il computer lo richiede."
+    ],
+    "comprendre": [
+      "allegato = file inviato con un email",
+      "scaricare = salvare il file sul computer",
+      "cartella Download = cartella dove spesso arrivano i file scaricati"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "debloquer-son-telephone-avec-un-code-puk",
+  "titre": "Débloquer son téléphone avec un code PUK",
+  "description": "Retrouver et saisir le code PUK, puis choisir un nouveau code PIN pour débloquer une carte SIM verrouillée.",
+  "tags": [
+    "smartphone",
+    "code-puk",
+    "carte-sim",
+    "deblocage"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Retrouver le code PUK associé à la carte SIM.",
+      "Saisir le code PUK sur le téléphone.",
+      "Valider le code PUK.",
+      "Choisir un nouveau code PIN.",
+      "Saisir une seconde fois le nouveau code PIN pour le confirmer."
+    ],
+    "aPrevoir": [
+      "Le téléphone contenant la carte SIM verrouillée.",
+      "Le code PUK associé à cette carte SIM.",
+      "Un nouveau code PIN."
+    ],
+    "pointsVigilance": [
+      "Ne pas confondre le code PIN et le code PUK.",
+      "Utiliser le code PUK associé à la carte SIM verrouillée.",
+      "Saisir le même nouveau code PIN lors de la confirmation."
+    ],
+    "comprendre": [
+      "carte SIM = carte qui permet d’utiliser son abonnement téléphonique",
+      "code PIN = code qui protège l’accès à la carte SIM",
+      "code PUK = code qui permet de débloquer une carte SIM verrouillée"
+    ]
+  },
+  "audio": {}
+}

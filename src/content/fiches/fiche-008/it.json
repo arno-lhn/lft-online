@@ -1,0 +1,36 @@
+{
+  "slug": "dichiarare-i-propri-redditi-online",
+  "titre": "Dichiarare i propri redditi online",
+  "description": "Compilare e inviare la propria dichiarazione dei redditi online su impots.gouv.fr.",
+  "tags": [
+    "impots",
+    "declaration",
+    "revenus",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Accedere al proprio spazio su impots.gouv.fr.",
+      "Aprire la dichiarazione online.",
+      "Verificare gli importi precompilati con la busta paga.",
+      "Adattare la situazione familiare se necessario.",
+      "Correggere le caselle necessarie, poi confermare la dichiarazione."
+    ],
+    "aPrevoir": [
+      "Identificativi per accedere al proprio account online.",
+      "Busta paga di dicembre dell'anno interessato.",
+      "Lista di eventuali conti bancari all'estero."
+    ],
+    "pointsVigilance": [
+      "Confrontare gli importi precompilati con la busta paga.",
+      "Verificare la situazione familiare: matrimonio, divorzio, figli.",
+      "Dichiarare i conti all'estero se se ne possiedono."
+    ],
+    "comprendre": [
+      "importi precompilati = cifre già inserite dall'amministrazione",
+      "situazione familiare = informazioni su coppia e figli",
+      "conti all'estero = conti bancari fuori dalla Francia"
+    ]
+  },
+  "audio": {}
+}

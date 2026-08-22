@@ -1,0 +1,21 @@
+{
+  "id": "fiche-020",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "smartphone",
+  "intentionPrincipale": "vie_quotidienne",
+  "intentionSecondaire": null,
+  "actions": [
+    "installer"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "ne_fonctionne_plus"
+  ],
+  "devices": [
+    "mobile"
+  ],
+  "multiService": false
+}

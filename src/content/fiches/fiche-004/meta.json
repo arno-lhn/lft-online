@@ -1,0 +1,23 @@
+{
+  "id": "fiche-004",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "sante",
+  "intentionPrincipale": "sante",
+  "intentionSecondaire": "demarches_administratives",
+  "actions": [
+    "creer_compte",
+    "consulter"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
+  "multiService": false
+}

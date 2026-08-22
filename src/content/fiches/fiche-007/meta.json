@@ -1,0 +1,21 @@
+{
+  "id": "fiche-007",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "demarches",
+  "intentionPrincipale": "demarches_administratives",
+  "intentionSecondaire": null,
+  "actions": [
+    "creer_compte"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
+  "multiService": false
+}

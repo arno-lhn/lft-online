@@ -1,0 +1,36 @@
+{
+  "slug": "creer-un-compte-caf",
+  "titre": "Créer un compte CAF",
+  "description": "Créer son compte CAF en ligne pour gérer ses droits et allocations.",
+  "tags": [
+    "caf",
+    "allocations",
+    "compte-en-ligne",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aller sur le site de la CAF et ouvrir la page Mon compte.",
+      "Cliquer sur Créer un compte.",
+      "Remplir les informations d’état civil et de contact.",
+      "Recevoir un code par mail et le saisir sur le site.",
+      "Choisir un mot de passe pour finaliser la création."
+    ],
+    "aPrevoir": [
+      "Avoir son numéro de sécurité sociale si possible.",
+      "Avoir accès à sa boîte mail pendant l’inscription.",
+      "Prévoir un mot de passe simple à retenir et difficile à deviner."
+    ],
+    "pointsVigilance": [
+      "Saisir exactement les informations comme sur les papiers officiels.",
+      "Vérifier l’adresse mail avant de valider.",
+      "Conserver son mot de passe en lieu sûr."
+    ],
+    "comprendre": [
+      "compte CAF = espace en ligne pour suivre ses droits et ses paiements.",
+      "code de verification = code reçu par mail pour confirmer son identité.",
+      "mot de passe = suite de caractères pour sécuriser l’accès au compte."
+    ]
+  },
+  "audio": {}
+}

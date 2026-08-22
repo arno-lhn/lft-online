@@ -1,0 +1,29 @@
+{
+  "nom": "Outlook",
+  "description": "Aprire Outlook e accedere per consultare i messaggi.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire un browser e andare alla pagina di accesso Outlook.",
+      "Cliccare su Accedi, poi inserire l'indirizzo email.",
+      "Inserire la password e confermare.",
+      "Attendere la visualizzazione della casella di posta.",
+      "Cliccare su un messaggio per leggerlo."
+    ],
+    "aPrevoir": [
+      "Il proprio indirizzo email Microsoft: Outlook, Hotmail, Live o MSN.",
+      "La password dell'account Microsoft.",
+      "Una connessione Internet attiva."
+    ],
+    "pointsVigilance": [
+      "Verificare di essere sulla pagina ufficiale di Outlook.",
+      "Non condividere mai la password con nessuno.",
+      "Disconnettersi su un computer condiviso."
+    ],
+    "comprendre": [
+      "account Microsoft = account usato per Outlook e altri servizi Microsoft",
+      "casella di posta = pagina dove si vedono i nuovi messaggi",
+      "password = codice segreto per accedere alla casella email"
+    ]
+  },
+  "audio": {}
+}

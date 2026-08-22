@@ -1,0 +1,22 @@
+{
+  "id": "fiche-003",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "sante",
+  "intentionPrincipale": "sante",
+  "intentionSecondaire": "demarches_administratives",
+  "actions": [
+    "telecharger"
+  ],
+  "blocages": [
+    "document",
+    "ne_sait_pas_commencer"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
+  "multiService": false
+}

@@ -1,0 +1,29 @@
+{
+  "nom": "Yahoo",
+  "description": "Scaricare e aprire un allegato ricevuto in Yahoo Mail.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire il messaggio in Yahoo Mail.",
+      "Trovare l'allegato nel messaggio.",
+      "Cliccare sul pulsante di download.",
+      "Aspettare che il file finisca di scaricarsi.",
+      "Ritrovare il file e aprirlo."
+    ],
+    "aPrevoir": [
+      "Accesso alla casella Yahoo Mail.",
+      "Spazio sufficiente sul dispositivo.",
+      "Un programma capace di leggere il file."
+    ],
+    "pointsVigilance": [
+      "Aprire solo file di mittenti fidati.",
+      "Controllare che il nome del file sembri normale.",
+      "Non aprire un file se l'email sembra sospetta."
+    ],
+    "comprendre": [
+      "allegato = file inviato con un email",
+      "scaricare = salvare il file sul dispositivo",
+      "nome del file = nome usato per riconoscere il documento"
+    ]
+  },
+  "audio": {}
+}

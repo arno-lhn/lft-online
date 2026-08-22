@@ -1,0 +1,36 @@
+{
+  "slug": "log-in-to-your-caf-account",
+  "titre": "Log in to your CAF account",
+  "description": "Log in to your CAF account to view and manage your file.",
+  "tags": [
+    "caf",
+    "allocations",
+    "connexion",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Go to the CAF website and click My Account.",
+      "Enter the 13 digits of your French social security number.",
+      "Enter your password, then click Log In.",
+      "Access the account home page.",
+      "Open the sections to view your payments and procedures."
+    ],
+    "aPrevoir": [
+      "Have your French social security number within reach.",
+      "Know your CAF password or be able to recover it.",
+      "Be in a quiet place to enter your information."
+    ],
+    "pointsVigilance": [
+      "Check the digits of your French social security number before confirming.",
+      "Do not enter your password on a shared computer that is not secure.",
+      "Log out after checking your account, especially on a public computer."
+    ],
+    "comprendre": [
+      "My Account = online space to follow your CAF file.",
+      "French social security number = identifier used to log in.",
+      "password = secret code to protect access to the account."
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "recognise-a-fake-sms-smishing",
+  "titre": "Recognise a fake SMS (smishing)",
+  "description": "Recognise a fraudulent SMS and know how to react.",
+  "tags": [
+    "smishing",
+    "sms-frauduleux",
+    "arnaques",
+    "securite"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Never click a link in a doubtful SMS.",
+      "Official organisations never ask for your codes by SMS.",
+      "Always check who sent the message.",
+      "If in doubt, contact the organisation directly."
+    ],
+    "aPrevoir": [
+      "Take time to read the message without rushing.",
+      "Get into the habit of checking on the official website.",
+      "Know the number 33700 to report a suspicious SMS."
+    ],
+    "pointsVigilance": [
+      "An SMS can show a fake sender name.",
+      "Never call back an unknown number from an SMS.",
+      "If you clicked, change your passwords immediately."
+    ],
+    "comprendre": [
+      "smishing = SMS scam used to steal your information",
+      "phishing = technique used to trick you by copying an official service",
+      "33700 = official number to report suspicious SMS messages"
+    ]
+  },
+  "audio": {}
+}

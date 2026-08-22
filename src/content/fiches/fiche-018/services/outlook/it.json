@@ -1,0 +1,29 @@
+{
+  "nom": "Outlook",
+  "description": "Inviare un email con uno o più allegati da Outlook.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire Outlook e cliccare su Nuovo messaggio.",
+      "Inserire l'indirizzo del destinatario e l'oggetto.",
+      "Scrivere un messaggio semplice.",
+      "Cliccare su Allega e scegliere il file.",
+      "Verificare l'allegato, poi cliccare su Invia."
+    ],
+    "aPrevoir": [
+      "Conoscere l'indirizzo email del destinatario.",
+      "Sapere dove è salvato il file sul computer.",
+      "Avere una connessione Internet attiva."
+    ],
+    "pointsVigilance": [
+      "Non inviare file troppo pesanti.",
+      "Controllare che sia il file giusto.",
+      "Rileggere l'indirizzo del destinatario prima di inviare."
+    ],
+    "comprendre": [
+      "allegato = file aggiunto all'email",
+      "destinatario = persona che riceve l'email",
+      "icona graffetta = pulsante usato per allegare un file"
+    ]
+  },
+  "audio": {}
+}

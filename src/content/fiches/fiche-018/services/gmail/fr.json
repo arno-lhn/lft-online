@@ -1,0 +1,29 @@
+{
+  "nom": "Gmail",
+  "description": "Envoyer un email avec une ou plusieurs pièces jointes depuis Gmail.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Ouvrir Gmail et cliquer sur Nouveau message.",
+      "Saisir l’adresse du destinataire et l’objet.",
+      "Écrire quelques mots dans le message.",
+      "Cliquer sur le trombone et choisir le fichier.",
+      "Attendre le chargement puis cliquer sur Envoyer."
+    ],
+    "aPrevoir": [
+      "Avoir le fichier déjà enregistré sur l’ordinateur.",
+      "Connaître l’adresse mail du destinataire.",
+      "Être connecté à son compte Gmail."
+    ],
+    "pointsVigilance": [
+      "Vérifier le bon destinataire avant d’envoyer.",
+      "Contrôler que le bon fichier est joint.",
+      "Ne pas fermer la fenêtre pendant le chargement."
+    ],
+    "comprendre": [
+      "pièce jointe = fichier ajouté à l’email.",
+      "trombone = bouton pour ajouter un fichier.",
+      "destinataire = personne qui reçoit le mail."
+    ]
+  },
+  "audio": {}
+}

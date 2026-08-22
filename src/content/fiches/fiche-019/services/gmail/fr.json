@@ -1,0 +1,11 @@
+{
+  "nom": "Gmail",
+  "description": "Télécharger et ouvrir une pièce jointe reçue dans Gmail.",
+  "ficheSynthetique": {
+    "essentiel": [],
+    "aPrevoir": [],
+    "pointsVigilance": [],
+    "comprendre": []
+  },
+  "audio": {}
+}

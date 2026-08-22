@@ -1,0 +1,36 @@
+{
+  "slug": "create-an-impots-gouv-account",
+  "titre": "Create an impots.gouv account",
+  "description": "Create your personal account on impots.gouv.fr to access French tax services.",
+  "tags": [
+    "impots",
+    "fiscalite",
+    "compte-en-ligne",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Prepare your numéro fiscal, your revenu fiscal de référence and your online access number.",
+      "Go to impots.gouv.fr and open the 'espace particulier'.",
+      "Enter your numéro fiscal and password.",
+      "Enter your email address, confirm it, then choose a password.",
+      "Click the confirmation email to complete the account creation."
+    ],
+    "aPrevoir": [
+      "Your French tax notices or documents.",
+      "An accessible email address.",
+      "Something to write your password down."
+    ],
+    "pointsVigilance": [
+      "Check the information before confirming.",
+      "Keep your password in a safe place.",
+      "Open the confirmation email and click the link."
+    ],
+    "comprendre": [
+      "numéro fiscal = personal identifier for French taxes",
+      "revenu fiscal de référence = figure shown on the French tax notice",
+      "password = secret code to access the account"
+    ]
+  },
+  "audio": {}
+}

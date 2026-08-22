@@ -1,0 +1,36 @@
+{
+  "slug": "telecharger-une-attestation-de-droits-ameli",
+  "titre": "Télécharger une attestation de droits Ameli",
+  "description": "Récupérer rapidement son attestation de droits Ameli au format PDF.",
+  "tags": [
+    "ameli",
+    "sante",
+    "attestation",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Se connecter à son compte Ameli.",
+      "Cliquer sur la rubrique Attestation de droits.",
+      "Choisir la personne du foyer concernée.",
+      "Télécharger l’attestation au format PDF.",
+      "Imprimer ou envoyer l’attestation par mail."
+    ],
+    "aPrevoir": [
+      "Avoir son identifiant et son mot de passe Ameli.",
+      "Avoir accès à sa messagerie si l’on veut envoyer le document.",
+      "Disposer d’une imprimante si l’on veut une version papier."
+    ],
+    "pointsVigilance": [
+      "Bien sélectionner la bonne personne du foyer avant de valider.",
+      "Ne pas fermer la page pendant le téléchargement du PDF.",
+      "Sur smartphone, vérifier où se trouve le fichier téléchargé."
+    ],
+    "comprendre": [
+      "attestation de droits = document qui prouve que vous êtes bien assuré.",
+      "PDF = format de fichier pratique pour lire et imprimer un document.",
+      "compte Ameli = espace en ligne pour gérer ses démarches avec l’assurance maladie."
+    ]
+  },
+  "audio": {}
+}

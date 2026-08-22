@@ -1,0 +1,36 @@
+{
+  "slug": "activer-mon-espace-sante",
+  "titre": "Activer Mon Espace Santé",
+  "description": "Activer son espace Mon Espace Santé pour accéder à ses documents médicaux.",
+  "tags": [
+    "sante",
+    "mon-espace-sante",
+    "compte-en-ligne",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aller sur le site ou l’application Mon Espace Santé.",
+      "Saisir les informations demandées avec la carte Vitale.",
+      "Choisir de recevoir un code puis le saisir pour confirmer l’identité.",
+      "Créer un identifiant et un mot de passe.",
+      "Ouvrir son espace pour voir et garder ses documents de santé."
+    ],
+    "aPrevoir": [
+      "Avoir sa carte Vitale à portée de main.",
+      "Avoir accès à son téléphone ou à sa messagerie.",
+      "Prévoir quelques minutes au calme pour terminer l’activation."
+    ],
+    "pointsVigilance": [
+      "Saisir sans erreur les numéros et les informations personnelles.",
+      "Vérifier que les coordonnées affichées sont exactes.",
+      "Respecter les règles indiquées pour le mot de passe."
+    ],
+    "comprendre": [
+      "Mon Espace Sante = carnet de santé numérique personnel.",
+      "carte Vitale = carte qui contient vos informations d’assuré.",
+      "code de confirmation = code reçu pour vérifier votre identité."
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,29 @@
+{
+  "nom": "Gmail",
+  "description": "Creare un indirizzo Gmail gratuito per usare i servizi online.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire la pagina di creazione dell'account Google.",
+      "Inserire nome, cognome e campi obbligatori.",
+      "Scegliere un indirizzo Gmail disponibile.",
+      "Creare una password e confermarla.",
+      "Confermare per terminare la creazione dell'account."
+    ],
+    "aPrevoir": [
+      "Nome, cognome e data di nascita da inserire.",
+      "Un'idea di indirizzo Gmail da usare.",
+      "Una password lunga e facile da ricordare per te."
+    ],
+    "pointsVigilance": [
+      "Annotare l'indirizzo Gmail esatto e la password.",
+      "Non condividere la password con altre persone.",
+      "Scegliere una password difficile da indovinare."
+    ],
+    "comprendre": [
+      "indirizzo Gmail = nome utente seguito da @gmail.com",
+      "password = codice segreto per accedere alla posta",
+      "account Google = account che permette di usare Gmail e altri servizi Google"
+    ]
+  },
+  "audio": {}
+}

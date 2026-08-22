@@ -1,0 +1,36 @@
+{
+  "slug": "scansionare-un-documento-con-una-stampante",
+  "titre": "Scansionare un documento con una stampante",
+  "description": "Scansionare un documento cartaceo con una stampante collegata al computer.",
+  "tags": [
+    "ordinateur",
+    "scanner",
+    "imprimante",
+    "documents"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Collegare la stampante al computer e accenderla.",
+      "Mettere il documento in piano sul vetro della stampante.",
+      "Aprire lo strumento di scansione di Windows.",
+      "Scegliere lo scanner, poi avviare la scansione.",
+      "Salvare il documento scansionato sul computer."
+    ],
+    "aPrevoir": [
+      "Stampante installata e collegata al computer.",
+      "Documento cartaceo pulito e leggibile.",
+      "Una cartella dove salvare il file scansionato."
+    ],
+    "pointsVigilance": [
+      "Allineare bene il documento sul vetro per non tagliare nulla.",
+      "Aspettare la fine della scansione prima di aprire il coperchio.",
+      "Annotare dove viene salvato il file per ritrovarlo."
+    ],
+    "comprendre": [
+      "scansionare = trasformare un documento cartaceo in un file sul computer",
+      "scanner = parte della stampante che legge il documento",
+      "file PDF = formato comune per inviare o archiviare un documento"
+    ]
+  },
+  "audio": {}
+}

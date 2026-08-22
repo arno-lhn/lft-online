@@ -1,0 +1,21 @@
+{
+  "id": "fiche-010",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "demarches",
+  "intentionPrincipale": "demarches_administratives",
+  "intentionSecondaire": "se_deplacer",
+  "actions": [
+    "consulter"
+  ],
+  "blocages": [
+    "document",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
+  "multiService": false
+}

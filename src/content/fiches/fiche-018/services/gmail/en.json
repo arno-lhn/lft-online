@@ -1,0 +1,29 @@
+{
+  "nom": "Gmail",
+  "description": "Send an email with one or more attachments from Gmail.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Open Gmail and click New message.",
+      "Enter the recipient address and subject.",
+      "Write a few words in the message.",
+      "Click the paperclip and choose the file.",
+      "Wait for upload, then click Send."
+    ],
+    "aPrevoir": [
+      "Have the file already saved on the computer.",
+      "Know the recipient email address.",
+      "Be logged in to your Gmail account."
+    ],
+    "pointsVigilance": [
+      "Check the right recipient before sending.",
+      "Check that the right file is attached.",
+      "Do not close the window during upload."
+    ],
+    "comprendre": [
+      "attachment = file added to the email",
+      "paperclip = button used to add a file",
+      "recipient = person who receives the email"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "reconnaitre-un-faux-email-phishing",
+  "titre": "Reconnaître un faux email (phishing)",
+  "description": "Repérer un faux email pour éviter les arnaques en ligne.",
+  "tags": [
+    "phishing",
+    "email-frauduleux",
+    "arnaques",
+    "securite"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Vérifier l’adresse de l’expéditeur.",
+      "Lire le message sans cliquer.",
+      "Ne jamais donner d’informations sensibles.",
+      "Ne pas ouvrir un lien suspect.",
+      "Se méfier d’un ton pressant."
+    ],
+    "aPrevoir": [
+      "Prendre son temps.",
+      "Avoir accès à sa boîte mail.",
+      "Pouvoir comparer avec un message habituel."
+    ],
+    "pointsVigilance": [
+      "Adresse étrange ou différente.",
+      "Demande d’argent ou de codes.",
+      "Lien bizarre ou raccourci."
+    ],
+    "comprendre": [
+      "phishing = arnaque par message pour voler des infos.",
+      "expéditeur = personne ou service qui envoie le mail.",
+      "lien suspect = adresse web qui n’a pas l’air normale."
+    ]
+  },
+  "audio": {}
+}

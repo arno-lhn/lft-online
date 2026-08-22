@@ -1,0 +1,36 @@
+{
+  "slug": "gerer-ses-mots-de-passe-avec-un-coffre-fort",
+  "titre": "Gérer ses mots de passe avec un coffre-fort",
+  "description": "Utiliser un gestionnaire pour garder ses mots de passe en sécurité.",
+  "tags": [
+    "mots-de-passe",
+    "gestion-mdp",
+    "cnil",
+    "securite"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Installer un gestionnaire de mots de passe sur son appareil.",
+      "Créer un mot de passe maître long et difficile à deviner.",
+      "Ouvrir le coffre-fort avec le mot de passe maître.",
+      "Ajouter ses identifiants (site, nom d’utilisateur, mot de passe).",
+      "Laisser le gestionnaire remplir les mots de passe sur les sites."
+    ],
+    "aPrevoir": [
+      "Une phrase facile à retenir pour créer le mot de passe maître.",
+      "La liste de quelques sites utilisés souvent.",
+      "Un seul mot de passe maître à mémoriser."
+    ],
+    "pointsVigilance": [
+      "Ne jamais partager son mot de passe maître.",
+      "Ne pas stocker le mot de passe maître en clair sur un papier.",
+      "Verrouiller le coffre-fort quand on quitte l’ordinateur ou le téléphone."
+    ],
+    "comprendre": [
+      "gestionnaire de mots de passe = coffre-fort qui garde vos codes",
+      "mot de passe maître = seul mot de passe pour ouvrir le coffre-fort",
+      "identifiants = nom d’utilisateur et mot de passe d’un compte"
+    ]
+  },
+  "audio": {}
+}

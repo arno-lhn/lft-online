@@ -1,0 +1,36 @@
+{
+  "slug": "creare-un-account-caf",
+  "titre": "Creare un account CAF",
+  "description": "Creare il proprio account CAF online per gestire i propri diritti e sussidi.",
+  "tags": [
+    "caf",
+    "allocations",
+    "compte-en-ligne",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Andare sul sito della CAF e aprire la pagina Il mio account.",
+      "Cliccare su Creare un account.",
+      "Compilare le informazioni di stato civile e di contatto.",
+      "Ricevere un codice via email e inserirlo sul sito.",
+      "Scegliere una password per completare la creazione."
+    ],
+    "aPrevoir": [
+      "Avere il proprio numero di previdenza sociale, se possibile.",
+      "Avere accesso alla propria casella email durante l'iscrizione.",
+      "Preparare una password semplice da ricordare e difficile da indovinare."
+    ],
+    "pointsVigilance": [
+      "Inserire le informazioni esattamente come sui documenti ufficiali.",
+      "Verificare l'indirizzo email prima di confermare.",
+      "Conservare la password in un luogo sicuro."
+    ],
+    "comprendre": [
+      "account CAF = spazio online per seguire i propri diritti e pagamenti.",
+      "codice di verifica = codice ricevuto via email per confermare la propria identità.",
+      "password = serie di caratteri per proteggere l'accesso all'account."
+    ]
+  },
+  "audio": {}
+}

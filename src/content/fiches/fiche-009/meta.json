@@ -1,0 +1,22 @@
+{
+  "id": "fiche-009",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "demarches",
+  "intentionPrincipale": "demarches_administratives",
+  "intentionSecondaire": "securite_en_ligne",
+  "actions": [
+    "se_connecter"
+  ],
+  "blocages": [
+    "connexion",
+    "ne_sait_pas"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
+  "multiService": false
+}

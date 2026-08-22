@@ -1,0 +1,29 @@
+{
+  "nom": "Yahoo",
+  "description": "Envoyer un email avec une ou plusieurs pièces jointes depuis Yahoo Mail.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Ouvrir Yahoo Mail et cliquer sur Écrire.",
+      "Saisir l’adresse du destinataire et l’objet.",
+      "Écrire un court message.",
+      "Cliquer sur le trombone pour joindre le fichier.",
+      "Vérifier les pièces jointes puis cliquer sur Envoyer."
+    ],
+    "aPrevoir": [
+      "Avoir le ou les fichiers déjà enregistrés sur l’ordinateur.",
+      "Connaître l’adresse email du destinataire.",
+      "Disposer d’un accès à Internet."
+    ],
+    "pointsVigilance": [
+      "Vérifier que les bons fichiers sont joints.",
+      "Ne pas dépasser la taille maximale de pièce jointe.",
+      "Vérifier l’orthographe de l’adresse du destinataire."
+    ],
+    "comprendre": [
+      "pièce jointe = fichier ajouté au message.",
+      "trombone = bouton pour joindre un fichier.",
+      "destinataire = personne qui reçoit l’email."
+    ]
+  },
+  "audio": {}
+}

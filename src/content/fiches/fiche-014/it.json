@@ -1,0 +1,36 @@
+{
+  "slug": "gestire-le-password-con-una-cassaforte",
+  "titre": "Gestire le password con una cassaforte",
+  "description": "Usare un gestore per tenere le password al sicuro.",
+  "tags": [
+    "mots-de-passe",
+    "gestion-mdp",
+    "cnil",
+    "securite"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Installare un gestore di password sul proprio dispositivo.",
+      "Creare una password principale lunga e difficile da indovinare.",
+      "Aprire la cassaforte con la password principale.",
+      "Aggiungere gli identificativi: sito, nome utente e password.",
+      "Lasciare che il gestore compili le password sui siti."
+    ],
+    "aPrevoir": [
+      "Una frase facile da ricordare per creare la password principale.",
+      "La lista di alcuni siti usati spesso.",
+      "Una sola password principale da memorizzare."
+    ],
+    "pointsVigilance": [
+      "Non condividere mai la password principale.",
+      "Non conservare la password principale scritta in chiaro su un foglio.",
+      "Bloccare la cassaforte quando si lascia il computer o il telefono."
+    ],
+    "comprendre": [
+      "gestore di password = cassaforte che conserva i tuoi codici",
+      "password principale = unica password per aprire la cassaforte",
+      "identificativi = nome utente e password di un account"
+    ]
+  },
+  "audio": {}
+}

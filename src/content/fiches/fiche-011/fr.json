@@ -1,0 +1,36 @@
+{
+  "slug": "constituer-un-dossier-mdph-en-ligne",
+  "titre": "Constituer un dossier MDPH en ligne",
+  "description": "Créer, remplir et envoyer un dossier MDPH en ligne.",
+  "tags": [
+    "mdph",
+    "handicap",
+    "demande-aides",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Créer un compte MDPH en ligne ou se connecter à son espace.",
+      "Commencer un nouveau dossier de demande.",
+      "Remplir les informations personnelles et la situation de handicap.",
+      "Décrire ses besoins et ses difficultés au quotidien.",
+      "Joindre les justificatifs, signer en ligne et envoyer le dossier."
+    ],
+    "aPrevoir": [
+      "Pièce d’identité et justificatif de domicile.",
+      "Certificat médical récent et éventuels comptes rendus.",
+      "Liste des aides ou aménagements souhaités."
+    ],
+    "pointsVigilance": [
+      "Vérifier chaque page avant de passer à la suivante.",
+      "Garder une copie des documents envoyés.",
+      "Noter ses identifiants et mot de passe pour revenir sur le dossier."
+    ],
+    "comprendre": [
+      "MDPH = service qui évalue les droits liés au handicap",
+      "certificat médical = document rempli par un médecin sur votre santé",
+      "signature électronique = validation en ligne qui remplace la signature papier"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "attivare-mon-espace-sante",
+  "titre": "Attivare Mon Espace Santé",
+  "description": "Attivare il proprio spazio Mon Espace Santé per accedere ai propri documenti medici.",
+  "tags": [
+    "sante",
+    "mon-espace-sante",
+    "compte-en-ligne",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Andare sul sito o sull'app Mon Espace Santé.",
+      "Inserire le informazioni richieste con la carte Vitale.",
+      "Scegliere di ricevere un codice, poi inserirlo per confermare l'identità.",
+      "Creare un identificativo e una password.",
+      "Aprire il proprio spazio per vedere e conservare i documenti sanitari."
+    ],
+    "aPrevoir": [
+      "Avere la carte Vitale a portata di mano.",
+      "Avere accesso al telefono o alla propria email.",
+      "Prevedere qualche minuto tranquillo per terminare l'attivazione."
+    ],
+    "pointsVigilance": [
+      "Inserire senza errori i numeri e le informazioni personali.",
+      "Verificare che i recapiti visualizzati siano corretti.",
+      "Rispettare le regole indicate per la password."
+    ],
+    "comprendre": [
+      "Mon Espace Santé = libretto sanitario digitale personale.",
+      "carte Vitale = carta che contiene le tue informazioni di assicurato.",
+      "codice di conferma = codice ricevuto per verificare la tua identità."
+    ]
+  },
+  "audio": {}
+}

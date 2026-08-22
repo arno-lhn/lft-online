@@ -1,0 +1,36 @@
+{
+  "slug": "fare-la-carte-grise-online",
+  "titre": "Fare la carte grise online",
+  "description": "Richiedere online la carte grise per un veicolo.",
+  "tags": [
+    "ants",
+    "carte-grise",
+    "vehicule",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Indicare la targa e il dipartimento.",
+      "Verificare e completare le informazioni sul veicolo.",
+      "Inserire le informazioni del titolare della carte grise.",
+      "Pagare online la richiesta di carte grise.",
+      "Caricare i giustificativi richiesti, poi confermare il fascicolo."
+    ],
+    "aPrevoir": [
+      "Vecchia carte grise e certificato di cessione.",
+      "Documento d'identità, patente di guida e giustificativo di domicilio.",
+      "Attestato di assicurazione e controllo tecnico valido."
+    ],
+    "pointsVigilance": [
+      "Inserire esattamente la targa e i dati del veicolo.",
+      "Allegare documenti leggibili, senza cancellature.",
+      "Conservare la prova di pagamento e il tracciamento della richiesta."
+    ],
+    "comprendre": [
+      "certificato di cessione = documento che prova la vendita del veicolo",
+      "giustificativo di domicilio = documento che prova dove abiti",
+      "caricare = inviare un documento dal computer al sito"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "learn-to-use-whatsapp",
+  "titre": "Learn to use WhatsApp",
+  "description": "Install WhatsApp, send messages and make calls with your smartphone.",
+  "tags": [
+    "whatsapp",
+    "communiquer",
+    "messagerie",
+    "envoyer-recevoir"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Install WhatsApp from the phone’s app store.",
+      "Open WhatsApp and create your account with your phone number.",
+      "Add or check your contacts in the app.",
+      "Send a message and a photo to a contact.",
+      "Make a voice or video call to a contact."
+    ],
+    "aPrevoir": [
+      "A smartphone with an Internet connection.",
+      "Your active phone number to receive the code.",
+      "The phone numbers of people you want to contact."
+    ],
+    "pointsVigilance": [
+      "Check the right contact before sending a message or photo.",
+      "Do not share sensitive information in groups.",
+      "Watch mobile data use for video calls."
+    ],
+    "comprendre": [
+      "instant messaging = system used to exchange messages live",
+      "video call = call where you see the person on screen",
+      "WhatsApp group = chat with several people at the same time"
+    ]
+  },
+  "audio": {}
+}

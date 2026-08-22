@@ -1,0 +1,36 @@
+{
+  "slug": "scansionare-un-documento-con-lo-smartphone",
+  "titre": "Scansionare un documento con lo smartphone",
+  "description": "Fotografare un documento e salvarlo in PDF con il telefono.",
+  "tags": [
+    "smartphone",
+    "scanner",
+    "documents",
+    "pdf"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Mettere il documento in piano su una superficie ben illuminata.",
+      "Aprire l’app di scansione presente sul telefono.",
+      "Puntare la fotocamera verso il documento e scattare la foto.",
+      "Regolare il riquadro se necessario.",
+      "Salvare il documento in PDF sul telefono."
+    ],
+    "aPrevoir": [
+      "Un luogo luminoso per vedere bene il documento.",
+      "Una superficie piana su cui appoggiare il documento.",
+      "Batteria sufficiente per completare la scansione."
+    ],
+    "pointsVigilance": [
+      "Evitare ombre e riflessi sul documento.",
+      "Inquadrare bene per rendere visibile tutto il testo.",
+      "Verificare che sia leggibile prima di salvare o inviare."
+    ],
+    "comprendre": [
+      "scanner = fotografare un documento per farne un file",
+      "scansionare = trasformare un documento cartaceo in un file digitale",
+      "PDF = formato di file che conserva l’impaginazione del documento"
+    ]
+  },
+  "audio": {}
+}

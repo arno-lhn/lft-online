@@ -1,0 +1,36 @@
+{
+  "slug": "scanner-un-document-avec-une-imprimante",
+  "titre": "Scanner un document avec une imprimante",
+  "description": "Numériser un document papier avec une imprimante reliée à l’ordinateur.",
+  "tags": [
+    "ordinateur",
+    "scanner",
+    "imprimante",
+    "documents"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Brancher l’imprimante à l’ordinateur et l’allumer.",
+      "Poser le document à plat sur la vitre de l’imprimante.",
+      "Ouvrir l’outil de numérisation de Windows.",
+      "Choisir le scanner puis lancer la numérisation.",
+      "Enregistrer le document numérisé sur l’ordinateur."
+    ],
+    "aPrevoir": [
+      "Imprimante installée et reliée à l’ordinateur.",
+      "Document papier propre et lisible.",
+      "Un dossier où enregistrer le fichier numérisé."
+    ],
+    "pointsVigilance": [
+      "Bien aligner le document sur la vitre pour ne rien couper.",
+      "Attendre la fin du scan avant d’ouvrir le capot.",
+      "Noter l’endroit où le fichier est enregistré pour le retrouver."
+    ],
+    "comprendre": [
+      "numériser = transformer un document papier en fichier sur l’ordinateur",
+      "scanner = partie de l’imprimante qui lit le document",
+      "fichier PDF = format courant pour envoyer ou archiver un document"
+    ]
+  },
+  "audio": {}
+}

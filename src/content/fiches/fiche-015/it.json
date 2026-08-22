@@ -1,0 +1,36 @@
+{
+  "slug": "evitare-pirataggio-e-truffe-online",
+  "titre": "Evitare pirataggio e truffe online",
+  "description": "Adottare buone abitudini per proteggersi dal pirataggio e dalle truffe.",
+  "tags": [
+    "piratage",
+    "arnaques",
+    "antivirus",
+    "securite"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Verificare il mittente prima di aprire un’email o un allegato.",
+      "Non cliccare su un link ricevuto se si ha un dubbio.",
+      "Usare password forti e diverse per gli account importanti.",
+      "Aggiornare regolarmente dispositivi e antivirus.",
+      "Verificare che il sito sia sicuro prima di inserire informazioni sensibili."
+    ],
+    "aPrevoir": [
+      "Un indirizzo email che si consulta regolarmente.",
+      "Un antivirus installato sul computer o sul telefono.",
+      "Una lista dei propri account online importanti."
+    ],
+    "pointsVigilance": [
+      "Non dare mai codici o password via email o telefono.",
+      "Diffidare dei messaggi che chiedono di agire in fretta o parlano di urgenza.",
+      "Verificare l’indirizzo del sito, l’ortografia e https prima di pagare o accedere."
+    ],
+    "comprendre": [
+      "phishing = falso messaggio che imita un servizio per rubare informazioni",
+      "sito sicuro = indirizzo che inizia con https e mostra un lucchetto",
+      "antivirus = programma che aiuta a bloccare i software dannosi"
+    ]
+  },
+  "audio": {}
+}

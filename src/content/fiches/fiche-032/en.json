@@ -1,0 +1,37 @@
+{
+  "slug": "sign-up-and-book-an-appointment-on-doctolib",
+  "titre": "Sign up and book an appointment on Doctolib",
+  "description": "Create a Doctolib account and book an appointment with a doctor online.",
+  "tags": [
+    "doctolib",
+    "rendez-vous-medical",
+    "rdv",
+    "medecin",
+    "sante"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Go to the Doctolib website and click Log in.",
+      "Click Sign up and fill in your personal information.",
+      "Confirm your phone number with the code received by SMS.",
+      "Log in to your account, then search for a doctor or specialist.",
+      "Choose an available time slot and confirm the appointment."
+    ],
+    "aPrevoir": [
+      "A valid email address and phone number.",
+      "Your personal information: name, date of birth, address.",
+      "A quiet moment to read and confirm the steps."
+    ],
+    "pointsVigilance": [
+      "Check that you are on the official Doctolib website.",
+      "Check the doctor’s name, date and time before confirming.",
+      "Keep the SMS or email confirmation so you can find the appointment again."
+    ],
+    "comprendre": [
+      "Doctolib account = personal space used to manage medical appointments",
+      "time slot = exact date and time offered for an appointment",
+      "confirmation = message proving that the appointment is booked"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "install-an-app-from-the-play-store",
+  "titre": "Install an app from the Play Store",
+  "description": "Search for and install an app on your Android smartphone.",
+  "tags": [
+    "smartphone",
+    "android",
+    "applications",
+    "installation"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Open the Play Store app on the smartphone.",
+      "Type the app name in the search bar.",
+      "Choose the app from the results list.",
+      "Press the Install button.",
+      "Open the app when installation is finished."
+    ],
+    "aPrevoir": [
+      "Internet connection turned on: Wi-Fi or mobile data.",
+      "Enough free space on the phone.",
+      "Your Google account already set up on the phone."
+    ],
+    "pointsVigilance": [
+      "Check the publisher name before installing.",
+      "Read the overall rating if you are unsure.",
+      "Do not install apps if you do not know where they come from."
+    ],
+    "comprendre": [
+      "Play Store = app store for Android phones",
+      "Google account = identifier used for Google services",
+      "install = download and add the app to the phone"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "fiche-018",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "email",
+  "intentionPrincipale": "email_messages",
+  "intentionSecondaire": null,
+  "actions": [
+    "envoyer"
+  ],
+  "blocages": [
+    "document",
+    "ne_sait_pas_commencer"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
+  "multiService": true,
+  "serviceDefaut": "gmail",
+  "services": [
+    "gmail",
+    "yahoo",
+    "outlook"
+  ]
+}

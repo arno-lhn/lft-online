@@ -1,0 +1,36 @@
+{
+  "slug": "prenotare-e-acquistare-un-biglietto-sncf-connect",
+  "titre": "Prenotare e acquistare un biglietto SNCF Connect",
+  "description": "Cercare un percorso, scegliere un biglietto, pagare e recuperare il proprio biglietto del treno.",
+  "tags": [
+    "sncf",
+    "billets-de-train",
+    "mobilite",
+    "vie-quotidienne"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Inserire la stazione di partenza, di arrivo, la data e l'ora.",
+      "Scegliere un treno e una tariffa adatta.",
+      "Inserire le informazioni del viaggiatore.",
+      "Verificare il riepilogo del viaggio e del prezzo.",
+      "Pagare online e conservare la conferma."
+    ],
+    "aPrevoir": [
+      "Avere la carta di credito a portata di mano.",
+      "Conoscere le stazioni di partenza e di arrivo.",
+      "Avere accesso alla propria email o al proprio account."
+    ],
+    "pointsVigilance": [
+      "Verificare la data e il senso del viaggio prima di pagare.",
+      "Controllare il numero di viaggiatori e la classe.",
+      "Assicurarsi che il prezzo e le condizioni siano adeguati."
+    ],
+    "comprendre": [
+      "e-biglietto = biglietto del treno digitale da mostrare sullo schermo",
+      "account cliente = spazio personale con le tue informazioni",
+      "riferimento di prenotazione = codice per ritrovare il tuo biglietto"
+    ]
+  },
+  "audio": {}
+}

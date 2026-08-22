@@ -1,0 +1,36 @@
+{
+  "slug": "use-franceconnect-to-log-in",
+  "titre": "Use FranceConnect to log in",
+  "description": "Log in to an online public service with FranceConnect.",
+  "tags": [
+    "franceconnect",
+    "services-publics",
+    "connexion",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Go to the website of the service you want to use.",
+      "Click the FranceConnect button.",
+      "Choose one of the accounts offered: impots.gouv.fr, Ameli, La Poste...",
+      "Enter the login details for that account and confirm.",
+      "Accept the connection to access the service."
+    ],
+    "aPrevoir": [
+      "At least one account already created: impots.gouv.fr, Ameli, La Poste...",
+      "Username and password for that account.",
+      "Access to your email inbox if a security code is sent."
+    ],
+    "pointsVigilance": [
+      "Check that the website address is correct before logging in.",
+      "Never give your password by phone or email.",
+      "Log out after use on a shared computer."
+    ],
+    "comprendre": [
+      "FranceConnect = button to log in with an existing account",
+      "login details = username and password for an online account",
+      "FranceConnect+ = more secure version for sensitive procedures"
+    ]
+  },
+  "audio": {}
+}

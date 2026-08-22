@@ -1,0 +1,36 @@
+{
+  "slug": "book-and-buy-a-sncf-connect-ticket",
+  "titre": "Book and buy a SNCF Connect ticket",
+  "description": "Search for a journey, choose a ticket, pay and retrieve your train ticket.",
+  "tags": [
+    "sncf",
+    "billets-de-train",
+    "mobilite",
+    "vie-quotidienne"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Enter the departure station, arrival station, date and time.",
+      "Choose a train and a suitable fare.",
+      "Enter the traveller information.",
+      "Check the journey and price summary.",
+      "Pay online and keep the confirmation."
+    ],
+    "aPrevoir": [
+      "Have your bank card within reach.",
+      "Know the departure and arrival stations.",
+      "Have access to your inbox or your account."
+    ],
+    "pointsVigilance": [
+      "Check the date and direction of the journey before paying.",
+      "Check the number of travellers and the class.",
+      "Make sure the price and conditions suit you."
+    ],
+    "comprendre": [
+      "e-ticket = digital train ticket shown on a screen",
+      "customer account = personal space with your information",
+      "booking reference = code to find your ticket again"
+    ]
+  },
+  "audio": {}
+}

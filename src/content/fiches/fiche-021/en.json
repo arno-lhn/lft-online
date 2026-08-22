@@ -1,0 +1,36 @@
+{
+  "slug": "connect-to-a-wi-fi-network-on-a-smartphone",
+  "titre": "Connect to a Wi-Fi network on a smartphone",
+  "description": "Turn on Wi-Fi and connect to a network with your smartphone.",
+  "tags": [
+    "smartphone",
+    "wifi",
+    "connexion",
+    "internet"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Turn on Wi-Fi in quick settings or settings.",
+      "Open the list of available Wi-Fi networks.",
+      "Choose the network you want to connect to.",
+      "Enter the Wi-Fi password if requested.",
+      "Check that the network status says Connected."
+    ],
+    "aPrevoir": [
+      "The name of the Wi-Fi network to use.",
+      "The Wi-Fi password.",
+      "Enough battery to finish the connection."
+    ],
+    "pointsVigilance": [
+      "Make sure you connect to the right Wi-Fi network.",
+      "Do not share the Wi-Fi password with unknown people.",
+      "Be careful with unprotected public Wi-Fi networks for sensitive actions."
+    ],
+    "comprendre": [
+      "Wi-Fi = wireless connection to access the Internet",
+      "Wi-Fi network = name of the box or access point available",
+      "Wi-Fi password = secret code used to access the network"
+    ]
+  },
+  "audio": {}
+}

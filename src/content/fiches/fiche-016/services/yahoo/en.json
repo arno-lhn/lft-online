@@ -1,0 +1,29 @@
+{
+  "nom": "Yahoo",
+  "description": "Create a free Yahoo Mail address to send and receive emails.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Open the Yahoo Mail account creation page.",
+      "Fill in the requested personal information.",
+      "Choose an available Yahoo email address.",
+      "Create a secure password.",
+      "Confirm to finish creating the account."
+    ],
+    "aPrevoir": [
+      "A first name, last name and date of birth to enter.",
+      "An idea for the Yahoo address you want.",
+      "A phone number if Yahoo asks for verification."
+    ],
+    "pointsVigilance": [
+      "Check the exact email address before confirming.",
+      "Keep the password in a safe place.",
+      "Do not share the verification code if one is sent."
+    ],
+    "comprendre": [
+      "Yahoo Mail = email service from Yahoo",
+      "verification code = code used to check your identity",
+      "inbox = place where new emails arrive"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "faire-sa-carte-grise-en-ligne",
+  "titre": "Faire sa carte grise en ligne",
+  "description": "Demander sa carte grise en ligne pour un véhicule.",
+  "tags": [
+    "ants",
+    "carte-grise",
+    "vehicule",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Indiquer la plaque d’immatriculation et le département.",
+      "Vérifier et compléter les informations sur le véhicule.",
+      "Renseigner les informations du titulaire de la carte grise.",
+      "Payer la demande de carte grise en ligne.",
+      "Téléverser les justificatifs demandés puis valider le dossier."
+    ],
+    "aPrevoir": [
+      "Ancienne carte grise et certificat de cession.",
+      "Pièce d’identité, permis de conduire et justificatif de domicile.",
+      "Attestation d’assurance et contrôle technique valide."
+    ],
+    "pointsVigilance": [
+      "Saisir exactement la plaque et les données du véhicule.",
+      "Joindre des documents lisibles, sans rature.",
+      "Garder la preuve de paiement et le suivi de la demande."
+    ],
+    "comprendre": [
+      "certificat de cession = document qui prouve la vente du véhicule",
+      "justificatif de domicile = papier qui prouve où vous habitez",
+      "téléverser = envoyer un document depuis son ordinateur vers le site"
+    ]
+  },
+  "audio": {}
+}

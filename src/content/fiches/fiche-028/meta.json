@@ -1,0 +1,21 @@
+{
+  "id": "fiche-028",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "ordinateur",
+  "intentionPrincipale": "securite_en_ligne",
+  "intentionSecondaire": "securite_en_ligne",
+  "actions": [
+    "sauvegarder"
+  ],
+  "blocages": [
+    "ne_sait_pas_commencer",
+    "peur_erreur"
+  ],
+  "devices": [
+    "ordinateur"
+  ],
+  "multiService": false
+}

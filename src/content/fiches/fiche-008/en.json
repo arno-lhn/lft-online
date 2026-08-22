@@ -1,0 +1,36 @@
+{
+  "slug": "declare-your-income-online",
+  "titre": "Declare your income online",
+  "description": "Fill in and submit your income tax return online on impots.gouv.fr.",
+  "tags": [
+    "impots",
+    "declaration",
+    "revenus",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Log in to your space on impots.gouv.fr.",
+      "Open the online tax return.",
+      "Check the pre-filled amounts against your payslip.",
+      "Adjust your family situation if needed.",
+      "Correct the necessary boxes, then confirm the tax return."
+    ],
+    "aPrevoir": [
+      "Login details for your online account.",
+      "December payslip for the year concerned.",
+      "List of any bank accounts you may have abroad."
+    ],
+    "pointsVigilance": [
+      "Compare the pre-filled amounts with the payslip.",
+      "Check the family situation: marriage, divorce, children.",
+      "Declare foreign bank accounts if you have any."
+    ],
+    "comprendre": [
+      "pre-filled amounts = figures already entered by the administration",
+      "family situation = information about partner and children",
+      "foreign accounts = bank accounts outside France"
+    ]
+  },
+  "audio": {}
+}

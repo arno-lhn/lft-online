@@ -1,0 +1,36 @@
+{
+  "slug": "reserver-un-hotel-sur-booking",
+  "titre": "Réserver un hôtel sur Booking",
+  "description": "Créer un compte et réserver une chambre d’hôtel sur Booking.",
+  "tags": [
+    "booking",
+    "reserver",
+    "voyages",
+    "hotel"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Se connecter ou créer un compte sur le site.",
+      "Saisir la ville, les dates et le nombre de voyageurs.",
+      "Lancer la recherche et choisir un hébergement adapté.",
+      "Cliquer sur Réserver et remplir les informations demandées.",
+      "Valider la réservation et noter les détails du séjour."
+    ],
+    "aPrevoir": [
+      "Les dates du séjour et la ville souhaitée.",
+      "Le nombre de personnes et de chambres.",
+      "Un moyen de paiement accepté si besoin."
+    ],
+    "pointsVigilance": [
+      "Vérifier les dates, le prix et les conditions d’annulation.",
+      "Lire les principaux avis et la note de l’hébergement.",
+      "Contrôler le nom et les coordonnées du voyageur avant de valider."
+    ],
+    "comprendre": [
+      "réservation = accord pour garder une chambre à une date donnée",
+      "conditions d’annulation = règles si vous devez annuler ou modifier",
+      "compte utilisateur = espace personnel avec vos réservations"
+    ]
+  },
+  "audio": {}
+}

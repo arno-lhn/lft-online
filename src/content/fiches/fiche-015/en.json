@@ -1,0 +1,36 @@
+{
+  "slug": "avoid-hacking-and-online-scams",
+  "titre": "Avoid hacking and online scams",
+  "description": "Use good habits to protect yourself from hacking and scams.",
+  "tags": [
+    "piratage",
+    "arnaques",
+    "antivirus",
+    "securite"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Check the sender before opening an email or attachment.",
+      "Do not click a link you receive if you have doubts.",
+      "Use strong and different passwords for important accounts.",
+      "Update your devices and antivirus regularly.",
+      "Check that the website is secure before entering sensitive information."
+    ],
+    "aPrevoir": [
+      "An email address that you check regularly.",
+      "An antivirus installed on the computer or phone.",
+      "A list of your important online accounts."
+    ],
+    "pointsVigilance": [
+      "Never give your codes or passwords by email or phone.",
+      "Be wary of messages asking you to act quickly or talking about urgency.",
+      "Check the website address, spelling and https before paying or logging in."
+    ],
+    "comprendre": [
+      "phishing = fake message that imitates a service to steal information",
+      "secure website = address that starts with https and shows a padlock",
+      "antivirus = program that helps block malicious software"
+    ]
+  },
+  "audio": {}
+}

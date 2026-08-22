@@ -1,0 +1,36 @@
+{
+  "slug": "usare-franceconnect-per-accedere",
+  "titre": "Usare FranceConnect per accedere",
+  "description": "Accedere a un servizio pubblico online con FranceConnect.",
+  "tags": [
+    "franceconnect",
+    "services-publics",
+    "connexion",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Andare sul sito del servizio desiderato.",
+      "Cliccare sul pulsante FranceConnect.",
+      "Scegliere un account proposto: impots.gouv.fr, Ameli, La Poste...",
+      "Inserire gli identificativi di quell'account e confermare.",
+      "Accettare la connessione per accedere al servizio."
+    ],
+    "aPrevoir": [
+      "Almeno un account già creato: impots.gouv.fr, Ameli, La Poste...",
+      "Identificativo e password di quell'account.",
+      "Accesso alla propria email se viene inviato un codice di sicurezza."
+    ],
+    "pointsVigilance": [
+      "Verificare che l'indirizzo del sito sia corretto prima di accedere.",
+      "Non dare mai la password per telefono o via email.",
+      "Disconnettersi dopo l'uso su un computer condiviso."
+    ],
+    "comprendre": [
+      "FranceConnect = pulsante per accedere con un account già esistente",
+      "identificativi = nome utente e password di un account online",
+      "FranceConnect+ = versione più sicura per pratiche sensibili"
+    ]
+  },
+  "audio": {}
+}

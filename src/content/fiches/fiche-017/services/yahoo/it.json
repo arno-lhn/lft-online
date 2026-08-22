@@ -1,0 +1,29 @@
+{
+  "nom": "Yahoo",
+  "description": "Aprire Yahoo Mail e accedere per consultare i messaggi.",
+  "ficheSynthetique": {
+    "essentiel": [
+      "Aprire un browser o l'app Yahoo Mail.",
+      "Inserire l'indirizzo Yahoo, poi cliccare su Avanti o Accedi.",
+      "Inserire la password e confermare.",
+      "Attendere la visualizzazione della casella di posta.",
+      "Cliccare su un messaggio per leggerlo."
+    ],
+    "aPrevoir": [
+      "Il proprio indirizzo Yahoo completo.",
+      "La password di Yahoo Mail.",
+      "Una connessione Internet attiva."
+    ],
+    "pointsVigilance": [
+      "Verificare di essere sulla pagina ufficiale di Yahoo Mail.",
+      "Non condividere mai la password con nessuno.",
+      "Disconnettersi su un computer condiviso."
+    ],
+    "comprendre": [
+      "indirizzo Yahoo = indirizzo email che spesso termina con @yahoo.com",
+      "password = codice segreto per accedere alla casella email",
+      "casella di posta = pagina dove si vedono i nuovi messaggi"
+    ]
+  },
+  "audio": {}
+}

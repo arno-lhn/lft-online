@@ -1,0 +1,28 @@
+{
+  "id": "fiche-017",
+  "actif": true,
+  "recommandable": null,
+  "niveau": "debutant",
+  "theme": "numerique",
+  "sousTheme": "email",
+  "intentionPrincipale": "email_messages",
+  "intentionSecondaire": null,
+  "actions": [
+    "se_connecter"
+  ],
+  "blocages": [
+    "connexion",
+    "ne_fonctionne_plus"
+  ],
+  "devices": [
+    "ordinateur",
+    "mobile"
+  ],
+  "multiService": true,
+  "serviceDefaut": "gmail",
+  "services": [
+    "gmail",
+    "yahoo",
+    "outlook"
+  ]
+}

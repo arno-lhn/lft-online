@@ -1,0 +1,36 @@
+{
+  "slug": "declarer-ses-revenus-en-ligne",
+  "titre": "Déclarer ses revenus en ligne",
+  "description": "Remplir et envoyer sa déclaration de revenus en ligne sur impots.gouv.fr.",
+  "tags": [
+    "impots",
+    "declaration",
+    "revenus",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Se connecter à son espace sur impots.gouv.fr.",
+      "Accéder à la déclaration en ligne.",
+      "Vérifier les montants préremplis avec son bulletin de salaire.",
+      "Adapter sa situation familiale si besoin.",
+      "Corriger les cases nécessaires puis valider la déclaration."
+    ],
+    "aPrevoir": [
+      "Identifiants pour se connecter à son compte en ligne.",
+      "Bulletin de salaire de décembre de l’année concernée.",
+      "Liste de ses éventuels comptes bancaires à l’étranger."
+    ],
+    "pointsVigilance": [
+      "Comparer les montants préremplis avec le bulletin de salaire.",
+      "Vérifier la situation familiale (mariage, divorce, enfants).",
+      "Déclarer les comptes à l’étranger si on en possède."
+    ],
+    "comprendre": [
+      "montants préremplis = chiffres déjà inscrits par l’administration",
+      "situation familiale = informations sur couple et enfants",
+      "comptes à l’étranger = comptes bancaires hors de France"
+    ]
+  },
+  "audio": {}
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "organise-your-files-and-folders",
+  "titre": "Organise your files and folders",
+  "description": "Create clear folders to store and easily find your documents.",
+  "tags": [
+    "ordinateur",
+    "organisation",
+    "dossiers",
+    "documents"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Open the file explorer on the computer.",
+      "Create a new folder in the right place.",
+      "Rename the folder with a clear name, for example Taxes 2025.",
+      "Move files into the right folders.",
+      "Put important folders in quick access or on the desktop."
+    ],
+    "aPrevoir": [
+      "A simple way to sort files, by topic or by year.",
+      "A little time to organise the first folders.",
+      "A list of important documents to group together."
+    ],
+    "pointsVigilance": [
+      "Avoid creating too many deep subfolders.",
+      "Give folders precise names so you can find your way.",
+      "Do not move a file if you no longer know where to find it."
+    ],
+    "comprendre": [
+      "folder = virtual box that contains files",
+      "file explorer = tool used to view folders and files",
+      "quick access = shortcut to a folder used often"
+    ]
+  },
+  "audio": {}
+}

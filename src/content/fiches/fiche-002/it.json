@@ -1,0 +1,36 @@
+{
+  "slug": "accedere-al-proprio-account-ameli",
+  "titre": "Accedere al proprio account ameli",
+  "description": "Accedere al proprio account ameli usando un codice di sicurezza ricevuto via email.",
+  "tags": [
+    "ameli",
+    "sante",
+    "connexion",
+    "demarches"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Andare sul sito dell'account ameli e inserire identificativo e password.",
+      "Verificare che l'indirizzo email visualizzato sia il proprio.",
+      "Richiedere l'invio del codice di sicurezza, poi aprire la propria email.",
+      "Leggere l'email ricevuta e annotare il codice di sicurezza.",
+      "Tornare sulla pagina ameli e inserire il codice per accedere."
+    ],
+    "aPrevoir": [
+      "Avere accesso alla casella email associata all'account ameli.",
+      "Tenere aperta la pagina di accesso mentre si consulta l'email.",
+      "Avere lo smartphone a portata di mano se si vuole attivare la biometria."
+    ],
+    "pointsVigilance": [
+      "Controllare anche la cartella spam se l'email non arriva.",
+      "Inserire il codice entro il tempo indicato, altrimenti richiedere un nuovo codice.",
+      "Evitare errori di digitazione per non bloccare l'account per alcuni minuti."
+    ],
+    "comprendre": [
+      "codice di sicurezza = serie di cifre inviata via email per verificare la tua identità.",
+      "biometria = accesso con impronta digitale o riconoscimento del viso.",
+      "spam = cartella in cui alcune email possono essere spostate automaticamente."
+    ]
+  },
+  "audio": {}
+}

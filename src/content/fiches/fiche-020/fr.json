@@ -1,0 +1,36 @@
+{
+  "slug": "installer-une-application-depuis-le-play-store",
+  "titre": "Installer une application depuis le Play Store",
+  "description": "Chercher et installer une application sur son smartphone Android.",
+  "tags": [
+    "smartphone",
+    "android",
+    "applications",
+    "installation"
+  ],
+  "ficheSynthetique": {
+    "essentiel": [
+      "Ouvrir l’application Play Store sur le smartphone.",
+      "Taper le nom de l’application dans la barre de recherche.",
+      "Choisir l’application dans la liste des résultats.",
+      "Appuyer sur le bouton Installer.",
+      "Ouvrir l’application une fois l’installation terminée."
+    ],
+    "aPrevoir": [
+      "Connexion internet activée (Wi-Fi ou données mobiles).",
+      "Assez de place libre sur le téléphone.",
+      "Son compte Google déjà configuré sur le téléphone."
+    ],
+    "pointsVigilance": [
+      "Vérifier le nom de l’éditeur avant d’installer.",
+      "Lire la note globale si l’on hésite.",
+      "Ne pas installer d’applications dont on ne connaît pas l’origine."
+    ],
+    "comprendre": [
+      "Play Store = boutique d’applications pour les téléphones Android",
+      "compte Google = identifiant qui permet d’utiliser les services Google",
+      "installer = télécharger puis ajouter l’application sur le téléphone"
+    ]
+  },
+  "audio": {}
+}
