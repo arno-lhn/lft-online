@@ -1,0 +1,15 @@
+---
+import PolitiqueConfidentialitePage from "../../components/PolitiqueConfidentialitePage.astro";
+
+const alternatePaths = {
+  fr: "/fr/politique-de-confidentialite",
+  en: "/en/privacy",
+  it: "/it/privacy",
+} as const;
+---
+
+<PolitiqueConfidentialitePage
+  locale="it"
+  canonicalPath="/it/privacy"
+  alternatePaths={alternatePaths}
+/>

@@ -1,0 +1,195 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const texts = getCommon(locale).termsPage;
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={texts.sections.general.p1}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main id="main-content" class="legal-page">
+    <header class="legal-page__header">
+      <h1>{texts.title}</h1>
+    </header>
+
+    <div class="legal-page__content">
+
+      <!-- 1. Cadre général -->
+      <section>
+        <h2>{texts.sections.general.title}</h2>
+
+        <p>{texts.sections.general.p1}</p>
+        <p>{texts.sections.general.p2}</p>
+      </section>
+
+      <!-- 2. Contenus LFT -->
+      <section>
+        <h2>{texts.sections.ownContent.title}</h2>
+
+        <p>{texts.sections.ownContent.p1}</p>
+
+        <ul>
+          {
+            texts.sections.ownContent.allowedItems.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.ownContent.p2}</p>
+
+        <ul>
+          {
+            texts.sections.ownContent.conditions.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.ownContent.p3}</p>
+      </section>
+
+      <!-- 3. Contenus tiers -->
+      <section>
+        <h2>{texts.sections.thirdParty.title}</h2>
+
+        <p>{texts.sections.thirdParty.p1}</p>
+        <p>{texts.sections.thirdParty.p2}</p>
+
+        <ul>
+          {
+            texts.sections.thirdParty.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.thirdParty.p3}</p>
+      </section>
+
+      <!-- 4. Documents publics -->
+      <section>
+        <h2>{texts.sections.publicDocuments.title}</h2>
+
+        <p>{texts.sections.publicDocuments.p1}</p>
+        <p>{texts.sections.publicDocuments.p2}</p>
+        <p>{texts.sections.publicDocuments.p3}</p>
+
+        <ul>
+          {
+            texts.sections.publicDocuments.forbiddenItems.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.publicDocuments.p4}</p>
+      </section>
+
+      <!-- 5. Principe d'utilisation -->
+      <section>
+        <h2>{texts.sections.principle.title}</h2>
+
+        <p>{texts.sections.principle.p1}</p>
+        <p>{texts.sections.principle.p2}</p>
+      </section>
+
+    </div>
+  </main>
+</AppLayout>
+
+<style>
+  .legal-page {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-mobile))),
+      48rem
+    );
+    margin-inline: auto;
+    padding-block: var(--lft-space-8);
+  }
+
+  .legal-page__header {
+    margin-bottom: var(--lft-space-8);
+  }
+
+  .legal-page__header h1 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.2;
+  }
+
+  .legal-page__content {
+    color: var(--lft-color-text-muted);
+    line-height: 1.75;
+  }
+
+  .legal-page__content section + section {
+    margin-top: var(--lft-space-8);
+  }
+
+  .legal-page__content h2 {
+    margin: 0 0 var(--lft-space-3);
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: 1.35rem;
+    line-height: 1.35;
+  }
+
+  .legal-page__content p {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+  }
+
+  .legal-page__content ul {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    padding-left: 1.5rem;
+  }
+
+  .legal-page__content li + li {
+    margin-top: var(--lft-space-1);
+  }
+
+  @media (min-width: 48rem) {
+    .legal-page {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-tablet))),
+        48rem
+      );
+      padding-block: var(--lft-space-10);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .legal-page {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-desktop))),
+        48rem
+      );
+    }
+  }
+</style>

@@ -1,0 +1,538 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const texts = getCommon(locale).accessibilityPage;
+
+function splitCodeTerms(
+  text: string,
+  terms: string[],
+) {
+  const escapedTerms = terms.map((term) =>
+    term.replace(
+      /[.*+?^${}()|[\]\\]/g,
+      "\\$&",
+    ),
+  );
+
+  const pattern = new RegExp(
+    `\\b(${escapedTerms.join("|")})\\b`,
+    "g",
+  );
+
+  return text
+    .split(pattern)
+    .filter((part) => part.length > 0)
+    .map((part) => ({
+      text: part,
+      isCode: terms.includes(part),
+    }));
+}
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={texts.sections.commitment.p1}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main
+    id="main-content"
+    class="legal-page"
+  >
+    <header class="legal-page__header">
+      <h1>{texts.title}</h1>
+    </header>
+
+    <div class="legal-page__content">
+
+      <!-- 1. Engagement -->
+      <section>
+        <h2>
+          {texts.sections.commitment.title}
+        </h2>
+
+        <p>
+          {texts.sections.commitment.p1}
+        </p>
+
+        <p>
+          {texts.sections.commitment.p2}
+        </p>
+
+        <ul>
+          {
+            texts.sections.commitment.items.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+      </section>
+
+      <!-- 2. Conformité -->
+      <section>
+        <h2>
+          {texts.sections.conformity.title}
+        </h2>
+
+        <p>
+          {texts.sections.conformity.p1}
+        </p>
+
+        <p>
+          {texts.sections.conformity.p2}
+        </p>
+      </section>
+
+      <!-- 3. Métadonnées -->
+      <section>
+        <h2>
+          {texts.sections.metadata.title}
+        </h2>
+
+        <p>
+          {texts.sections.metadata.createdAt}
+        </p>
+
+        <p>
+          {texts.sections.metadata.updatedAt}
+        </p>
+
+        <p>
+          {texts.sections.metadata.auditType}
+        </p>
+      </section>
+
+      <!-- 4. Méthode -->
+      <section>
+        <h2>
+          {texts.sections.method.title}
+        </h2>
+
+        <p>
+          {texts.sections.method.p1}
+        </p>
+
+        <ul>
+          {
+            texts.sections.method.items.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+
+        <p>
+          {texts.sections.method.p2}
+        </p>
+      </section>
+
+      <!-- 5. Approche centrée utilisateur -->
+      <section>
+        <h2>
+          {texts.sections.userCentered.title}
+        </h2>
+
+        <p>
+          {texts.sections.userCentered.p1}
+        </p>
+
+        <p>
+          {texts.sections.userCentered.p2}
+        </p>
+
+        <ul>
+          {
+            texts.sections.userCentered.items.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+
+        <p>
+          {texts.sections.userCentered.p3}
+        </p>
+
+        <p>
+          {texts.sections.userCentered.p4}
+        </p>
+
+        <ul>
+          {
+            texts.sections.userCentered.interfaceItems.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+
+        <p>
+          {texts.sections.userCentered.p5}
+        </p>
+      </section>
+
+      <!-- 6. Technologies d’assistance -->
+      <section>
+        <h2>
+          {texts.sections.assistiveTech.title}
+        </h2>
+
+        <p>
+          {texts.sections.assistiveTech.p1}
+        </p>
+
+        <ul>
+          {
+            texts.sections.assistiveTech.compatibilityItems.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+
+        <p>
+          {texts.sections.assistiveTech.p2}
+        </p>
+
+        <ul>
+          {
+            texts.sections.assistiveTech.measures.map(
+              (item, index) => {
+                const codeTerms =
+                  index === 0
+                    ? [
+                        "header",
+                        "main",
+                        "nav",
+                        "footer",
+                      ]
+                    : index === 4
+                      ? ["aria-live"]
+                      : index === 7
+                        ? [
+                            "prefers-reduced-motion",
+                          ]
+                        : [];
+
+                const parts =
+                  codeTerms.length > 0
+                    ? splitCodeTerms(
+                        item,
+                        codeTerms,
+                      )
+                    : [
+                        {
+                          text: item,
+                          isCode: false,
+                        },
+                      ];
+
+                return (
+                  <li>
+                    {
+                      parts.map((part) =>
+                        part.isCode ? (
+                          <code>
+                            {part.text}
+                          </code>
+                        ) : (
+                          part.text
+                        ),
+                      )
+                    }
+                  </li>
+                );
+              },
+            )
+          }
+        </ul>
+      </section>
+
+      <!-- 7. Outils internes -->
+      <section>
+        <h2>
+          {texts.sections.internalTools.title}
+        </h2>
+
+        <p>
+          {texts.sections.internalTools.p1}
+        </p>
+
+        <ul>
+          {
+            texts.sections.internalTools.items.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+
+        <p>
+          {texts.sections.internalTools.p2}
+        </p>
+      </section>
+
+      <!-- 8. Vidéos -->
+      <section>
+        <h2>
+          {texts.sections.video.title}
+        </h2>
+
+        <p>
+          {texts.sections.video.p1}
+        </p>
+
+        <ul>
+          {
+            texts.sections.video.items.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+
+        <p>
+          {texts.sections.video.p2}
+        </p>
+      </section>
+
+      <!-- 9. Limitations -->
+      <section>
+        <h2>
+          {texts.sections.limitations.title}
+        </h2>
+
+        <p>
+          {texts.sections.limitations.p1}
+        </p>
+
+        <ul>
+          {
+            texts.sections.limitations.items.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+      </section>
+
+      <!-- 10. Amélioration continue -->
+      <section>
+        <h2>
+          {
+            texts.sections
+              .continuousImprovement.title
+          }
+        </h2>
+
+        <p>
+          {
+            texts.sections
+              .continuousImprovement.p1
+          }
+        </p>
+
+        <p>
+          {
+            texts.sections
+              .continuousImprovement.p2
+          }
+        </p>
+      </section>
+
+      <!-- 11. Contact -->
+      <section>
+        <h2>
+          {texts.sections.contact.title}
+        </h2>
+
+        <p>
+          {
+            texts.sections.contact
+              .p1BeforeEmail
+          }{" "}
+
+          <a href="mailto:info@formation-pour-tous.fr">
+            {texts.sections.contact.email}
+          </a>{" "}
+
+          {
+            texts.sections.contact
+              .p1AfterEmail
+          }
+        </p>
+      </section>
+
+      <!-- 12. Voies de recours -->
+      <section>
+        <h2>
+          {texts.sections.recourse.title}
+        </h2>
+
+        <p>
+          {texts.sections.recourse.p1}
+        </p>
+
+        <ul>
+          {
+            texts.sections.recourse.items.map(
+              (item) => (
+                <li>{item}</li>
+              ),
+            )
+          }
+        </ul>
+      </section>
+
+    </div>
+  </main>
+</AppLayout>
+
+<style>
+  .legal-page {
+    width: min(
+      calc(
+        100% -
+          (2 * var(--lft-page-padding-mobile))
+      ),
+      48rem
+    );
+    margin-inline: auto;
+    padding-block: var(--lft-space-8);
+  }
+
+  .legal-page__header {
+    margin-bottom: var(--lft-space-8);
+  }
+
+  .legal-page__header h1 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: clamp(
+      2rem,
+      5vw,
+      2.75rem
+    );
+    line-height: 1.2;
+  }
+
+  .legal-page__content {
+    color: var(--lft-color-text-muted);
+    line-height: 1.75;
+  }
+
+  .legal-page__content section
+    + section {
+    margin-top: var(--lft-space-8);
+  }
+
+  .legal-page__content h2 {
+    margin:
+      0
+      0
+      var(--lft-space-3);
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: 1.35rem;
+    line-height: 1.35;
+  }
+
+  .legal-page__content p {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+  }
+
+  .legal-page__content ul {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    padding-left: 1.5rem;
+  }
+
+  .legal-page__content li + li {
+    margin-top: var(--lft-space-1);
+  }
+
+  .legal-page__content a {
+    color: var(--lft-color-heading);
+    text-underline-offset: 0.2rem;
+  }
+
+  .legal-page__content code {
+    padding: 0.1em 0.3em;
+    border-radius: 0.25rem;
+    background: var(
+      --lft-color-app-navbar
+    );
+    color: var(--lft-color-heading);
+    font-size: 0.9em;
+  }
+
+  .legal-page__content a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 48rem) {
+    .legal-page {
+      width: min(
+        calc(
+          100% -
+            (
+              2 *
+                var(
+                  --lft-page-padding-tablet
+                )
+            )
+        ),
+        48rem
+      );
+      padding-block: var(--lft-space-10);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .legal-page {
+      width: min(
+        calc(
+          100% -
+            (
+              2 *
+                var(
+                  --lft-page-padding-desktop
+                )
+            )
+        ),
+        48rem
+      );
+    }
+  }
+</style>

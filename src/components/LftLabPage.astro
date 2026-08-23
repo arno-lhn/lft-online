@@ -1,0 +1,797 @@
+---
+import { Image } from "astro:assets";
+
+import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+import elevenLabsLogoBlack from "../assets/elevenlabs-logo-black.svg";
+import elevenLabsLogoWhite from "../assets/elevenlabs-logo-white.svg";
+import lftLabHorizonImage from "../assets/lft-lab-img1-horizon.jpg";
+import lftLabVertImage from "../assets/lft-lab-img1-vert.jpg";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const texts = getCommon(locale).lftLab;
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={texts.hero.subtitle}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main id="main-content" class="lab">
+
+    <!-- Hero -->
+    <section class="lab-hero">
+      <div class="lab-hero__content">
+        <div class="lab-hero__heading">
+          <h1>{texts.hero.title}</h1>
+
+          <div
+            class="lab-hero__partner"
+            role="group"
+            aria-label={texts.hero.supportAria}
+          >
+            <span aria-hidden="true">×</span>
+
+            <a
+              href="https://elevenlabs.io"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={texts.introduction.support.linkAria}
+            >
+              <Image
+                src={elevenLabsLogoWhite}
+                alt={texts.introduction.support.logoAlt}
+                loading="eager"
+                fetchpriority="high"
+              />
+            </a>
+          </div>
+        </div>
+
+        <p>{texts.hero.subtitle}</p>
+      </div>
+    </section>
+
+    <!-- Introduction -->
+    <section
+      class="lab-section"
+      aria-labelledby="lft-lab-introduction-title"
+    >
+      <div class="lab-two-columns">
+        <div>
+          <span class="lab-label">
+            {texts.introduction.label}
+          </span>
+
+          <h2 id="lft-lab-introduction-title">
+            {texts.introduction.title}
+          </h2>
+
+          <div class="lab-prose">
+            {
+              texts.introduction.paragraphs.map((paragraph) => (
+                <p>{paragraph}</p>
+              ))
+            }
+          </div>
+        </div>
+
+        <aside class="lab-support">
+          <a
+            class="lab-support__logo"
+            href="https://elevenlabs.io"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={texts.introduction.support.linkAria}
+          >
+            <Image
+              src={elevenLabsLogoBlack}
+              alt={texts.introduction.support.logoAlt}
+            />
+          </a>
+
+          <span class="lab-label">
+            {texts.introduction.support.label}
+          </span>
+
+          <h3>
+            {texts.introduction.support.title}
+          </h3>
+
+          <p>
+            {texts.introduction.support.description}
+          </p>
+
+          <a
+            class="lab-button lab-button--secondary"
+            href="https://elevenlabs.io"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={texts.introduction.support.ctaAria}
+          >
+            <span>
+              {texts.introduction.support.cta}
+            </span>
+
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 17 17 7" />
+              <path d="M7 7h10v10" />
+            </svg>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Approche -->
+    <section
+      class="lab-section"
+      aria-labelledby="lft-lab-approach-title"
+    >
+      <div class="lab-container">
+        <span class="lab-label">
+          {texts.approach.label}
+        </span>
+
+        <h2 id="lft-lab-approach-title">
+          {texts.approach.title}
+        </h2>
+
+        <div class="lab-card-grid">
+          {
+            texts.approach.items.map((item) => (
+              <article class="lab-card">
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section
+      class="lab-section lab-section--soft"
+      aria-labelledby="lft-lab-projects-title"
+    >
+      <div class="lab-container">
+        <span class="lab-label">
+          {texts.projects.label}
+        </span>
+
+        <h2 id="lft-lab-projects-title">
+          {texts.projects.title}
+        </h2>
+
+        <div class="lab-projects">
+          {
+            texts.projects.items.map((project) => (
+              <article class="lab-project">
+                <div class="lab-project__image">
+                  <picture>
+                    <source
+                      media="(min-width: 64rem)"
+                      srcset={lftLabVertImage.src}
+                    />
+
+                    <Image
+                      src={lftLabHorizonImage}
+                      alt={project.imageAlt}
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+
+                <div class="lab-project__content">
+                  <span class="lab-badge">
+                    {project.badge}
+                  </span>
+
+                  <h3>{project.title}</h3>
+
+                  <div class="lab-prose">
+                    {
+                      project.description.map((paragraph) => (
+                        <p>{paragraph}</p>
+                      ))
+                    }
+                  </div>
+
+                  <a
+                    class="lab-button"
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={texts.projects.demoAria.replace(
+                      "{{title}}",
+                      project.title,
+                    )}
+                  >
+                    <span>{project.button}</span>
+
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      width="18"
+                      height="18"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+
+                  <p class="lab-project__note">
+                    {project.note}
+                  </p>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- Ressources -->
+    <section
+      class="lab-section"
+      aria-labelledby="lft-lab-resources-title"
+    >
+      <div class="lab-container">
+        <span class="lab-label">
+          {texts.resources.label}
+        </span>
+
+        <h2 id="lft-lab-resources-title">
+          {texts.resources.title}
+        </h2>
+
+        <p class="lab-resources__description">
+          {texts.resources.description}
+        </p>
+
+        <div class="lab-card-grid">
+          {
+            texts.resources.items.map((item) => (
+              <article class="lab-card">
+                <svg
+                  class="lab-card__icon"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="32"
+                  height="32"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M2 4h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 4h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </article>
+            ))
+          }
+        </div>
+
+        <button
+          class="lab-button lab-button--secondary lab-button--disabled"
+          type="button"
+          disabled
+        >
+          {texts.resources.disabledButton}
+        </button>
+      </div>
+    </section>
+
+    <!-- Méthode -->
+    <section
+      class="lab-section lab-section--soft"
+      aria-labelledby="lft-lab-method-title"
+    >
+      <div class="lab-method">
+        <span class="lab-label">
+          {texts.method.label}
+        </span>
+
+        <h2 id="lft-lab-method-title">
+          {texts.method.title}
+        </h2>
+
+        <ol>
+          {
+            texts.method.steps.map((step, index) => (
+              <li>
+                <span
+                  class="lab-method__number"
+                  aria-hidden="true"
+                >
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                <p>{step}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <!-- Collaboration -->
+    <section
+      class="lab-section"
+      aria-labelledby="lft-lab-collaboration-title"
+    >
+      <div class="lab-two-columns">
+        <div>
+          <span class="lab-label">
+            {texts.collaboration.label}
+          </span>
+
+          <h2 id="lft-lab-collaboration-title">
+            {texts.collaboration.title}
+          </h2>
+
+          <div class="lab-prose">
+            {
+              texts.collaboration.paragraphs.map((paragraph) => (
+                <p>{paragraph}</p>
+              ))
+            }
+          </div>
+
+          <a
+            class="lab-button"
+            href="mailto:info@formation-pour-tous.fr"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect
+                width="20"
+                height="16"
+                x="2"
+                y="4"
+                rx="2"
+              />
+              <path d="m22 7-10 5L2 7" />
+            </svg>
+
+            <span>{texts.collaboration.button}</span>
+          </a>
+        </div>
+
+        <blockquote class="lab-quote">
+          {texts.collaboration.quote}
+        </blockquote>
+      </div>
+    </section>
+
+  </main>
+</AppLayout>
+
+<style>
+  .lab {
+    color: var(--lft-color-heading);
+  }
+
+  .lab-hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding:
+      var(--lft-space-8)
+      var(--lft-page-padding-mobile);
+    background: var(--lft-color-heading);
+    color: var(--lft-color-surface);
+  }
+
+  .lab-hero__content {
+    width: 100%;
+    max-width: 47.5rem;
+    margin-inline: auto;
+  }
+
+  .lab-hero__heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap:
+      var(--lft-space-4)
+      var(--lft-space-5);
+  }
+
+  .lab-hero h1 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1.1;
+  }
+
+  .lab-hero__partner {
+    display: flex;
+    align-items: center;
+    gap: var(--lft-space-4);
+  }
+
+  .lab-hero__partner > span {
+    font-family: var(--lft-font-display);
+    font-size: 2rem;
+    opacity: 0.4;
+  }
+
+  .lab-hero__partner a {
+    display: inline-flex;
+  }
+
+  .lab-hero__partner img {
+    width: clamp(9rem, 23vw, 17.8rem);
+    height: auto;
+  }
+
+  .lab-hero__content > p {
+    max-width: 35rem;
+    margin: var(--lft-space-8) 0 0;
+    font-size: clamp(1.125rem, 3vw, 1.5rem);
+    line-height: 1.7;
+    opacity: 0.8;
+  }
+
+  .lab-section {
+    padding:
+      clamp(4rem, 9vw, 7rem)
+      var(--lft-page-padding-mobile);
+  }
+
+  .lab-section--soft {
+    background: var(--lft-color-app-navbar);
+  }
+
+  .lab-container,
+  .lab-two-columns {
+    width: 100%;
+    max-width: 62.5rem;
+    margin-inline: auto;
+  }
+
+  .lab-two-columns {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-8);
+    align-items: center;
+  }
+
+  .lab-label {
+    display: block;
+    margin-bottom: var(--lft-space-4);
+    font-family: var(--lft-font-display);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .lab-section h2 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    line-height: 1.25;
+    white-space: pre-line;
+  }
+
+  .lab-prose {
+    margin-top: var(--lft-space-6);
+    color: var(--lft-color-text-muted);
+    line-height: 1.8;
+  }
+
+  .lab-prose p {
+    margin: 0;
+  }
+
+  .lab-prose p + p {
+    margin-top: var(--lft-space-4);
+  }
+
+  .lab-support {
+    padding: clamp(2rem, 6vw, 3rem);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-app-navbar);
+  }
+
+  .lab-support__logo {
+    display: inline-flex;
+    margin-bottom: var(--lft-space-8);
+  }
+
+  .lab-support__logo img {
+    width: min(100%, 13.75rem);
+    height: auto;
+  }
+
+  .lab-support h3 {
+    margin:
+      0
+      0
+      var(--lft-space-4);
+    font-family: var(--lft-font-display);
+    font-size: 1.5rem;
+  }
+
+  .lab-support p {
+    margin: 0;
+    color: var(--lft-color-text-muted);
+    line-height: 1.7;
+  }
+
+  .lab-card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-6);
+    margin-top: var(--lft-space-8);
+  }
+
+  .lab-card {
+    padding: var(--lft-space-6);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+  }
+
+  .lab-card h3 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: 1.25rem;
+  }
+
+  .lab-card p {
+    margin:
+      var(--lft-space-4)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    line-height: 1.7;
+  }
+
+  .lab-card__icon {
+    margin-bottom: var(--lft-space-5);
+  }
+
+  .lab-projects {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-8);
+    margin-top: var(--lft-space-8);
+  }
+
+  .lab-project {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-8);
+    padding: var(--lft-space-6);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+  }
+
+  .lab-project__image {
+    overflow: hidden;
+    min-height: 13.75rem;
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-app-navbar);
+  }
+
+  .lab-project__image picture,
+  .lab-project__image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .lab-project__image img {
+    min-height: 13.75rem;
+    object-fit: cover;
+  }
+
+  .lab-badge {
+    display: inline-flex;
+    margin-bottom: var(--lft-space-4);
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--lft-color-border);
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  .lab-project h3 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: 1.5rem;
+  }
+
+  .lab-project__note {
+    margin:
+      var(--lft-space-4)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    font-size: 0.875rem;
+  }
+
+  .lab-button {
+    min-height: var(--lft-control-min-height);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--lft-space-2);
+    margin-top: var(--lft-space-6);
+    padding: 0.75rem 1.25rem;
+    border: 1px solid var(--lft-color-heading);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-heading);
+    color: var(--lft-color-surface);
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+
+  .lab-button--secondary {
+    background: transparent;
+    color: var(--lft-color-heading);
+  }
+
+  .lab-button--disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+  }
+
+  .lab-resources__description {
+    max-width: 43.75rem;
+    margin:
+      var(--lft-space-5)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+  }
+
+  .lab-method {
+    width: 100%;
+    max-width: 43.75rem;
+    margin-inline: auto;
+  }
+
+  .lab-method ol {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-8);
+    margin:
+      var(--lft-space-10)
+      0
+      0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .lab-method li {
+    display: grid;
+    grid-template-columns: 4rem 1fr;
+    gap: var(--lft-space-5);
+    align-items: start;
+  }
+
+  .lab-method__number {
+    font-family: var(--lft-font-display);
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1;
+    text-align: right;
+    opacity: 0.25;
+  }
+
+  .lab-method li p {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .lab-quote {
+    margin: 0;
+    padding: clamp(2.5rem, 7vw, 3.5rem);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-app-navbar);
+    color: var(--lft-color-text-muted);
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.125rem, 3vw, 1.3rem);
+    font-style: italic;
+    line-height: 1.7;
+    text-align: center;
+  }
+
+  .lab a:focus-visible,
+  .lab button:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 48rem) {
+    .lab-hero,
+    .lab-section {
+      padding-inline: var(--lft-page-padding-tablet);
+    }
+
+    .lab-two-columns {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--lft-space-10);
+    }
+
+    .lab-card-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .lab-hero,
+    .lab-section {
+      padding-inline: var(--lft-page-padding-desktop);
+    }
+
+    .lab-hero__content {
+      margin-left: 15%;
+      margin-right: auto;
+    }
+
+    .lab-project {
+      grid-template-columns: 16.25rem 1fr;
+    }
+
+    .lab-method {
+      margin-left: 20%;
+      margin-right: auto;
+    }
+  }
+</style>

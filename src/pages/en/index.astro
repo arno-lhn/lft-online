@@ -1,0 +1,15 @@
+---
+import HomePage from "../../components/HomePage.astro";
+
+const alternatePaths = {
+  fr: "/fr",
+  en: "/en",
+  it: "/it",
+} as const;
+---
+
+<HomePage
+  locale="en"
+  canonicalPath="/en"
+  alternatePaths={alternatePaths}
+/>

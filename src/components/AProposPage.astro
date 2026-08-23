@@ -1,0 +1,1071 @@
+---
+import { Image } from "astro:assets";
+
+import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+import interventionAlister from "../assets/intervention_alister.jpg";
+import logoAlister from "../assets/logo_alistair.png";
+import profilArnaud from "../assets/profil_arno.jpeg";
+import profilAlexandre from "../assets/profil_alex.jpeg";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const texts = getCommon(locale).about;
+
+const statementProbleme = texts.statements.problemeNumerique
+  .split("<br />");
+
+const genese2026Lead = texts.genese["2026"].leadHtml
+  .split(/<1>|<\/1>/);
+
+const teamPhotos = [
+  profilArnaud,
+  profilAlexandre,
+];
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={texts.hero.subtitle}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main id="main-content" class="about">
+
+    <!-- Hero -->
+    <section class="about-hero">
+      <div class="about-hero__content">
+        <h1>{texts.hero.title}</h1>
+        <p>{texts.hero.subtitle}</p>
+      </div>
+    </section>
+
+    <!-- Constat -->
+    <section class="about-section">
+      <div class="about-copy">
+        <span class="about-label">
+          {texts.constat.label}
+        </span>
+
+        <p class="about-lead">
+          {texts.constat.lead}
+        </p>
+
+        <p class="about-text">
+          {texts.constat.p1}
+        </p>
+
+        <p class="about-text">
+          {texts.constat.p2}
+        </p>
+      </div>
+    </section>
+
+    <!-- Statement : problème numérique -->
+    <section class="about-statement">
+      <blockquote>
+        {
+          statementProbleme.map((part) => (
+            <span>{part}</span>
+          ))
+        }
+      </blockquote>
+    </section>
+
+    <!-- Image pleine largeur -->
+    <section class="about-full-image">
+      <Image
+        src={interventionAlister}
+        alt={texts.fullWidthImage.alt}
+        loading="lazy"
+      />
+
+      <div
+        class="about-full-image__overlay"
+        aria-hidden="true"
+      ></div>
+    </section>
+
+    <!-- Terrain -->
+    <section class="about-terrain">
+      <div class="about-terrain__copy">
+        <div>
+          <span class="about-label">
+            {texts.terrain.label}
+          </span>
+
+          <p class="about-lead about-lead--small">
+            {texts.terrain.lead}
+          </p>
+
+          <p class="about-text">
+            {texts.terrain.p1}
+          </p>
+
+          <p class="about-text">
+            {texts.terrain.p2}
+          </p>
+        </div>
+      </div>
+
+      <div class="about-terrain__quote">
+        <blockquote>
+          « {texts.terrain.quote} »
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Genèse -->
+    <section class="about-section about-genese">
+      <div class="about-offset">
+        <span class="about-label">
+          {texts.genese.label}
+        </span>
+
+        <h2>{texts.genese.title}</h2>
+
+        <div class="about-timeline">
+
+          <!-- 2024 -->
+          <article>
+            <span class="about-year">
+              {texts.genese["2024"].year}
+            </span>
+
+            <h3>
+              {texts.genese["2024"].title}
+            </h3>
+
+            <p>
+              {texts.genese["2024"].lead}
+            </p>
+
+            <ul class="about-arrow-list">
+              {
+                texts.genese["2024"].items.map((item) => (
+                  <li>{item}</li>
+                ))
+              }
+            </ul>
+          </article>
+
+          <!-- 2025 -->
+          <article>
+            <span class="about-year">
+              {texts.genese["2025"].year}
+            </span>
+
+            <h3>
+              {texts.genese["2025"].title}
+            </h3>
+
+            <p>
+              {texts.genese["2025"].lead}
+            </p>
+
+            <div class="about-workshops">
+              {
+                texts.genese["2025"].ateliers.map(
+                  (atelier, index) => (
+                    <div class="about-workshop">
+                      <span aria-hidden="true">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+
+                      <div>
+                        <h4>{atelier.title}</h4>
+                        <p>{atelier.desc}</p>
+                      </div>
+                    </div>
+                  ),
+                )
+              }
+            </div>
+          </article>
+
+          <!-- 2026 -->
+          <article>
+            <span class="about-year">
+              {texts.genese["2026"].year}
+            </span>
+
+            <h3>
+              {texts.genese["2026"].title}
+            </h3>
+
+            <p>
+              {genese2026Lead[0]}
+              {
+                genese2026Lead[1] && (
+                  <strong>
+                    {genese2026Lead[1]}
+                  </strong>
+                )
+              }
+              {genese2026Lead[2]}
+            </p>
+
+            <ul class="about-arrow-list">
+              {
+                texts.genese["2026"].items.map((item) => (
+                  <li>{item}</li>
+                ))
+              }
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Méthode -->
+    <section class="about-section about-section--soft">
+      <div class="about-offset">
+        <span class="about-label">
+          {texts.methode.label}
+        </span>
+
+        <h2>{texts.methode.title}</h2>
+
+        <ol class="about-method">
+          {
+            texts.methode.steps.map((step, index) => (
+              <li>
+                <span
+                  class="about-method__number"
+                  aria-hidden="true"
+                >
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                <div>
+                  <h3>{step.title}</h3>
+                  <p>{step.desc}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+    </section>
+
+    <!-- Statement : plateforme -->
+    <section class="about-statement">
+      <blockquote>
+        {texts.statements.plateformeBarriere}
+      </blockquote>
+    </section>
+
+    <!-- Solution -->
+    <section class="about-section">
+      <div class="about-solution">
+        <h2>{texts.solution.title}</h2>
+
+        <div class="about-solution__grid">
+          {
+            texts.solution.pillars.map((pillar) => (
+              <p>{pillar}</p>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- Approche -->
+    <section class="about-section">
+      <div class="about-offset about-offset--narrow">
+        <span class="about-label">
+          {texts.approche.label}
+        </span>
+
+        <h2>{texts.approche.title}</h2>
+
+        <p class="about-text about-text--large">
+          {texts.approche.lead}
+        </p>
+
+        <p class="about-text">
+          {texts.approche.intro}
+        </p>
+
+        <ul class="about-dot-list">
+          {
+            texts.approche.impacts.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+      </div>
+    </section>
+
+    <!-- Partenaire -->
+    <section class="about-section about-section--soft">
+      <div class="about-partner">
+        <div class="about-partner__logo">
+          <Image
+            src={logoAlister}
+            alt={texts.partenaire.logoAlt}
+            loading="lazy"
+          />
+        </div>
+
+        <div class="about-partner__copy">
+          <p>{texts.partenaire.p1}</p>
+          <p>{texts.partenaire.p2}</p>
+          <p>{texts.partenaire.p3}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section class="about-manifesto">
+      <div>
+        <p class="about-manifesto__title">
+          {texts.manifesto.title}
+        </p>
+
+        <p class="about-manifesto__subtitle">
+          {texts.manifesto.subtitle}
+        </p>
+      </div>
+    </section>
+
+    <!-- Aujourd'hui -->
+    <section class="about-section">
+      <div class="about-offset about-offset--narrow">
+        <span class="about-label">
+          {texts.aujourdhui.label}
+        </span>
+
+        <h2>{texts.aujourdhui.title}</h2>
+
+        <ul class="about-current-list">
+          {
+            texts.aujourdhui.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p class="about-text">
+          {texts.aujourdhui.outro}
+        </p>
+      </div>
+    </section>
+
+    <!--
+      FuturSection volontairement supprimée.
+      Les évolutions "deuxième semestre 2026"
+      ne font plus partie de la page cible.
+    -->
+
+    <!-- Équipe -->
+    <section class="about-section about-section--soft">
+      <div class="about-team">
+        <span class="about-label">
+          {texts.equipe.label}
+        </span>
+
+        <h2>{texts.equipe.title}</h2>
+
+        <div class="about-team__members">
+          {
+            texts.equipe.members.map((member, index) => (
+              <article
+                class:list={[
+                  "about-member",
+                  {
+                    "about-member--reverse":
+                      index % 2 === 1,
+                  },
+                ]}
+              >
+                <div class="about-member__photo">
+                  <Image
+                    src={teamPhotos[index]}
+                    alt={member.photoAlt}
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="about-member__content">
+                  <h3>{member.name}</h3>
+
+                  <p class="about-member__role">
+                    {member.title}
+                  </p>
+
+                  <p class="about-text">
+                    {member.bio}
+                  </p>
+
+                  <blockquote>
+                    « {member.conviction} »
+                  </blockquote>
+                </div>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="about-cta">
+      <div>
+        <h2>{texts.cta.title}</h2>
+
+        <a href={`mailto:${texts.cta.email}`}>
+          {texts.cta.email}
+        </a>
+
+        <a href="/kit_media.zip" download>
+          {texts.cta.pressKit}
+        </a>
+      </div>
+    </section>
+
+  </main>
+</AppLayout>
+
+<style>
+  .about {
+    color: var(--lft-color-heading);
+  }
+
+  .about-hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding:
+      var(--lft-space-8)
+      var(--lft-page-padding-mobile);
+    background: var(--lft-color-heading);
+    color: var(--lft-color-surface);
+  }
+
+  .about-hero__content {
+    width: 100%;
+    max-width: 43.75rem;
+    margin-inline: auto;
+  }
+
+  .about-hero h1 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+    font-weight: 600;
+    line-height: 1.1;
+  }
+
+  .about-hero p {
+    max-width: 35rem;
+    margin: var(--lft-space-8) 0 0;
+    font-size: clamp(1.125rem, 3vw, 1.5rem);
+    line-height: 1.7;
+    opacity: 0.8;
+  }
+
+  .about-section {
+    padding:
+      clamp(4rem, 9vw, 7rem)
+      var(--lft-page-padding-mobile);
+  }
+
+  .about-section--soft {
+    background: var(--lft-color-app-navbar);
+  }
+
+  .about-copy {
+    max-width: 37.5rem;
+    margin-inline: auto;
+  }
+
+  .about-label {
+    display: block;
+    margin-bottom: var(--lft-space-6);
+    font-family: var(--lft-font-display);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .about-lead {
+    margin: 0 0 var(--lft-space-6);
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  .about-lead--small {
+    font-size: clamp(1.3rem, 3vw, 1.6rem);
+  }
+
+  .about-text {
+    margin:
+      var(--lft-space-4)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    line-height: 1.9;
+  }
+
+  .about-text--large {
+    font-size: 1.125rem;
+  }
+
+  .about-statement {
+    padding:
+      clamp(5rem, 12vw, 9rem)
+      var(--lft-page-padding-mobile);
+    text-align: center;
+  }
+
+  .about-statement blockquote {
+    max-width: 50rem;
+    margin: 0 auto;
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.75rem, 5vw, 3rem);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .about-statement span {
+    display: block;
+  }
+
+  .about-full-image {
+    position: relative;
+    width: 100%;
+    height: 40vh;
+    overflow: hidden;
+  }
+
+  .about-full-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .about-full-image__overlay {
+    position: absolute;
+    inset: 0;
+    background: var(--lft-color-heading);
+    opacity: 0.2;
+    pointer-events: none;
+  }
+
+  .about-terrain {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .about-terrain__copy {
+    display: flex;
+    align-items: center;
+    padding:
+      clamp(4rem, 9vw, 7rem)
+      var(--lft-page-padding-mobile);
+  }
+
+  .about-terrain__copy > div {
+    width: 100%;
+    max-width: 30rem;
+    margin-inline: auto;
+  }
+
+  .about-terrain__quote {
+    min-height: 17.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--lft-space-8);
+    background: var(--lft-color-app-navbar);
+  }
+
+  .about-terrain__quote blockquote {
+    max-width: 31rem;
+    margin: 0;
+    color: var(--lft-color-text-muted);
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.25rem, 4vw, 1.6rem);
+    font-style: italic;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .about-offset {
+    width: 100%;
+    max-width: 43rem;
+    margin-inline: auto;
+  }
+
+  .about-offset--narrow {
+    max-width: 37.5rem;
+  }
+
+  .about-offset > h2,
+  .about-solution > h2,
+  .about-team > h2 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    line-height: 1.25;
+  }
+
+  .about-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-10);
+    margin-top: var(--lft-space-10);
+    padding-left: var(--lft-space-6);
+    border-left: 2px solid var(--lft-color-border);
+  }
+
+  .about-timeline article {
+    position: relative;
+  }
+
+  .about-year {
+    display: block;
+    margin-bottom: var(--lft-space-2);
+    font-family: var(--lft-font-display);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+  }
+
+  .about-timeline h3 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: 1.5rem;
+  }
+
+  .about-timeline article > p {
+    margin:
+      var(--lft-space-4)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    line-height: 1.8;
+  }
+
+  .about-timeline strong {
+    color: var(--lft-color-heading);
+  }
+
+  .about-arrow-list,
+  .about-dot-list,
+  .about-current-list {
+    margin:
+      var(--lft-space-5)
+      0
+      0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .about-arrow-list li {
+    position: relative;
+    padding-left: 1.75rem;
+    color: var(--lft-color-text-muted);
+    line-height: 1.7;
+  }
+
+  .about-arrow-list li + li {
+    margin-top: var(--lft-space-3);
+  }
+
+  .about-arrow-list li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+  }
+
+  .about-workshops {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-6);
+    margin-top: var(--lft-space-6);
+  }
+
+  .about-workshop {
+    display: grid;
+    grid-template-columns: 3.25rem 1fr;
+    gap: var(--lft-space-4);
+  }
+
+  .about-workshop > span {
+    font-family: var(--lft-font-display);
+    font-size: 2rem;
+    font-weight: 700;
+    opacity: 0.2;
+  }
+
+  .about-workshop h4 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: 1.05rem;
+  }
+
+  .about-workshop p {
+    margin: var(--lft-space-2) 0 0;
+    color: var(--lft-color-text-muted);
+    line-height: 1.6;
+  }
+
+  .about-method {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-8);
+    margin:
+      var(--lft-space-10)
+      0
+      0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .about-method li {
+    display: grid;
+    grid-template-columns: 4rem 1fr;
+    gap: var(--lft-space-5);
+  }
+
+  .about-method__number {
+    font-family: var(--lft-font-display);
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 1;
+    text-align: right;
+    opacity: 0.25;
+  }
+
+  .about-method h3 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: 1.2rem;
+  }
+
+  .about-method p {
+    margin: var(--lft-space-2) 0 0;
+    color: var(--lft-color-text-muted);
+    line-height: 1.6;
+  }
+
+  .about-solution {
+    max-width: 56rem;
+    margin-inline: auto;
+  }
+
+  .about-solution > h2 {
+    text-align: center;
+  }
+
+  .about-solution__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-6);
+    margin-top: var(--lft-space-10);
+  }
+
+  .about-solution__grid p {
+    margin: 0;
+    padding-left: var(--lft-space-5);
+    border-left: 2px solid var(--lft-color-border);
+    color: var(--lft-color-text-muted);
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+
+  .about-dot-list li {
+    position: relative;
+    padding-left: 1.6rem;
+    line-height: 1.7;
+  }
+
+  .about-dot-list li + li {
+    margin-top: var(--lft-space-4);
+  }
+
+  .about-dot-list li::before {
+    content: "●";
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    font-size: 0.65rem;
+  }
+
+  .about-partner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-8);
+    max-width: 56rem;
+    margin-inline: auto;
+    align-items: center;
+  }
+
+  .about-partner__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-partner__logo img {
+    width: min(100%, 18rem);
+    height: auto;
+  }
+
+  .about-partner__copy p {
+    margin: 0;
+    color: var(--lft-color-text-muted);
+    font-size: 1.125rem;
+    line-height: 1.9;
+  }
+
+  .about-partner__copy p + p {
+    margin-top: var(--lft-space-5);
+  }
+
+  .about-manifesto {
+    padding:
+      clamp(7rem, 15vw, 11rem)
+      var(--lft-page-padding-mobile);
+    background: var(--lft-color-heading);
+    color: var(--lft-color-surface);
+    text-align: center;
+  }
+
+  .about-manifesto > div {
+    max-width: 56rem;
+    margin-inline: auto;
+  }
+
+  .about-manifesto__title {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 6vw, 3.75rem);
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .about-manifesto__subtitle {
+    max-width: 37.5rem;
+    margin:
+      var(--lft-space-8)
+      auto
+      0;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    opacity: 0.72;
+  }
+
+  .about-current-list {
+    margin-top: var(--lft-space-8);
+  }
+
+  .about-current-list li {
+    color: var(--lft-color-text-muted);
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+
+  .about-current-list li + li {
+    margin-top: var(--lft-space-5);
+  }
+
+  .about-team {
+    max-width: 64rem;
+    margin-inline: auto;
+  }
+
+  .about-team__members {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(5rem, 10vw, 7rem);
+    margin-top: var(--lft-space-10);
+  }
+
+  .about-member {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-8);
+    align-items: flex-start;
+  }
+
+  .about-member__photo {
+    width: 10rem;
+    height: 10rem;
+    overflow: hidden;
+    flex-shrink: 0;
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+  }
+
+  .about-member__photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .about-member__content {
+    flex: 1;
+  }
+
+  .about-member h3 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+  }
+
+  .about-member__role {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .about-member blockquote {
+    margin:
+      var(--lft-space-6)
+      0
+      0;
+    padding-left: var(--lft-space-5);
+    border-left: 2px solid var(--lft-color-border);
+    color: var(--lft-color-heading);
+    font-style: italic;
+    line-height: 1.8;
+  }
+
+  .about-cta {
+    padding:
+      clamp(5rem, 10vw, 8rem)
+      var(--lft-page-padding-mobile);
+    background: var(--lft-color-heading);
+    color: var(--lft-color-surface);
+    text-align: center;
+  }
+
+  .about-cta > div {
+    max-width: 37.5rem;
+    margin-inline: auto;
+  }
+
+  .about-cta h2 {
+    margin: 0 0 var(--lft-space-8);
+    font-family: var(--lft-font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+  }
+
+  .about-cta a {
+    display: block;
+    width: fit-content;
+    margin-inline: auto;
+    color: inherit;
+    font-size: 1.125rem;
+    text-underline-offset: 0.25rem;
+  }
+
+  .about-cta a + a {
+    margin-top: var(--lft-space-6);
+    opacity: 0.75;
+  }
+
+  .about a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 48rem) {
+    .about-hero,
+    .about-section,
+    .about-statement,
+    .about-manifesto,
+    .about-cta {
+      padding-inline: var(--lft-page-padding-tablet);
+    }
+
+    .about-full-image {
+      height: 55vh;
+    }
+
+    .about-terrain {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-terrain__copy {
+      padding-inline: var(--lft-page-padding-tablet);
+    }
+
+    .about-terrain__quote {
+      min-height: 28rem;
+    }
+
+    .about-solution__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: var(--lft-space-10);
+    }
+
+    .about-partner {
+      grid-template-columns: 18rem 1fr;
+      gap: var(--lft-space-10);
+    }
+
+    .about-member {
+      flex-direction: row;
+      gap: var(--lft-space-10);
+    }
+
+    .about-member--reverse {
+      flex-direction: row-reverse;
+    }
+
+    .about-member__photo {
+      width: 13rem;
+      height: 13rem;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .about-hero,
+    .about-section,
+    .about-statement,
+    .about-manifesto,
+    .about-cta {
+      padding-inline: var(--lft-page-padding-desktop);
+    }
+
+    .about-hero__content {
+      margin-left: 15%;
+      margin-right: auto;
+    }
+
+    .about-full-image {
+      height: 65vh;
+    }
+
+    .about-offset {
+      margin-left: 20%;
+      margin-right: auto;
+    }
+  }
+</style>

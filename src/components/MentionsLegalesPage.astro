@@ -1,0 +1,291 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const texts = getCommon(locale).legalNoticePage;
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={texts.sections.purpose.p1}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main id="main-content" class="legal-page">
+    <header class="legal-page__header">
+      <h1>{texts.title}</h1>
+    </header>
+
+    <div class="legal-page__content">
+
+      <!-- 1. Éditeur -->
+      <section>
+        <h2>{texts.sections.publisher.title}</h2>
+
+        <p>{texts.sections.publisher.p1}</p>
+
+        <p>
+          {texts.sections.publisher.organization.name}<br />
+          {texts.sections.publisher.organization.legalForm}<br />
+          {texts.sections.publisher.organization.addressLine1}<br />
+          {texts.sections.publisher.organization.addressLine2}<br />
+          {texts.sections.publisher.organization.country}
+        </p>
+
+        <p>{texts.sections.publisher.legalRepresentative}</p>
+        <p>{texts.sections.publisher.contact}</p>
+
+        <p>
+          {texts.sections.publisher.rna}<br />
+          {texts.sections.publisher.siren}
+        </p>
+      </section>
+
+      <!-- 2. Directeur de publication -->
+      <section>
+        <h2>{texts.sections.publicationDirector.title}</h2>
+        <p>{texts.sections.publicationDirector.p1}</p>
+      </section>
+
+      <!-- 3. Hébergement -->
+      <section>
+        <h2>{texts.sections.hosting.title}</h2>
+
+        <p>
+          {texts.sections.hosting.provider.name}<br />
+          {texts.sections.hosting.provider.company}<br />
+          {texts.sections.hosting.provider.address}<br />
+
+          {texts.sections.hosting.provider.websiteLabel}{" "}
+
+          <a
+            href="https://www.lws.fr"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://www.lws.fr
+          </a>
+        </p>
+      </section>
+
+      <!-- 4. Objet -->
+      <section>
+        <h2>{texts.sections.purpose.title}</h2>
+
+        <p>{texts.sections.purpose.p1}</p>
+
+        <ul>
+          {
+            texts.sections.purpose.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.purpose.p2}</p>
+      </section>
+
+      <!-- 5. Contenus externes -->
+      <section>
+        <h2>{texts.sections.externalContent.title}</h2>
+
+        <p>{texts.sections.externalContent.p1}</p>
+        <p>{texts.sections.externalContent.p2}</p>
+
+        <ul>
+          {
+            texts.sections.externalContent.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.externalContent.p3}</p>
+      </section>
+
+      <!-- 6. Responsabilité -->
+      <section>
+        <h2>{texts.sections.liability.title}</h2>
+
+        <p>{texts.sections.liability.p1}</p>
+        <p>{texts.sections.liability.p2}</p>
+
+        <ul>
+          {
+            texts.sections.liability.notItems.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.liability.p3}</p>
+        <p>{texts.sections.liability.p4}</p>
+
+        <ul>
+          {
+            texts.sections.liability.cases.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <!-- 7. Données personnelles -->
+      <section>
+        <h2>{texts.sections.personalData.title}</h2>
+
+        <p>{texts.sections.personalData.p1}</p>
+        <p>{texts.sections.personalData.p2}</p>
+
+        <ul>
+          {
+            texts.sections.personalData.formItems.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.personalData.p3}</p>
+
+        <ul>
+          {
+            texts.sections.personalData.dataItems.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.personalData.p4}</p>
+        <p>{texts.sections.personalData.p5}</p>
+      </section>
+
+      <!-- 8. Cookies -->
+      <section>
+        <h2>{texts.sections.cookies.title}</h2>
+
+        <p>{texts.sections.cookies.p1}</p>
+        <p>{texts.sections.cookies.p2}</p>
+        <p>{texts.sections.cookies.p3}</p>
+
+        <ul>
+          {
+            texts.sections.cookies.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <!-- 9. Droit applicable -->
+      <section>
+        <h2>{texts.sections.law.title}</h2>
+
+        <p>{texts.sections.law.p1}</p>
+        <p>{texts.sections.law.p2}</p>
+      </section>
+
+    </div>
+  </main>
+</AppLayout>
+
+<style>
+  .legal-page {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-mobile))),
+      48rem
+    );
+    margin-inline: auto;
+    padding-block: var(--lft-space-8);
+  }
+
+  .legal-page__header {
+    margin-bottom: var(--lft-space-8);
+  }
+
+  .legal-page__header h1 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.2;
+  }
+
+  .legal-page__content {
+    color: var(--lft-color-text-muted);
+    line-height: 1.75;
+  }
+
+  .legal-page__content section + section {
+    margin-top: var(--lft-space-8);
+  }
+
+  .legal-page__content h2 {
+    margin: 0 0 var(--lft-space-3);
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: 1.35rem;
+    line-height: 1.35;
+  }
+
+  .legal-page__content p {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+  }
+
+  .legal-page__content ul {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    padding-left: 1.5rem;
+  }
+
+  .legal-page__content li + li {
+    margin-top: var(--lft-space-1);
+  }
+
+  .legal-page__content a {
+    color: var(--lft-color-heading);
+    text-underline-offset: 0.2rem;
+  }
+
+  .legal-page__content a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 48rem) {
+    .legal-page {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-tablet))),
+        48rem
+      );
+      padding-block: var(--lft-space-10);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .legal-page {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-desktop))),
+        48rem
+      );
+    }
+  }
+</style>

@@ -1,0 +1,357 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const texts = getCommon(locale).privacyPolicyPage;
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={texts.sections.noAccount.p2}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main id="main-content" class="legal-page">
+    <header class="legal-page__header">
+      <h1>{texts.title}</h1>
+      <p>{texts.updatedAt}</p>
+    </header>
+
+    <div class="legal-page__content">
+
+      <section>
+        <h2>{texts.sections.controller.title}</h2>
+
+        <p>
+          {texts.sections.controller.organization.name}<br />
+          {texts.sections.controller.organization.legalForm}<br />
+          {texts.sections.controller.organization.addressLine1}<br />
+          {texts.sections.controller.organization.addressLine2}<br />
+          {texts.sections.controller.organization.country}
+        </p>
+
+        <p>
+          {texts.sections.controller.rna}<br />
+          {texts.sections.controller.siren}
+        </p>
+
+        <p>{texts.sections.controller.legalRepresentative}</p>
+        <p>{texts.sections.controller.contact}</p>
+        <p>{texts.sections.controller.rgpdContact}</p>
+
+        <p class="legal-page__note">
+          {texts.sections.controller.note}
+        </p>
+      </section>
+
+      <section>
+        <h2>{texts.sections.collectedData.title}</h2>
+
+        <h3>{texts.sections.collectedData.navigation.title}</h3>
+        <p>{texts.sections.collectedData.navigation.p1}</p>
+
+        <ul>
+          {
+            texts.sections.collectedData.navigation.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.collectedData.navigation.p2}</p>
+        <p>{texts.sections.collectedData.navigation.p3}</p>
+
+        <h3>{texts.sections.collectedData.forms.title}</h3>
+        <p>{texts.sections.collectedData.forms.p1}</p>
+        <p>{texts.sections.collectedData.forms.p2}</p>
+
+        <ul>
+          {
+            texts.sections.collectedData.forms.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.collectedData.forms.p3}</p>
+      </section>
+
+      <section>
+        <h2>{texts.sections.purposes.title}</h2>
+        <p>{texts.sections.purposes.p1}</p>
+
+        <ul>
+          {
+            texts.sections.purposes.formItems.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.purposes.p2}</p>
+
+        <ul>
+          {
+            texts.sections.purposes.analyticsItems.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section>
+        <h2>{texts.sections.legalBasis.title}</h2>
+        <p>{texts.sections.legalBasis.p1}</p>
+
+        <ul>
+          {
+            texts.sections.legalBasis.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section>
+        <h2>{texts.sections.recipients.title}</h2>
+        <p>{texts.sections.recipients.p1}</p>
+
+        <ul>
+          {
+            texts.sections.recipients.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.recipients.p2}</p>
+
+        <ul>
+          {
+            texts.sections.recipients.providers.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.recipients.p3}</p>
+      </section>
+
+      <section>
+        <h2>{texts.sections.retention.title}</h2>
+
+        <ul>
+          {
+            texts.sections.retention.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section>
+        <h2>{texts.sections.userRights.title}</h2>
+        <p>{texts.sections.userRights.p1}</p>
+
+        <ul>
+          {
+            texts.sections.userRights.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>
+          {texts.sections.userRights.contact}{" "}
+          <a href="mailto:rgpd@formation-pour-tous.fr">
+            {texts.sections.userRights.email}
+          </a>
+        </p>
+
+        <p>{texts.sections.userRights.responseDelay}</p>
+        <p>{texts.sections.userRights.cnil}</p>
+      </section>
+
+      <section>
+        <h2>{texts.sections.cookies.title}</h2>
+        <p>{texts.sections.cookies.p1}</p>
+
+        <ul>
+          {
+            texts.sections.cookies.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.cookies.p2}</p>
+        <p>{texts.sections.cookies.p3}</p>
+      </section>
+
+      <section>
+        <h2>{texts.sections.noAccount.title}</h2>
+        <p>{texts.sections.noAccount.p1}</p>
+
+        <ul>
+          {
+            texts.sections.noAccount.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.noAccount.p2}</p>
+      </section>
+
+      <section>
+        <h2>{texts.sections.externalContent.title}</h2>
+        <p>{texts.sections.externalContent.p1}</p>
+        <p>{texts.sections.externalContent.p2}</p>
+
+        <ul>
+          {
+            texts.sections.externalContent.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+
+        <p>{texts.sections.externalContent.p3}</p>
+      </section>
+
+      <section>
+        <h2>{texts.sections.security.title}</h2>
+        <p>{texts.sections.security.p1}</p>
+
+        <ul>
+          {
+            texts.sections.security.items.map((item) => (
+              <li>{item}</li>
+            ))
+          }
+        </ul>
+      </section>
+
+    </div>
+  </main>
+</AppLayout>
+
+<style>
+  .legal-page {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-mobile))),
+      48rem
+    );
+    margin-inline: auto;
+    padding-block: var(--lft-space-8);
+  }
+
+  .legal-page__header {
+    margin-bottom: var(--lft-space-8);
+  }
+
+  .legal-page__header h1 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.2;
+  }
+
+  .legal-page__header p {
+    margin: var(--lft-space-3) 0 0;
+    color: var(--lft-color-text-muted);
+  }
+
+  .legal-page__content {
+    color: var(--lft-color-text-muted);
+    line-height: 1.75;
+  }
+
+  .legal-page__content section + section {
+    margin-top: var(--lft-space-8);
+  }
+
+  .legal-page__content h2 {
+    margin: 0 0 var(--lft-space-3);
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: 1.35rem;
+    line-height: 1.35;
+  }
+
+  .legal-page__content h3 {
+    margin:
+      var(--lft-space-5)
+      0
+      var(--lft-space-2);
+    color: var(--lft-color-heading);
+    font-size: 1.05rem;
+  }
+
+  .legal-page__content p {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+  }
+
+  .legal-page__content ul {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    padding-left: 1.5rem;
+  }
+
+  .legal-page__content li + li {
+    margin-top: var(--lft-space-1);
+  }
+
+  .legal-page__content a {
+    color: var(--lft-color-heading);
+    text-underline-offset: 0.2rem;
+  }
+
+  .legal-page__note {
+    font-size: 0.875rem;
+  }
+
+  .legal-page__content a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (min-width: 48rem) {
+    .legal-page {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-tablet))),
+        48rem
+      );
+      padding-block: var(--lft-space-10);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .legal-page {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-desktop))),
+        48rem
+      );
+    }
+  }
+</style>

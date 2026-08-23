@@ -1,0 +1,15 @@
+---
+import MentionsLegalesPage from "../../components/MentionsLegalesPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/mentions-legales",
+  en: "/en/legal-notice",
+  it: "/it/note-legali",
+} as const;
+---
+
+<MentionsLegalesPage
+  locale="fr"
+  canonicalPath="/fr/mentions-legales"
+  alternatePaths={alternatePaths}
+/>

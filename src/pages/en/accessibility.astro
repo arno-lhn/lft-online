@@ -1,0 +1,15 @@
+---
+import AccessibilitePage from "../../components/AccessibilitePage.astro";
+
+const alternatePaths = {
+  fr: "/fr/accessibilite",
+  en: "/en/accessibility",
+  it: "/it/accessibilita",
+} as const;
+---
+
+<AccessibilitePage
+  locale="en"
+  canonicalPath="/en/accessibility"
+  alternatePaths={alternatePaths}
+/>

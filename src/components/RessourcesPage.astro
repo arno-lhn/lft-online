@@ -1,0 +1,265 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const common = getCommon(locale);
+const texts = common.resources;
+
+const explorerPaths: Record<Locale, string> = {
+  fr: "/fr/explorer",
+  en: "/en/explore",
+  it: "/it/esplora",
+};
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.title}
+  description={common.site.baseline}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main id="main-content" class="resources-page">
+    <div class="resources-page__container">
+
+      <header class="resources-page__header">
+        <h1>{texts.title}</h1>
+      </header>
+
+      <div
+        class="resources-grid"
+        aria-label={texts.title}
+      >
+
+        <!-- Exemples à faire — placeholder -->
+        <article
+          class="resource-card resource-card--disabled"
+          aria-disabled="true"
+        >
+          <div
+            class="resource-card__icon"
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 14a1 1 0 0 1-.78-1.63l9-11a.5.5 0 0 1 .87.46l-1.57 6.26A1 1 0 0 0 11.49 9H20a1 1 0 0 1 .78 1.63l-9 11a.5.5 0 0 1-.87-.46l1.57-6.26A1 1 0 0 0 12.51 14z" />
+            </svg>
+          </div>
+
+          <h2>
+            {texts.modes.actionMode.title}
+          </h2>
+
+          <p>
+            {texts.modes.actionMode.description}
+          </p>
+        </article>
+
+        <!-- Guidez-moi — placeholder -->
+        <article
+          class="resource-card resource-card--disabled"
+          aria-disabled="true"
+        >
+          <div
+            class="resource-card__icon"
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+            </svg>
+          </div>
+
+          <h2>
+            {texts.modes.guidedMode.title}
+          </h2>
+
+          <p>
+            {texts.modes.guidedMode.description}
+          </p>
+        </article>
+
+        <!-- Annuaire des fiches — actif -->
+        <a
+          class="resource-card resource-card--active"
+          href={explorerPaths[locale]}
+        >
+          <div
+            class="resource-card__icon"
+            aria-hidden="true"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 7V5a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v2" />
+              <path d="M3 9h18l-2 10H5L3 9Z" />
+            </svg>
+          </div>
+
+          <h2>
+            {texts.modes.directoryMode.title}
+          </h2>
+
+          <p>
+            {texts.modes.directoryMode.description}
+          </p>
+        </a>
+
+      </div>
+
+    </div>
+  </main>
+</AppLayout>
+
+<style>
+  .resources-page {
+    min-height: calc(100vh - 4rem);
+    padding:
+      clamp(3rem, 8vw, 5rem)
+      var(--lft-page-padding-mobile);
+  }
+
+  .resources-page__container {
+    width: 100%;
+    max-width: 56rem;
+    margin-inline: auto;
+  }
+
+  .resources-page__header {
+    margin-bottom: var(--lft-space-10);
+    text-align: center;
+  }
+
+  .resources-page__header h1 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    font-weight: 600;
+    line-height: 1.2;
+  }
+
+  .resources-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-4);
+  }
+
+  .resource-card {
+    display: block;
+    min-width: 0;
+    padding: var(--lft-space-6);
+    border: 2px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+    color: var(--lft-color-heading);
+    text-align: left;
+    text-decoration: none;
+  }
+
+  .resource-card__icon {
+    width: 3rem;
+    height: 3rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--lft-space-4);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-app-navbar);
+  }
+
+  .resource-card h2 {
+    margin: 0;
+    font-family: var(--lft-font-display);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .resource-card p {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.65;
+  }
+
+  .resource-card--disabled {
+    cursor: default;
+    opacity: 0.48;
+  }
+
+  .resource-card--disabled .resource-card__icon {
+    opacity: 0.65;
+  }
+
+  .resource-card--active {
+    border-color: var(--lft-color-heading);
+  }
+
+  .resource-card--active .resource-card__icon {
+    background: var(--lft-color-heading);
+    color: var(--lft-color-surface);
+  }
+
+  .resource-card--active:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  @media (min-width: 48rem) {
+    .resources-page {
+      padding-inline: var(--lft-page-padding-tablet);
+    }
+
+    .resources-grid {
+      grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .resources-page {
+      padding-inline: var(--lft-page-padding-desktop);
+    }
+  }
+</style>

@@ -1,0 +1,15 @@
+---
+import ComitePedagogiquePage from "../../components/ComitePedagogiquePage.astro";
+
+const alternatePaths = {
+  fr: "/fr/comite-pedagogique",
+  en: "/en/committee",
+  it: "/it/comitato-pedagogico",
+} as const;
+---
+
+<ComitePedagogiquePage
+  locale="en"
+  canonicalPath="/en/committee"
+  alternatePaths={alternatePaths}
+/>

@@ -1,0 +1,15 @@
+---
+import RessourcesPage from "../../components/RessourcesPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/ressources",
+  en: "/en/resources",
+  it: "/it/risorse",
+} as const;
+---
+
+<RessourcesPage
+  locale="en"
+  canonicalPath="/en/resources"
+  alternatePaths={alternatePaths}
+/>

@@ -1,0 +1,15 @@
+---
+import AProposPage from "../../components/AProposPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/a-propos",
+  en: "/en/about",
+  it: "/it/chi-siamo",
+} as const;
+---
+
+<AProposPage
+  locale="it"
+  canonicalPath="/it/chi-siamo"
+  alternatePaths={alternatePaths}
+/>

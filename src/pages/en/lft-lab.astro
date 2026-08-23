@@ -1,0 +1,15 @@
+---
+import LftLabPage from "../../components/LftLabPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/lft-lab",
+  en: "/en/lft-lab",
+  it: "/it/lft-lab",
+} as const;
+---
+
+<LftLabPage
+  locale="en"
+  canonicalPath="/en/lft-lab"
+  alternatePaths={alternatePaths}
+/>

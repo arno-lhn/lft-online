@@ -1,0 +1,15 @@
+---
+import ConditionsUtilisationPage from "../../components/ConditionsUtilisationPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/conditions-utilisation",
+  en: "/en/terms",
+  it: "/it/termini-di-utilizzo",
+} as const;
+---
+
+<ConditionsUtilisationPage
+  locale="fr"
+  canonicalPath="/fr/conditions-utilisation"
+  alternatePaths={alternatePaths}
+/>
