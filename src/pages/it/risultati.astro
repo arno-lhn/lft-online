@@ -1,0 +1,15 @@
+---
+import ResultsPage from "../../components/ResultsPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/resultats",
+  en: "/en/results",
+  it: "/it/risultati",
+} as const;
+---
+
+<ResultsPage
+  locale="it"
+  canonicalPath="/it/risultati"
+  alternatePaths={alternatePaths}
+/>

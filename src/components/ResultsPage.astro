@@ -1,0 +1,474 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+
+import {
+  getCatalogueFiches,
+  getCatalogueSousThemes,
+} from "../lib/catalogueFiches";
+
+import {
+  getResultsTexts,
+  getSousThemeLabel,
+} from "../i18n/common";
+
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const fiches = getCatalogueFiches(locale);
+const sousThemes = getCatalogueSousThemes(locale);
+const texts = getResultsTexts(locale);
+
+const PAGE_SIZE = 3;
+
+const sousThemeLabels = Object.fromEntries(
+  sousThemes.map((sousTheme) => [
+    sousTheme.id,
+    getSousThemeLabel(locale, sousTheme.id),
+  ]),
+);
+
+function getLevelLabel(
+  niveau: string,
+): string {
+  const labels = {
+    fr: {
+      debutant: "Débutant",
+      a_l_aise: "À l’aise",
+      intermediaire: "Intermédiaire",
+      avance: "Avancé",
+      avance_plus: "Avancé plus",
+      expert: "Expert",
+    },
+    en: {
+      debutant: "Beginner",
+      a_l_aise: "Comfortable",
+      intermediaire: "Intermediate",
+      avance: "Advanced",
+      avance_plus: "Advanced plus",
+      expert: "Expert",
+    },
+    it: {
+      debutant: "Principiante",
+      a_l_aise: "A proprio agio",
+      intermediaire: "Intermedio",
+      avance: "Avanzato",
+      avance_plus: "Avanzato plus",
+      expert: "Esperto",
+    },
+  } as const;
+
+  const localeLabels = labels[locale] as Record<
+    string,
+    string
+  >;
+
+  return localeLabels[niveau] ?? niveau;
+}
+
+const clientConfig = JSON.stringify({
+  sousThemeLabels,
+  pageSize: PAGE_SIZE,
+});
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={texts.title}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+  robots="noindex, follow"
+>
+  <section class="results">
+    <header class="results__header">
+      <h1>{texts.title}</h1>
+
+      <p
+        class="results__context"
+        data-results-context
+        hidden
+      ></p>
+    </header>
+
+    <div
+      class="results__grid"
+      data-results-grid
+    >
+      {
+        fiches.map((fiche) => (
+          <a
+            class="result-card"
+            href={fiche.path}
+            data-result-card
+            data-sous-theme={fiche.sousTheme}
+            hidden
+          >
+            <div class="result-card__level">
+              <span class="sr-only">
+                {texts.card.levelLabel}
+              </span>
+
+              {getLevelLabel(fiche.niveau)}
+            </div>
+
+            <h2>{fiche.titre}</h2>
+
+            <p>{fiche.description}</p>
+
+            <span class="result-card__link">
+              {texts.card.viewFiche}
+              <span aria-hidden="true">
+                →
+              </span>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+
+    <div
+      class="results__empty"
+      data-results-empty
+      hidden
+    >
+      <h2>{texts.empty.title}</h2>
+      <p>{texts.empty.message}</p>
+    </div>
+
+    <div
+      class="results__more"
+      data-results-more
+      hidden
+    >
+      <button
+        type="button"
+        data-load-more
+        data-label={texts.loadMoreResources}
+      >
+      </button>
+    </div>
+  </section>
+
+  <script
+    id="results-config"
+    type="application/json"
+    set:html={clientConfig}
+  ></script>
+
+  <script>
+    const configElement =
+      document.getElementById(
+        "results-config",
+      );
+
+    const grid = document.querySelector(
+      "[data-results-grid]",
+    );
+
+    const context = document.querySelector(
+      "[data-results-context]",
+    );
+
+    const emptyState = document.querySelector(
+      "[data-results-empty]",
+    );
+
+    const moreContainer = document.querySelector(
+      "[data-results-more]",
+    );
+
+    const button = document.querySelector(
+      "[data-load-more]",
+    );
+
+    if (
+      configElement instanceof HTMLScriptElement &&
+      grid instanceof HTMLElement &&
+      context instanceof HTMLElement &&
+      emptyState instanceof HTMLElement &&
+      moreContainer instanceof HTMLElement &&
+      button instanceof HTMLButtonElement
+    ) {
+      const config = JSON.parse(
+        configElement.textContent ?? "{}",
+      );
+
+      const pageSize =
+        Number(config.pageSize) || 3;
+
+      const sousThemeLabels =
+        config.sousThemeLabels ?? {};
+
+      const params =
+        new URLSearchParams(
+          window.location.search,
+        );
+
+      const sousTheme =
+        params.get("sousTheme")?.trim() ?? "";
+
+      const cards = Array.from(
+        grid.querySelectorAll(
+          "[data-result-card]",
+        ),
+      ).filter(
+        (
+          card,
+        ): card is HTMLElement =>
+          card instanceof HTMLElement,
+      );
+
+      const matchingCards =
+        sousTheme
+          ? cards.filter(
+              (card) =>
+                card.dataset.sousTheme ===
+                sousTheme,
+            )
+          : [];
+
+      cards.forEach((card) => {
+        card.hidden = true;
+      });
+
+      if (
+        sousTheme &&
+        sousThemeLabels[sousTheme]
+      ) {
+        context.textContent =
+          sousThemeLabels[sousTheme];
+
+        context.hidden = false;
+      }
+
+      if (matchingCards.length === 0) {
+        emptyState.hidden = false;
+        moreContainer.hidden = true;
+      } else {
+        emptyState.hidden = true;
+
+        let visibleCount = pageSize;
+
+        const updateDisplay = () => {
+          matchingCards.forEach(
+            (card, index) => {
+              card.hidden =
+                index >= visibleCount;
+            },
+          );
+
+          const remaining = Math.max(
+            matchingCards.length -
+              visibleCount,
+            0,
+          );
+
+          if (remaining === 0) {
+            moreContainer.hidden = true;
+            return;
+          }
+
+          const label =
+            button.dataset.label ?? "";
+
+          button.textContent =
+            label.replace(
+              "{{count}}",
+              String(remaining),
+            );
+
+          moreContainer.hidden = false;
+        };
+
+        updateDisplay();
+
+        button.addEventListener(
+          "click",
+          () => {
+            visibleCount += pageSize;
+            updateDisplay();
+          },
+        );
+      }
+    }
+  </script>
+</AppLayout>
+
+<style>
+  .results {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-mobile))),
+      var(--lft-app-width)
+    );
+    margin-inline: auto;
+    padding-block: var(--lft-space-8);
+  }
+
+  .results__header {
+    max-width: 48rem;
+    margin-inline: auto;
+    margin-bottom: var(--lft-space-8);
+    text-align: center;
+  }
+
+  .results__header h1 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.15;
+  }
+
+  .results__context {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    font-size: 1rem;
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .results__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-5);
+  }
+
+  .result-card[hidden] {
+    display: none;
+  }
+
+  .result-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 16rem;
+    padding: var(--lft-space-5);
+    border: 2px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .result-card:hover {
+    border-color: var(--lft-color-heading);
+  }
+
+  .result-card:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  .result-card__level {
+    align-self: flex-start;
+    margin-bottom: var(--lft-space-3);
+    padding:
+      var(--lft-space-1)
+      var(--lft-space-2);
+    border-radius: 999px;
+    background: var(--lft-color-app-navbar);
+    color: var(--lft-color-heading);
+    font-size: 0.75rem;
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .result-card h2 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-size: 1.25rem;
+    line-height: 1.35;
+  }
+
+  .result-card p {
+    margin:
+      var(--lft-space-3)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    line-height: 1.6;
+  }
+
+  .result-card__link {
+    margin-top: auto;
+    padding-top: var(--lft-space-5);
+    color: var(--lft-color-heading);
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .results__more {
+    margin-top: var(--lft-space-8);
+    text-align: center;
+  }
+
+  .results__more button {
+    min-height: var(--lft-control-min-height);
+    padding:
+      var(--lft-space-3)
+      var(--lft-space-5);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    color: var(--lft-color-heading);
+    cursor: pointer;
+    font: inherit;
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .results__more button:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  .results__empty {
+    max-width: 36rem;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  @media (min-width: 48rem) {
+    .results {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-tablet))),
+        var(--lft-app-width)
+      );
+      padding-block: var(--lft-space-10);
+    }
+
+    .results__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .results {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-desktop))),
+        var(--lft-app-width)
+      );
+    }
+  }
+</style>

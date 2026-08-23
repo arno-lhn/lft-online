@@ -1,0 +1,1392 @@
+{
+  "site": {
+    "name": "La Formation pour tous",
+    "baseline": "Accédez gratuitement à des ressources pédagogiques de qualité"
+  },
+  "navigation": {
+    "about": "À propos",
+    "committee": "Comité",
+    "pedagogicalCommittee": "Comité pédagogique",
+    "blog": "Blog",
+    "blogNewWindow": "Blog (nouvelle fenêtre)",
+    "contact": "Contact",
+    "donation": "Faire un don",
+    "donationNewWindow": "Faire un don (nouvelle fenêtre)",
+    "back": "Retour",
+    "home": "Accueil",
+    "menu": "Menu",
+    "close": "Fermer",
+    "openMenu": "Ouvrir le menu",
+    "navigationMenu": "Menu de navigation",
+    "lftLab": "LFT-Lab"
+  },
+  "appHeader": {
+    "back": "Retour",
+    "home": "Accueil",
+    "increaseText": "Augmenter la taille du texte",
+    "decreaseText": "Réduire la taille du texte",
+    "changeLanguage": "Changer de langue"
+  },
+  "backToTop": {
+    "ariaLabel": "Retour en haut de page"
+  },
+  "cookies": {
+    "banner": {
+      "ariaLabel": "Consentement aux cookies",
+      "description": "Ce site utilise des cookies de mesure d'audience (Google Analytics) uniquement avec votre consentement.",
+      "accept": "Accepter",
+      "refuse": "Refuser",
+      "changeChoice": "Vous pouvez modifier votre choix à tout moment via Gestion des cookies."
+    }
+  },
+  "language": {
+    "label": "Langue",
+    "switchTo": "Passer en {{lang}}"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Des ressources simples pour agir dans le numérique",
+      "subtitle": "Trouvez quoi faire. Faites-le étape par étape.",
+      "cta": "Accéder aux ressources gratuites",
+      "note": "Accès direct. Pas de compte requis."
+    },
+    "human": {
+      "title": "Derrière chaque difficulté numérique, il y a une personne.",
+      "subtitle": "La Formation Pour Tous existe pour rendre le numérique plus simple, plus accessible et plus humain.",
+      "profiles": [
+        "Une grand-mère qui veut rester autonome.",
+        "Un proche aidant qui cherche à accompagner un membre de sa famille.",
+        "Une personne en situation de handicap confrontée à des interfaces complexes.",
+        "Un adulte qui n'a jamais vraiment appris."
+      ]
+    },
+    "howItWorks": {
+      "title": "Comment ça fonctionne",
+      "stepsLabel": "Étapes",
+      "steps": {
+        "step1": {
+          "title": "Vous choisissez un besoin",
+          "description": "Accédez directement à une action ou laissez-vous guider."
+        },
+        "step2": {
+          "title": "Vous suivez une fiche simple",
+          "description": "Des étapes claires, sans jargon."
+        },
+        "step3": {
+          "title": "Vous faites, étape par étape",
+          "description": "Vous avancez sans vous perdre."
+        }
+      }
+    },
+    "mission": {
+      "title": "Conçu pour être utile, pensé pour être accessible.",
+      "description1": "Nous sélectionnons des ressources simples, concrètes et compréhensibles afin de permettre à chacun de gagner en autonomie numérique.",
+      "description2": "Notre démarche repose sur une conviction forte : l'accès aux usages numériques essentiels ne devrait jamais dépendre de l'âge, du handicap ou du niveau de maîtrise du numérique.",
+      "items": [
+        "Réduire l'isolement face au numérique.",
+        "Rendre les démarches numériques accessibles à tous.",
+        "Aider chacun à passer à l'action, simplement."
+      ],
+      "cta": "En savoir plus sur notre mission"
+    },
+    "committee": {
+      "label": "Le comité",
+      "title": "Un contenu validé sur le terrain",
+      "text1": "Les ressources sont sélectionnées, testées et organisées avec des acteurs de terrain.",
+      "text2": "L'objectif est de proposer des contenus utiles, compréhensibles et réellement applicables.",
+      "cta": "Découvrir le comité pédagogique",
+      "quote": "On ne peut pas former quelqu'un qui ne se sent pas en confiance."
+    },
+    "finalCta": {
+      "ariaLabel": "Citation finale",
+      "quote": "Chaque personne mérite un accès simple, clair et humain au savoir numérique — sans jargon, sans friction, sans exclusion."
+    }
+  },
+  "profiles": {
+    "title": "Vous êtes...",
+    "subtitle": "Sélectionnez votre profil pour accéder aux ressources adaptées",
+    "individual": {
+      "title": "Particulier",
+      "description": "Vous cherchez à développer vos compétences personnelles"
+    },
+    "employee": {
+      "title": "Salarié",
+      "description": "Vous souhaitez évoluer dans votre carrière professionnelle",
+      "comingSoon": "Disponible prochainement"
+    },
+    "publicServant": {
+      "title": "Agent public",
+      "description": "Vous travaillez dans la fonction publique",
+      "comingSoon": "Disponible prochainement"
+    }
+  },
+  "resources": {
+    "title": "Par quoi commencer ?",
+    "modes": {
+      "actionMode": {
+        "title": "Exemples à faire",
+        "description": "Découvrez des exemples d'actions à faire sur la plateforme"
+      },
+      "guidedMode": {
+        "title": "Guidez-moi",
+        "description": "Répondez aux questions pour trouver ce dont vous avez besoin"
+      },
+      "directoryMode": {
+        "title": "Annuaire des fiches",
+        "description": "Accédez à toutes les ressources et trouvez ce que vous cherchez"
+      }
+    }
+  },
+  "guidedJourney": {
+    "progress": "Question {{current}} sur {{total}}",
+    "back": "Retour",
+    "restart": "Recommencer",
+    "viewResults": "Voir les résultats"
+  },
+  "results": {
+    "pageTitle": "Résultats",
+    "title": "Voici les ressources les plus adaptées à votre besoin",
+    "card": {
+      "levelLabel": "Niveau :",
+      "viewFiche": "Voir la fiche"
+    },
+    "empty": {
+      "title": "Aucune ressource trouvée",
+      "message": "Essayez de modifier vos critères de recherche",
+      "cta": "Recommencer le parcours"
+    },
+    "loadMore": "Voir plus de résultats",
+    "loadMoreResources": "Voir plus de ressources ({{count}})"
+  },
+  "fiche": {
+    "level": {
+      "beginner": "Débutant",
+      "intermediate": "Intermédiaire",
+      "advanced": "Avancé"
+    },
+    "video": {
+      "watchOnYoutube": "Voir sur YouTube",
+      "loadVideo": "Cliquer pour charger la vidéo"
+    },
+    "audio": {
+      "listen": "Écouter",
+      "pause": "Pause",
+      "resume": "Reprendre",
+      "stop": "Arrêter"
+    },
+    "pdf": {
+      "download": "Sauvegarder comme fiche mémo PDF"
+    }
+  },
+  "summary": {
+    "title": "Ce qu'il faut retenir",
+    "keyPoints": "L'essentiel",
+    "prepare": "À prévoir",
+    "watchOut": "Points de vigilance",
+    "understand": "À comprendre",
+    "pdf": {
+      "download": "Sauvegarder comme fiche mémo PDF",
+      "subtitle": "Fiche de synthèse",
+      "filename": "Fiche_synthese"
+    }
+  },
+  "translationBanner": {
+    "title": "Traduction en cours",
+    "message": "Cette version est en cours de traduction. Le contenu affiché est temporairement en français.",
+    "showFrench": "Afficher en français",
+    "hideFrench": "Masquer le français"
+  },
+  "accessibility": {
+    "skipToContent": "Aller au contenu principal",
+    "mainMenu": "Menu principal",
+    "navigation": "Navigation",
+    "fontSize": {
+      "increase": "Augmenter la taille du texte",
+      "decrease": "Diminuer la taille du texte",
+      "reset": "Réinitialiser la taille du texte"
+    },
+    "readingAid": {
+      "enable": "Activer l'aide à la lecture",
+      "disable": "Désactiver l'aide à la lecture"
+    }
+  },
+  "errors": {
+    "generic": "Une erreur est survenue",
+    "loading": "Chargement en cours...",
+    "notFound": "Page introuvable",
+    "notFoundDescription": "La page demandée n’existe pas ou n’est plus disponible.",
+    "backToHome": "Retour à l’accueil",
+    "tryAgain": "Réessayer"
+  },
+  "footer": {
+    "navigation": {
+      "blog": "Blog",
+      "blogNewWindow": "Blog (nouvelle fenêtre)",
+      "pressKit": "Kit presse",
+      "pressKitDownload": "Télécharger le kit presse (archive ZIP)"
+    },
+    "legal": {
+      "accessibility": "Accessibilité",
+      "terms": "Conditions d'utilisation",
+      "cookies": "Gestion des cookies",
+      "legalNotice": "Mentions légales",
+      "privacy": "Politique de confidentialité"
+    },
+    "social": {
+      "label": "Réseaux sociaux",
+      "followUs": "Suivez nous",
+      "newWindow": "{{name}} (nouvelle fenêtre)"
+    },
+    "copyright": {
+      "allRightsReserved": "Tous droits réservés"
+    }
+  },
+  "about": {
+    "pageTitle": "À propos",
+    "hero": {
+      "title": "Le savoir est devenu un luxe.",
+      "subtitle": "La formation ne doit pas être un privilège, mais un droit accessible, clair et humain."
+    },
+    "constat": {
+      "label": "Le constat",
+      "lead": "L'histoire de La Formation pour tous commence en 2024.",
+      "p1": "À l'origine, il ne s'agissait pas d'une plateforme. Il s'agissait d'interventions terrain.",
+      "p2": "Ces interventions portaient initialement sur la prévention des cybermenaces et des risques numériques. Très rapidement, un constat s'est imposé :"
+    },
+    "statements": {
+      "problemeNumerique": "Le problème ne se limite pas à la cybersécurité.<br />C'est l'usage du numérique au quotidien.",
+      "plateformeBarriere": "Même une plateforme e-learning devient une barrière si elle impose trop d'étapes."
+    },
+    "fullWidthImage": {
+      "alt": "Intervention terrain auprès de publics en situation de handicap"
+    },
+    "terrain": {
+      "label": "Le terrain",
+      "lead": "Les premières actions ont été menées auprès de publics en situation de handicap.",
+      "p1": "En partenariat avec Handicap Services Alister, ces interventions portaient initialement sur la prévention des cybermenaces et des escroqueries liées aux réseaux sociaux.",
+      "p2": "Les interventions sont alors devenues plus régulières, plus structurées, plus détaillées.",
+      "quote": "On ne peut pas former quelqu'un qui ne se sent pas en confiance."
+    },
+    "genese": {
+      "2024": {
+        "year": "2024",
+        "title": "Le terrain comme point de départ",
+        "lead": "Interventions directes auprès des publics, notamment en situation de vulnérabilité numérique.",
+        "items": [
+          "Prévention des risques liés aux réseaux sociaux",
+          "Sensibilisation aux escroqueries en ligne",
+          "Identification de menaces ciblées (notamment auprès de publics en situation de handicap)"
+        ]
+      },
+      "2025": {
+        "year": "2025",
+        "title": "Structuration des premiers parcours",
+        "lead": "Mise en place d'un cycle d'ateliers concrets, construits à partir des besoins observés sur le terrain.",
+        "ateliers": [
+          {
+            "title": "Numérique et accès aux droits",
+            "desc": "Accompagnement à l'utilisation des plateformes administratives : Ameli, mutuelles, impôts, DMP…"
+          },
+          {
+            "title": "Sécurité en ligne",
+            "desc": "Détection des cyber-arnaques : phishing, faux mails, SMS frauduleux, appels malveillants."
+          },
+          {
+            "title": "Outils numériques d'assistance",
+            "desc": "Découverte d'outils facilitant l'autonomie : commandes vocales, lecteurs d'écran, assistants numériques."
+          }
+        ]
+      },
+      "2026": {
+        "year": "2026",
+        "title": "Passage à l'échelle",
+        "leadHtml": "Création de <1>La Formation pour tous</1>, un agrégateur et curateur pédagogique gratuit.",
+        "items": [
+          "Centraliser les ressources utiles",
+          "Simplifier l'accès à l'information",
+          "Rendre les parcours réellement utilisables"
+        ]
+      },
+      "label": "Chronologie",
+      "title": "La genèse"
+    },
+    "methode": {
+      "label": "Notre approche",
+      "title": "La méthode",
+      "steps": [
+        {
+          "title": "Intervenir sur le terrain",
+          "desc": "Aller à la rencontre des publics, dans leur environnement réel."
+        },
+        {
+          "title": "Observer les difficultés réelles",
+          "desc": "Identifier ce qui bloque vraiment, au-delà des suppositions."
+        },
+        {
+          "title": "Recueillir les retours",
+          "desc": "Écouter les utilisateurs, les aidants, les encadrants."
+        },
+        {
+          "title": "Améliorer la solution",
+          "desc": "Corriger, simplifier, réorganiser en continu."
+        },
+        {
+          "title": "Tester à nouveau",
+          "desc": "Vérifier que chaque changement produit un vrai progrès."
+        }
+      ]
+    },
+    "solution": {
+      "title": "La solution",
+      "pillars": [
+        "Supprimer les barrières techniques",
+        "Réduire le temps de recherche",
+        "Structurer les contenus",
+        "Orienter vers l'essentiel"
+      ]
+    },
+    "approche": {
+      "label": "Philosophie",
+      "title": "Une approche centrée sur l'utilisateur",
+      "lead": "Le projet repose sur une conviction forte : pour être pertinent, un outil pédagogique doit être confronté au terrain.",
+      "intro": "Les publics en situation de handicap, leurs aidants et les professionnels encadrants ont constitué le premier laboratoire réel du projet. Leurs retours ont façonné :",
+      "impacts": [
+        "La simplicité des parcours",
+        "La clarté des explications",
+        "L'absence de jargon",
+        "La suppression des frictions inutiles",
+        "L'organisation des contenus"
+      ]
+    },
+    "partenaire": {
+      "logoAlt": "Une co-construction La Formation pour tous et Handicap Services Alister",
+      "p1": "Premier partenaire officiel de La Formation pour tous.",
+      "p2": "Les premières expérimentations, les ateliers et les retours terrain ont permis de structurer le modèle actuel.",
+      "p3": "Ce partenariat constitue le socle historique et opérationnel du projet."
+    },
+    "manifesto": {
+      "title": "Nous croyons qu'apprendre ne devrait jamais être un parcours du combattant.",
+      "subtitle": "Chaque personne mérite un accès simple, clair et humain au savoir numérique — sans jargon, sans friction, sans exclusion."
+    },
+    "aujourdhui": {
+      "label": "État des lieux",
+      "title": "Aujourd'hui",
+      "items": [
+        "Un accès libre aux contenus",
+        "Une structuration pédagogique de ressources gratuites",
+        "Une approche orientée usage concret",
+        "Une volonté constante de simplification"
+      ],
+      "outro": "Le projet continue d'évoluer avec la même logique qu'à ses débuts : tester, observer, corriger, améliorer."
+    },
+    "futur": {
+      "title": "Les évolutions à partir du deuxième semestre 2026",
+      "blocks": [
+        {
+          "title": "TPE / PME",
+          "description": "Permettre la montée en compétences des salariés, sans bloquer la production :",
+          "items": [
+            "E-learning vidéo accessible 24/7",
+            "Formations organisées par grandes thématiques (RH, soft skills, langues, marketing digital, bureautique…)",
+            "Parcours flexibles, adaptables au rythme de l'activité"
+          ]
+        },
+        {
+          "title": "Profils utilisateurs",
+          "description": "Ressources adaptées à des publics concrets :",
+          "items": [
+            "Demandeurs d'emploi",
+            "Salariés",
+            "Étudiants",
+            "Agents publics et fonctionnaires"
+          ]
+        },
+        {
+          "title": "Interventions thématiques",
+          "description": "Formats courts (demi-journée), centrés sur des enjeux actuels :",
+          "items": [
+            "L'intelligence artificielle pour tous",
+            "Sensibilisation à la déconnexion numérique",
+            "Se protéger à l'ère du numérique"
+          ]
+        }
+      ]
+    },
+    "equipe": {
+      "label": "Qui sommes-nous",
+      "title": "L'équipe",
+      "members": [
+        {
+          "name": "Arnaud",
+          "title": "Fondateur — La Formation Pour Tous",
+          "photoAlt": "Arnaud",
+          "bio": "Issu de plus de 15 ans dans l'informatique (développement, gestion de projets, qualité), avec une culture numérique construite depuis plus de 20 ans. Son travail consiste à transformer cette expertise en dispositifs pédagogiques concrets, centrés sur les usages réels.",
+          "conviction": "La fracture numérique n'est pas un problème technique : c'est un problème d'appropriation."
+        },
+        {
+          "name": "Alexandre",
+          "title": "Co-fondateur — La Formation Pour Tous",
+          "photoAlt": "Alexandre",
+          "bio": "Auditeur Qualiopi, avec plus de 20 ans d'expérience en vente, management et formation professionnelle. Son parcours terrain et ses missions d'audit lui permettent d'identifier en profondeur les écarts entre les outils numériques et leur utilisation réelle.",
+          "conviction": "Les difficultés d'usage dépassent largement les publics initialement ciblés."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Échangeons",
+      "email": "info@formation-pour-tous.fr",
+      "pressKit": "Télécharger le dossier de presse"
+    }
+  },
+  "comite": {
+    "pageTitle": "Comité pédagogique",
+    "hero": {
+      "title": "La Formation pour tous ne se contente pas d'agréger des contenus.",
+      "subtitle": "Elle organise leur sélection, leur validation et leur évolution dans le temps."
+    },
+    "intro": {
+      "quote": "Proposer les contenus justes, au bon moment, pour les bons usages - grâce à :",
+      "lead": "Des acteurs engagés du terrain, impliqués dans la sélection et l'évolution des contenus."
+    },
+    "cadre": {
+      "label": "Le cadre",
+      "title": "Le comité pédagogique est le cadre de cette exigence",
+      "p1": "Le comité pédagogique de la Formation pour tous structure la manière dont les contenus sont sélectionnés, évalués et organisés dans le temps.",
+      "p2": "Il ne s'agit pas d'un organe symbolique, mais d'un mécanisme concret permettant d'éviter une dérive vers l'accumulation de contenus.",
+      "p3": "Chaque ressource proposée sur la plateforme s'inscrit dans une logique simple :",
+      "items": [
+        "être utile",
+        "être compréhensible",
+        "être adaptée à un usage réel"
+      ],
+      "p4": "Le comité pédagogique permet de maintenir cette exigence en confrontant les choix à des regards extérieurs, issus du terrain, de l'expertise métier et des usages concrets."
+    },
+    "statement": {
+      "line1": "Ce n'est pas la quantité qui crée l'accès à la formation.",
+      "line2": "C'est la pertinence."
+    },
+    "pourquoi": {
+      "label": "Pourquoi",
+      "title": "Refuser l'abondance inutile",
+      "p1": "L'accès aux contenus n'est plus un problème.",
+      "p2": "Le problème est devenu :",
+      "items": [
+        "de trouver les bons contenus",
+        "de les comprendre",
+        "de les utiliser concrètement"
+      ],
+      "p3": "Le comité pédagogique existe pour garantir cette ligne de conduite dans la durée."
+    },
+    "actions": {
+      "label": "En pratique",
+      "title": "Un rôle clair : filtrer, qualifier, orienter",
+      "lead": "Le comité pédagogique intervient à plusieurs niveaux dans la construction de la plateforme :",
+      "items": [
+        {
+          "title": "Filtrer",
+          "desc": "Identifier les contenus réellement utiles et écarter ceux qui ne le sont pas"
+        },
+        {
+          "title": "Qualifier",
+          "desc": "Évaluer la pertinence, la clarté et l'adéquation aux publics"
+        },
+        {
+          "title": "Orienter",
+          "desc": "Participer aux choix pédagogiques structurants et à l'évolution des parcours"
+        },
+        {
+          "title": "Ancrer dans le réel",
+          "desc": "Apporter des retours issus du terrain et des usages concrets"
+        }
+      ]
+    },
+    "regards": {
+      "label": "Gouvernance",
+      "title": "Croiser les expertises pour mieux décider",
+      "p1": "Le comité pédagogique repose sur une diversité volontaire de profils.",
+      "p2": "Cette pluralité permet d'éviter une lecture unique des contenus et de confronter les choix à différentes réalités :",
+      "items": [
+        "Terrain associatif",
+        "Expertise métier",
+        "Innovation pédagogique",
+        "Usages réels",
+        "Compréhension des publics"
+      ],
+      "p3": "Chaque membre apporte un regard complémentaire, permettant de construire une curation plus pertinente et plus responsable."
+    },
+    "membres": {
+      "title": "Membres du comité pédagogique",
+      "lead": "Le comité pédagogique réunit des structures et acteurs engagés dans la qualité et l'accessibilité des contenus proposés.",
+      "items": [
+        {
+          "alt": "Association Plus Jamais Ça – Stop au Harcèlement",
+          "baseline": "Accompagner les adultes et jeunes publics en leur fournissant des outils pour prévenir, détecter et mieux comprendre les situations de harcèlement."
+        },
+        {
+          "alt": "Accélérateur M – Plug-in and Scale-up",
+          "baseline": "Accélérer la Métamorphose entrepreneuriale des territoires pour une société plus inclusive, responsable, innovante, créative et solidaire."
+        },
+        {
+          "alt": "GEM Évasion – Groupe d'Entraide Mutuelle",
+          "baseline": "Groupe d'Entraide Mutuelle favorisant le lien social, l'autonomie et le bien-être de ses adhérents à travers des activités collectives."
+        }
+      ]
+    },
+    "transparence": {
+      "label": "Transparence",
+      "title": "Un cadre transparent",
+      "p1": "Le fonctionnement du comité pédagogique est défini par des documents publics.",
+      "p2": "Ils permettent de comprendre :",
+      "items": [
+        "son rôle",
+        "son fonctionnement",
+        "ses modalités de décision"
+      ],
+      "pdfHint": "PDF — Télécharger",
+      "documents": [
+        {
+          "label": "Charte du comité pédagogique"
+        },
+        {
+          "label": "Convention de collaboration pédagogique"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "lead": "Pour toute demande d'information :"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "hero": {
+      "title": "Contactez-nous",
+      "subtitle": "Plusieurs façons de nous rejoindre et de contribuer au projet"
+    },
+    "cards": {
+      "contribute": {
+        "title": "Contribuez au projet",
+        "description": "Suggérez du contenu de formation et aidez-nous à enrichir notre base de ressources gratuites.",
+        "cta": "Proposer du contenu"
+      },
+      "community": {
+        "title": "Suivez-nous",
+        "description": "Restons connectés ensemble et suivez l'actualité du projet.",
+        "cta": "Rejoindre la communauté"
+      },
+      "project": {
+        "title": "Parlons de votre projet",
+        "description": "Vous avez un projet de formation professionnelle ? Échangeons ensemble.",
+        "cta": "Nous contacter"
+      }
+    }
+  },
+  "termsPage": {
+    "pageTitle": "Conditions d'utilisation",
+    "title": "Conditions d'utilisation des contenus",
+    "sections": {
+      "general": {
+        "title": "1. Cadre général",
+        "p1": "Les contenus proposés sur la plateforme La Formation pour tous sont accessibles librement, dans une logique d'accès élargi à la formation.",
+        "p2": "Cette accessibilité ne signifie pas une absence de cadre d'utilisation."
+      },
+      "ownContent": {
+        "title": "2. Contenus produits par La Formation pour tous",
+        "p1": "Les contenus pédagogiques produits par La Formation pour tous (fiches, synthèses, supports) peuvent être :",
+        "allowedItems": [
+          "consultés librement",
+          "utilisés à des fins personnelles ou pédagogiques"
+        ],
+        "p2": "Sous réserve de :",
+        "conditions": [
+          "mentionner explicitement la source",
+          "ne pas en faire une utilisation commerciale",
+          "ne pas les modifier de manière à en altérer le sens"
+        ],
+        "p3": "Toute reproduction ou diffusion doit conserver une mention visible de l'origine."
+      },
+      "thirdParty": {
+        "title": "3. Contenus tiers",
+        "p1": "Les contenus proposés via la plateforme (notamment les vidéos) restent la propriété exclusive de leurs auteurs respectifs.",
+        "p2": "La Formation pour tous agit uniquement comme :",
+        "items": [
+          "agrégateur",
+          "curateur de contenus"
+        ],
+        "p3": "Aucun droit de propriété n'est revendiqué sur ces contenus."
+      },
+      "publicDocuments": {
+        "title": "4. Documents publics",
+        "p1": "Les documents structurants (charte du comité pédagogique, convention de collaboration) sont rendus publics dans une logique de transparence.",
+        "p2": "Ils peuvent être consultés et partagés à des fins d'information.",
+        "p3": "Toute reproduction ou utilisation :",
+        "forbiddenItems": [
+          "à des fins commerciales",
+          "sans mention explicite de la source"
+        ],
+        "p4": "est interdite sans autorisation préalable."
+      },
+      "principle": {
+        "title": "5. Principe d'utilisation",
+        "p1": "La plateforme repose sur une logique d'accès libre, responsable et non marchand.",
+        "p2": "Toute utilisation des contenus doit s'inscrire dans cet esprit."
+      }
+    }
+  },
+  "legalNoticePage": {
+    "pageTitle": "Mentions légales",
+    "title": "Mentions légales — La Formation pour tous",
+    "sections": {
+      "publisher": {
+        "title": "1. Éditeur du site",
+        "p1": "Le site « La Formation pour tous » est édité par :",
+        "organization": {
+          "name": "La Formation pour tous",
+          "legalForm": "Association loi 1901",
+          "addressLine1": "30 BOULEVARD DE SEBASTOPOL",
+          "addressLine2": "75004 PARIS",
+          "country": "France"
+        },
+        "legalRepresentative": "Représentant légal : Alexandre BASTIDE",
+        "contact": "Contact : alexandre.bastide@formation-pour-tous.fr",
+        "rna": "Numéro RNA : W751279541",
+        "siren": "Numéro SIREN : 988610895"
+      },
+      "publicationDirector": {
+        "title": "2. Directeur de la publication",
+        "p1": "Le directeur de la publication est Alexandre BASTIDE, représentant légal de l'association La Formation Pour Tous."
+      },
+      "hosting": {
+        "title": "3. Hébergement",
+        "provider": {
+          "name": "LWS – Ligne Web Services",
+          "company": "SAS au capital de 500 000 € — RCS Paris B 851 993 683 00024",
+          "address": "Adresse : 10 rue de Penthièvre, 75008 Paris, France",
+          "websiteLabel": "Site web :"
+        }
+      },
+      "purpose": {
+        "title": "4. Objet du site",
+        "p1": "Le site a pour objet :",
+        "items": [
+          "la mise à disposition d'un agrégateur de ressources pédagogiques gratuites ;",
+          "la sélection, le tri et l'organisation de contenus numériques accessibles publiquement ;",
+          "l'accompagnement pédagogique des utilisateurs dans leurs démarches numériques."
+        ],
+        "p2": "L'accès aux contenus est libre. Aucun compte utilisateur, identifiant ou mot de passe n'est requis."
+      },
+      "externalContent": {
+        "title": "5. Agrégation de contenus externes",
+        "p1": "La plateforme agit en qualité d'agrégateur et de curateur de contenus publics.",
+        "p2": "Les vidéos intégrées (notamment via YouTube) et les ressources externes :",
+        "items": [
+          "restent la propriété exclusive de leurs auteurs ;",
+          "ne sont ni modifiées ni réappropriées ;",
+          "sont intégrées via les outils officiels de diffusion ;",
+          "conservent l'identité et la visibilité de leurs créateurs."
+        ],
+        "p3": "La Formation Pour Tous ne revendique aucun droit de propriété sur ces contenus."
+      },
+      "liability": {
+        "title": "6. Responsabilité",
+        "p1": "Les contenus proposés ont une vocation pédagogique et informative.",
+        "p2": "Ils ne constituent ni :",
+        "notItems": [
+          "un conseil juridique,",
+          "un conseil fiscal,",
+          "un conseil administratif personnalisé."
+        ],
+        "p3": "L'utilisateur reste responsable de ses démarches.",
+        "p4": "La responsabilité de l'association ne saurait être engagée en cas :",
+        "cases": [
+          "d'erreur liée à une évolution réglementaire,",
+          "de mauvaise interprétation des informations,",
+          "de modification du contenu des ressources externes."
+        ]
+      },
+      "personalData": {
+        "title": "7. Collecte de données personnelles",
+        "p1": "Le site ne propose aucun espace membre.",
+        "p2": "Certaines données peuvent être collectées via des formulaires externes fournis par le service Tally.so, notamment :",
+        "formItems": [
+          "formulaire de contact,",
+          "inscription à la newsletter,",
+          "demandes spécifiques."
+        ],
+        "p3": "Les données collectées peuvent inclure :",
+        "dataItems": [
+          "nom,",
+          "prénom,",
+          "adresse email,",
+          "contenu du message."
+        ],
+        "p4": "Ces données sont collectées uniquement dans le cadre du traitement des demandes ou de l'envoi d'informations liées au projet.",
+        "p5": "Les formulaires sont hébergés par un prestataire externe. L'utilisateur est invité à consulter également la politique de confidentialité de ce prestataire."
+      },
+      "cookies": {
+        "title": "8. Cookies et mesure d'audience",
+        "p1": "Le site utilise Google Analytics afin de mesurer l'audience et améliorer l'expérience utilisateur.",
+        "p2": "Ces outils peuvent déposer des cookies soumis au consentement préalable de l'utilisateur.",
+        "p3": "Un bandeau d'information permet à l'utilisateur :",
+        "items": [
+          "d'accepter,",
+          "de refuser,",
+          "ou de paramétrer les cookies."
+        ]
+      },
+      "law": {
+        "title": "9. Droit applicable",
+        "p1": "Les présentes mentions légales sont soumises au droit français.",
+        "p2": "Tout litige sera soumis aux juridictions compétentes françaises."
+      }
+    }
+  },
+  "privacyPolicyPage": {
+    "pageTitle": "Politique de confidentialité",
+    "title": "Politique de confidentialité",
+    "updatedAt": "La Formation Pour Tous — Dernière mise à jour : 16/02/2026",
+    "sections": {
+      "controller": {
+        "title": "1. Responsable du traitement",
+        "organization": {
+          "name": "La Formation Pour Tous",
+          "legalForm": "Association loi 1901",
+          "addressLine1": "30 BOULEVARD DE SEBASTOPOL",
+          "addressLine2": "75004 PARIS",
+          "country": "France"
+        },
+        "rna": "Numéro RNA : W751279541",
+        "siren": "Numéro SIREN : 988610895",
+        "legalRepresentative": "Représentant légal : Alexandre BASTIDE",
+        "contact": "Contact : alexandre.bastide@formation-pour-tous.fr",
+        "rgpdContact": "Contact RGPD : rgpd@formation-pour-tous.fr",
+        "note": "Toute demande relative à la protection des données personnelles doit être adressée à cette adresse."
+      },
+      "collectedData": {
+        "title": "2. Données collectées",
+        "navigation": {
+          "title": "2.1 Navigation sur le site",
+          "p1": "Lors de la navigation sur le site, certaines données techniques peuvent être collectées via Google Analytics :",
+          "items": [
+            "adresse IP anonymisée",
+            "type d'appareil",
+            "type de navigateur",
+            "pages consultées",
+            "durée de consultation",
+            "données statistiques de fréquentation"
+          ],
+          "p2": "Ces données sont utilisées exclusivement à des fins de mesure d'audience et d'amélioration du site.",
+          "p3": "Aucune donnée nominative n'est collectée lors de la simple consultation du site."
+        },
+        "forms": {
+          "title": "2.2 Formulaires de contact et newsletter",
+          "p1": "Les formulaires présents sur le site sont hébergés par un prestataire externe : Tally.so.",
+          "p2": "Selon le formulaire utilisé, les données suivantes peuvent être collectées :",
+          "items": [
+            "nom",
+            "prénom",
+            "adresse email",
+            "message ou demande spécifique"
+          ],
+          "p3": "Ces données sont transmises volontairement par l'utilisateur."
+        }
+      },
+      "purposes": {
+        "title": "3. Finalités du traitement",
+        "p1": "Les données collectées via les formulaires ont pour finalités :",
+        "formItems": [
+          "répondre aux demandes envoyées via le formulaire de contact",
+          "traiter les demandes spécifiques",
+          "envoyer des informations relatives au projet pour les personnes inscrites à la newsletter"
+        ],
+        "p2": "Les données statistiques issues de Google Analytics servent uniquement à :",
+        "analyticsItems": [
+          "analyser la fréquentation du site",
+          "améliorer l'ergonomie et les contenus",
+          "mesurer l'évolution du trafic"
+        ]
+      },
+      "legalBasis": {
+        "title": "4. Base légale du traitement",
+        "p1": "Les traitements sont fondés sur :",
+        "items": [
+          "le consentement de l'utilisateur (formulaires, newsletter, cookies analytiques)",
+          "l'intérêt légitime de l'association pour l'amélioration de ses services (analyse statistique anonyme)"
+        ]
+      },
+      "recipients": {
+        "title": "5. Destinataires des données",
+        "p1": "Les données collectées sont accessibles uniquement :",
+        "items": [
+          "au responsable du traitement",
+          "aux personnes habilitées au sein de l'association"
+        ],
+        "p2": "Les données peuvent être traitées techniquement par :",
+        "providers": [
+          "Tally.so (hébergement des formulaires)",
+          "Google (Google Analytics)"
+        ],
+        "p3": "Ces prestataires peuvent être situés en dehors de l'Union européenne. Ils mettent en œuvre des mécanismes contractuels conformes à la réglementation applicable."
+      },
+      "retention": {
+        "title": "6. Durée de conservation",
+        "items": [
+          "Données issues des formulaires : conservées pendant une durée maximale de 3 ans après le dernier contact.",
+          "Données liées à la newsletter : conservées jusqu'à désinscription.",
+          "Données statistiques anonymisées : conservées selon les paramètres de Google Analytics."
+        ]
+      },
+      "userRights": {
+        "title": "7. Droits des utilisateurs",
+        "p1": "Conformément au Règlement Général sur la Protection des Données (RGPD), l'utilisateur dispose :",
+        "items": [
+          "d'un droit d'accès",
+          "d'un droit de rectification",
+          "d'un droit d'effacement",
+          "d'un droit d'opposition",
+          "d'un droit à la limitation du traitement",
+          "d'un droit à la portabilité des données"
+        ],
+        "contact": "Pour exercer ces droits, l'utilisateur peut contacter :",
+        "email": "rgpd@formation-pour-tous.fr",
+        "responseDelay": "Une réponse sera apportée dans un délai maximal d'un mois.",
+        "cnil": "En cas de difficulté, l'utilisateur peut saisir la CNIL (Commission Nationale de l'Informatique et des Libertés)."
+      },
+      "cookies": {
+        "title": "8. Cookies",
+        "p1": "Le site utilise :",
+        "items": [
+          "des cookies techniques nécessaires au fonctionnement du site",
+          "des cookies analytiques via Google Analytics"
+        ],
+        "p2": "Les cookies analytiques ne sont déposés qu'après consentement de l'utilisateur via le bandeau prévu à cet effet.",
+        "p3": "L'utilisateur peut accepter, refuser ou retirer son consentement à tout moment."
+      },
+      "noAccount": {
+        "title": "9. Absence de compte utilisateur",
+        "p1": "Le site ne propose :",
+        "items": [
+          "aucun espace membre",
+          "aucun identifiant",
+          "aucun mot de passe",
+          "aucune création de compte"
+        ],
+        "p2": "L'accès aux contenus pédagogiques est libre et gratuit."
+      },
+      "externalContent": {
+        "title": "10. Agrégation de contenus externes",
+        "p1": "La plateforme intègre des contenus publics (notamment vidéos YouTube) via les outils officiels de diffusion.",
+        "p2": "Ces contenus :",
+        "items": [
+          "restent la propriété de leurs auteurs",
+          "ne sont pas modifiés",
+          "conservent l'identité de leurs créateurs"
+        ],
+        "p3": "La plateforme agit uniquement comme agrégateur et curateur pédagogique."
+      },
+      "security": {
+        "title": "11. Sécurité",
+        "p1": "L'association met en œuvre des mesures techniques et organisationnelles raisonnables afin de protéger les données personnelles contre :",
+        "items": [
+          "l'accès non autorisé",
+          "la divulgation",
+          "la perte",
+          "l'altération"
+        ]
+      }
+    }
+  },
+  "accessibilityPage": {
+    "pageTitle": "Accessibilité",
+    "title": "Accessibilité",
+    "sections": {
+      "commitment": {
+        "title": "Engagement",
+        "p1": "La plateforme « La Formation pour tous » s'engage à rendre ses contenus accessibles au plus grand nombre, notamment aux personnes en situation de handicap ou en difficulté avec le numérique.",
+        "p2": "La démarche d'accessibilité repose sur une double approche :",
+        "items": [
+          "une conformité aux standards d'accessibilité numérique (WCAG 2.1 / 2.2 niveau AA et RGAA 4.1.2),",
+          "une conception centrée sur les usages réels, en collaboration avec des utilisateurs concernés."
+        ]
+      },
+      "conformity": {
+        "title": "État de conformité",
+        "p1": "Le site est partiellement conforme au RGAA 4.1.2.",
+        "p2": "Cette conformité partielle repose sur une auto-évaluation interne. Les principaux correctifs d'accessibilité identifiés ont été appliqués, mais certains points restent en cours d'amélioration et aucun audit RGAA formel indépendant n'a encore été réalisé."
+      },
+      "metadata": {
+        "title": "Établissement de la déclaration",
+        "createdAt": "Déclaration établie le : 15 juin 2026.",
+        "updatedAt": "Dernière mise à jour : 15 juin 2026.",
+        "auditType": "Cette déclaration repose sur une auto-évaluation interne et sur l'analyse du code actuellement implémenté."
+      },
+      "method": {
+        "title": "Démarche et méthodologie",
+        "p1": "Une auto-évaluation interne a été réalisée sur le parcours principal d'accès aux ressources pédagogiques (de la page d'accueil jusqu'aux fiches détaillées), en s'appuyant sur :",
+        "items": [
+          "les référentiels WCAG 2.1 et 2.2 (niveau AA),",
+          "le RGAA 4.1.2,",
+          "la reconstruction de l'arbre d'accessibilité (rôles, noms accessibles, états),",
+          "des vérifications manuelles et analyses internes avec simulations de lecture par technologies d'assistance."
+        ],
+        "p2": "Les correctifs prioritaires P0 et P1 ont été appliqués afin d'améliorer la navigation, la compréhension et la compatibilité avec les technologies d'assistance."
+      },
+      "userCentered": {
+        "title": "Conception centrée utilisateur",
+        "p1": "La plateforme a été co-construite avec des utilisateurs en situation de handicap et de fragilité numérique.",
+        "p2": "Des personnes présentant :",
+        "items": [
+          "des déficiences visuelles (y compris fortes),",
+          "des limitations motrices,",
+          "des troubles cognitifs ou neurologiques,",
+          "ou une faible maîtrise des outils numériques,"
+        ],
+        "p3": "ont contribué, par leurs retours d'usage, à orienter les choix d'interface, de lisibilité, de navigation et de simplification.",
+        "p4": "Ces retours ont permis de concevoir une interface :",
+        "interfaceItems": [
+          "lisible,",
+          "non agressive visuellement,",
+          "structurée et espacée,",
+          "compréhensible sans expertise technique."
+        ],
+        "p5": "Des tests complémentaires avec technologies d'assistance (lecteurs d'écran notamment) s'inscrivent dans une démarche d'amélioration continue."
+      },
+      "assistiveTech": {
+        "title": "Accessibilité technique et outils d'assistance",
+        "p1": "La plateforme est conçue pour être compatible avec les technologies d'assistance externes, notamment :",
+        "compatibilityItems": [
+          "lecteurs d'écran (NVDA, VoiceOver, JAWS),",
+          "navigation au clavier (sans souris),",
+          "paramètres système (zoom, contrastes, réduction des animations)."
+        ],
+        "p2": "Mesures concrètes mises en place :",
+        "measures": [
+          "structure sémantique HTML (header, main, nav, footer),",
+          "lien d'évitement « Aller au contenu » centralisé et disponible au chargement initial de page ; après une navigation interne, le focus peut dépendre du comportement du navigateur.",
+          "focus clavier visible sur l'ensemble des éléments interactifs,",
+          "rôles et attributs ARIA appropriés (boutons icônes nommés, barre de progression du parcours guidé annoncée, sélecteurs exclusifs exposés comme groupes radio lorsque pertinent),",
+          "annonces dynamiques (aria-live) pour signaler le segment audio en cours de lecture,",
+          "plusieurs liens externes signalent l'ouverture dans une nouvelle fenêtre ; certains liens restent à harmoniser.",
+          "cibles tactiles dimensionnées pour un usage tactile confortable (WCAG 2.2),",
+          "respect du paramètre système « réduire les animations » (prefers-reduced-motion),",
+          "contrastes étudiés selon WCAG AA, avec une couleur d'accent conforme sur fond clair dans l'interface actuelle."
+        ]
+      },
+      "internalTools": {
+        "title": "Outils internes d'aide à l'usage",
+        "p1": "En complément de cette compatibilité technique, la plateforme intègre des outils d'accessibilité internes, conçus pour réduire la charge cognitive et faciliter l'usage :",
+        "items": [
+          "contrôle de la taille du texte (A+ / A−), appliqué au contenu sans déformer le menu de navigation,",
+          "lecture audio contextuelle des contenus pédagogiques (questions du parcours, explications de fiches),",
+          "structuration des informations par étapes et blocs synthétiques,",
+          "accès simplifié aux contenus essentiels,",
+          "page de déclaration d'accessibilité accessible depuis le pied de page de chaque écran."
+        ],
+        "p2": "Ces outils n'entrent pas en conflit avec les technologies d'assistance externes et permettent à chaque utilisateur de choisir le mode d'interaction le plus adapté à sa situation."
+      },
+      "video": {
+        "title": "Contenus vidéo",
+        "p1": "Les vidéos proposées sont sélectionnées avec une attention particulière portée à leur accessibilité :",
+        "items": [
+          "sous-titres recherchés ou vérifiés autant que possible sur les vidéos sélectionnées,",
+          "activation automatique des sous-titres lorsque cela est possible,",
+          "indication explicite lorsque la disponibilité dépend de la plateforme vidéo."
+        ],
+        "p2": "Ces contenus étant hébergés sur des plateformes tierces (notamment YouTube), la qualité et le comportement exact des sous-titres peuvent dépendre de ces services."
+      },
+      "limitations": {
+        "title": "Limitations connues",
+        "p1": "Malgré les efforts engagés, certaines limites subsistent :",
+        "items": [
+          "certains liens externes ouvrant une nouvelle fenêtre ne l'annoncent pas encore systématiquement,",
+          "après une navigation interne sans rechargement complet, le focus clavier ne revient pas automatiquement sur le lien d'évitement,",
+          "les sous-titres et le comportement exact des vidéos dépendent de plateformes tierces comme YouTube,",
+          "aucun audit RGAA formel indépendant n'a encore été réalisé."
+        ]
+      },
+      "continuousImprovement": {
+        "title": "Amélioration continue",
+        "p1": "L'accessibilité fait l'objet d'une démarche d'amélioration continue.",
+        "p2": "Les retours des utilisateurs, notamment ceux en situation de handicap ou de fragilité numérique, sont intégrés régulièrement afin d'adapter et d'améliorer la plateforme."
+      },
+      "contact": {
+        "title": "Contact",
+        "p1BeforeEmail": "Si vous rencontrez une difficulté d'accès à un contenu ou à une fonctionnalité, vous pouvez nous contacter à",
+        "email": "info@formation-pour-tous.fr",
+        "p1AfterEmail": "afin que nous puissions vous proposer une alternative ou une solution adaptée."
+      },
+      "recourse": {
+        "title": "Voies de recours",
+        "p1": "Si vous signalez un défaut d'accessibilité et que vous n'obtenez pas de réponse satisfaisante, vous pouvez saisir le Défenseur des droits.",
+        "items": [
+          "contacter le Défenseur des droits via https://www.defenseurdesdroits.fr/nous-contacter",
+          "contacter un délégué du Défenseur des droits près de chez vous",
+          "envoyer un courrier gratuit au Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07, France"
+        ]
+      }
+    }
+  },
+  "taxonomy": {
+    "intentions": {
+      "demarches_administratives": "Démarches administratives",
+      "sante": "Santé",
+      "banque_argent": "Banque et argent",
+      "se_deplacer": "Se déplacer",
+      "email_messages": "Email et messages",
+      "securite_en_ligne": "Sécurité en ligne",
+      "vie_quotidienne": "Vie quotidienne"
+    },
+    "actions": {
+      "creer_compte": "Créer un compte",
+      "se_connecter": "Se connecter",
+      "envoyer": "Envoyer",
+      "recevoir": "Recevoir",
+      "telecharger": "Télécharger",
+      "consulter": "Consulter",
+      "proteger": "Protéger",
+      "installer": "Installer",
+      "scanner": "Scanner",
+      "reserver": "Réserver",
+      "acheter": "Acheter",
+      "configurer": "Configurer",
+      "sauvegarder": "Sauvegarder",
+      "imprimer": "Imprimer",
+      "utiliser": "Utiliser"
+    },
+    "devices": {
+      "mobile": "Smartphone",
+      "ordinateur": "Ordinateur",
+      "les_deux": "Ordinateur et smartphone"
+    },
+    "blocages": {
+      "ne_sait_pas_commencer": "Ne sait pas par où commencer",
+      "connexion": "Problème de connexion",
+      "document": "Document manquant ou difficile à utiliser",
+      "peur_erreur": "Peur de faire une erreur",
+      "ne_fonctionne_plus": "Ne fonctionne plus",
+      "ne_sait_pas": "Ne sait pas faire"
+    },
+    "niveaux": {
+      "debutant": "Débutant",
+      "a_l_aise": "À l’aise",
+      "intermediaire": "Intermédiaire",
+      "avance": "Avancé",
+      "avance_plus": "Avancé plus",
+      "expert": "Expert"
+    },
+    "themes": {
+      "numerique": "Le numérique au quotidien",
+      "demarches": "Démarches"
+    },
+    "sousThemes": {
+      "demarches": "Démarches administratives",
+      "banque": "Banque en ligne",
+      "sante": "Santé et documents",
+      "securite": "Sécurité en ligne",
+      "email": "Email et messagerie",
+      "smartphone": "Smartphone (prise en main)",
+      "ordinateur": "Ordinateur (prise en main)",
+      "voyages": "Se déplacer et voyager",
+      "vie-quotidienne": "Vie quotidienne",
+      "aides-sociales": "Aides sociales"
+    }
+  },
+  "exploreThemes": {
+    "pageTitle": "Explorer par thèmes",
+    "intro": "Parcourez nos {{count}} fiches pédagogiques organisées par catégories",
+    "count": {
+      "singular": "fiche disponible",
+      "plural": "fiches disponibles"
+    },
+    "themeDescriptions": {
+      "numerique": "Toutes les démarches principales du quotidien nécessitent d'utiliser les outils numériques (impôts, CAF, Doctolib ...). Retrouvez ci-dessous les tutos, tips et astuces vérifiés pour quotidiennement, être à l'aise avec le numérique."
+    }
+  },
+  "guidedPath": {
+    "pageTitle": "Parcours guidé",
+    "emptyState": "Aucune question configurée",
+    "errorState": {
+      "title": "Le parcours est indisponible",
+      "message": "Nous ne pouvons pas afficher la prochaine étape pour le moment.",
+      "backToResources": "Retour aux ressources"
+    },
+    "progress": {
+      "label": "Question {{current}} sur {{total}}",
+      "ariaLabel": "Progression du parcours",
+      "ariaValueText": "Question {{current}} sur {{total}}"
+    },
+    "actions": {
+      "restart": "Recommencer"
+    },
+    "questions": {
+      "q1-intention": {
+        "text": "De quoi avez-vous besoin ?",
+        "subText": "Choisissez ce qui correspond le mieux à votre situation.",
+        "responses": {
+          "q1-r1": "Faire une démarche administrative",
+          "q1-r2": "Gérer ma santé",
+          "q1-r3": "Gérer mon argent ou ma banque",
+          "q1-r4": "Communiquer par email ou message",
+          "q1-r5": "Me déplacer ou organiser un voyage",
+          "q1-r6": "Me protéger en ligne",
+          "q1-r7": "Je ne sais pas"
+        }
+      },
+      "q2-action-administratif": {
+        "text": "Que souhaitez-vous faire ?",
+        "subText": "Choisissez l'action qui correspond le mieux à votre besoin.",
+        "responses": {
+          "q2a-r1": "Créer un compte",
+          "q2a-r2": "Me connecter",
+          "q2a-r5": "Consulter mes informations",
+          "q2a-r3": "Télécharger un document",
+          "q2a-r4": "Envoyer un document",
+          "q2a-r7": "Prendre un rendez-vous",
+          "q2a-r6": "Je ne sais pas"
+        }
+      },
+      "q2-action-sante": {
+        "text": "Que souhaitez-vous faire ?",
+        "subText": "Choisissez l'action qui correspond le mieux à votre besoin.",
+        "responses": {
+          "q2s-r1": "Créer un compte",
+          "q2s-r2": "Me connecter",
+          "q2s-r5": "Consulter mes informations",
+          "q2s-r3": "Télécharger un document",
+          "q2s-r7": "Envoyer un document",
+          "q2s-r4": "Prendre un rendez-vous",
+          "q2s-r6": "Je ne sais pas"
+        }
+      },
+      "q2-action-banque": {
+        "text": "Que souhaitez-vous faire ?",
+        "subText": "Choisissez l'action qui correspond le mieux à votre besoin.",
+        "responses": {
+          "q2b-r1": "Installer une application",
+          "q2b-r2": "Me connecter",
+          "q2b-r3": "Consulter mes comptes",
+          "q2b-r6": "Télécharger un document",
+          "q2b-r7": "Protéger mon accès",
+          "q2b-r4": "Je veux faire une opération",
+          "q2b-r5": "Je ne sais pas"
+        }
+      },
+      "q2-action-email": {
+        "text": "Que souhaitez-vous faire ?",
+        "subText": "Choisissez l'action qui correspond le mieux à votre besoin.",
+        "responses": {
+          "q2e-r1": "Créer un compte",
+          "q2e-r2": "Me connecter",
+          "q2e-r3": "Envoyer un message ou un document",
+          "q2e-r4": "Recevoir un message ou un document",
+          "q2e-r5": "Installer une messagerie",
+          "q2e-r7": "Utiliser une messagerie",
+          "q2e-r6": "Je ne sais pas"
+        }
+      },
+      "q2-action-deplacement": {
+        "text": "Que souhaitez-vous faire ?",
+        "subText": "Choisissez l'action qui correspond le mieux à votre besoin.",
+        "responses": {
+          "q2d-r3": "Consulter un itinéraire",
+          "q2d-r1": "Réserver",
+          "q2d-r2": "Acheter un billet",
+          "q2d-r5": "Utiliser une application de déplacement",
+          "q2d-r4": "Je ne sais pas"
+        }
+      },
+      "q2-action-securite": {
+        "text": "Que souhaitez-vous faire ?",
+        "subText": "Choisissez l’action qui correspond le mieux à votre besoin.",
+        "responses": {
+          "q2sec-r1": "Me protéger des arnaques",
+          "q2sec-r2": "Configurer une protection",
+          "q2sec-r3": "Sauvegarder mes données",
+          "q2sec-r4": "Consulter des informations de sécurité",
+          "q2sec-r5": "Je ne sais pas"
+        }
+      },
+      "q2-action-generique": {
+        "text": "Que souhaitez-vous faire ?",
+        "subText": "Choisissez ce qui se rapproche le plus de votre besoin.",
+        "responses": {
+          "q2g-r1": "Créer un compte",
+          "q2g-r2": "Me connecter",
+          "q2g-r3": "Télécharger",
+          "q2g-r4": "Envoyer",
+          "q2g-r5": "Installer",
+          "q2g-r7": "Configurer",
+          "q2g-r6": "Je ne sais pas"
+        }
+      },
+      "q3-device": {
+        "text": "Vous êtes sur quel appareil ?",
+        "subText": "Choisissez celui que vous utilisez.",
+        "responses": {
+          "q3-r1": "Téléphone ou tablette",
+          "q3-r2": "Ordinateur",
+          "q3-r3": "Je ne sais pas"
+        }
+      }
+    }
+  },
+  "fichePage": {
+    "pageTitle": "Fiche : {{title}}",
+    "notFound": {
+      "title": "Fiche non trouvée",
+      "description": "Cette fiche n’existe pas ou n’est pas disponible actuellement.",
+      "backToResources": "Retour aux ressources"
+    },
+    "video": {
+      "iframeTitle": "Vidéo : {{title}} (sous-titres activés si disponibles)",
+      "subtitlesInfo": "Les sous-titres sont activés automatiquement si la vidéo en propose.",
+      "by": "Vidéo par"
+    },
+    "aria": {
+      "loadVideo": "Cliquer pour charger la vidéo",
+      "authorExternal": "{{author}} (nouvelle fenêtre)"
+    }
+  },
+  "actionsConcretes": {
+    "title": "Que voulez-vous faire ?",
+    "actions": {
+      "caf": "Aller sur la CAF",
+      "franceConnect": "Me connecter avec FranceConnect",
+      "emails": "Lire mes emails",
+      "envoyerDocument": "Envoyer un document",
+      "scanner": "Scanner un document",
+      "doctolib": "Prendre rdv sur Doctolib",
+      "gps": "Me déplacer avec le GPS"
+    },
+    "aria": {
+      "openFiche": "Ouvrir la fiche : {{label}}"
+    }
+  },
+  "fiches": {
+    "se-connecter-a-son-compte-caf": {
+      "titre": "Se connecter à son compte CAF",
+      "description": "Se connecter à son compte CAF pour consulter et gérer son dossier."
+    }
+  },
+  "audio": {
+    "speech": {
+      "optionsIntro": "Les options sont :",
+      "option": "Option {{n}} : {{text}}"
+    },
+    "ui": {
+      "listenQuestion": "Lire la question",
+      "stopReading": "Arrêter la lecture",
+      "ariaListenQuestion": "Lire la question et les options",
+      "listenPage": "Lire la page",
+      "listenExplanation": "Écouter l'explication",
+      "stopAudio": "Arrêter l'audio",
+      "listenItem": "Écouter : {{label}}",
+      "reading": "Lecture : {{text}}",
+      "readingSummary": "Lecture : Résumé de {{title}}"
+    }
+  },
+  "lftLab": {
+    "pageTitle": "LFT-Lab",
+    "hero": {
+      "title": "LFT-Lab",
+      "subtitle": "Le laboratoire d'innovation sociale de La Formation Pour Tous, ainsi que son espace d'expérimentation.",
+      "supportAria": "Avec le soutien technologique d’ElevenLabs"
+    },
+    "introduction": {
+      "label": "LE LABORATOIRE",
+      "title": "Innover avec le terrain,\npas à sa place.",
+      "paragraphs": [
+        "Nous y développons, testons et documentons des projets d'innovation sociale conçus en collaboration avec des associations, des établissements, des professionnels et des acteurs engagés sur le terrain.",
+        "Notre objectif : transformer des problématiques réelles en solutions concrètes, accessibles et utiles."
+      ],
+      "support": {
+        "label": "SOUTIEN TECHNOLOGIQUE",
+        "title": "ElevenLabs Impact Program",
+        "description": "La Formation pour tous bénéficie du soutien d’ElevenLabs dans le cadre de son Impact Program. Ses technologies de synthèse vocale seront notamment expérimentées au sein de LFT-Lab pour développer des contenus pédagogiques audio, accessibles et multilingues, ainsi que de futurs assistants vocaux d’aide au numérique au quotidien, entre autres.",
+        "cta": "Découvrir ElevenLabs",
+        "ctaAria": "Découvrir ElevenLabs (nouvelle fenêtre)",
+        "logoAlt": "ElevenLabs",
+        "linkAria": "Visiter le site d’ElevenLabs (nouvelle fenêtre)"
+      }
+    },
+    "approach": {
+      "label": "Notre approche",
+      "title": "Trois piliers pour expérimenter utilement",
+      "items": [
+        {
+          "title": "Co-construire",
+          "description": "Avec les associations, les professionnels, les entreprises engagées et les bénéficiaires."
+        },
+        {
+          "title": "Expérimenter",
+          "description": "Prototypage rapide, tests terrain et amélioration continue."
+        },
+        {
+          "title": "Documenter",
+          "description": "Manifestes, blueprints, white papers et retours d'expérience."
+        }
+      ]
+    },
+    "projects": {
+      "label": "Expérimentations",
+      "title": "Expérimentations en cours",
+      "demoAria": "Découvrir la démonstration du projet {{title}} (nouvelle fenêtre)",
+      "items": [
+        {
+          "badge": "Projet pilote",
+          "title": "Observatoire du Climat Relationnel",
+          "imageAlt": "Association Plus Jamais Ça - Stop au harcèlement, partenaire du projet Observatoire du Climat Relationnel",
+          "description": [
+            "Développé avec l'association Plus Jamais Ça - Stop au harcèlement, l'Observatoire du Climat Relationnel est un dispositif numérique anonyme et bienveillant conçu pour aider à identifier les signaux faibles pouvant être associés à des situations de harcèlement, de harcèlement scolaire ou de cyberharcèlement.",
+            "Le projet repose sur une approche préventive, pédagogique et respectueuse de la confidentialité des personnes concernées."
+          ],
+          "button": "Découvrir la démonstration du projet",
+          "demoUrl": "https://lfpt-demo101-9f3a.formation-pour-tous.fr/",
+          "note": "Version de démonstration destinée à présenter le concept et les fonctionnalités du projet."
+        }
+      ]
+    },
+    "resources": {
+      "label": "Ressources ouvertes",
+      "title": "Nos ressources ouvertes",
+      "description": "LFT-Lab documente progressivement ses expérimentations afin de partager des méthodes, des retours d'expérience et des réflexions utiles à d'autres acteurs du terrain.",
+      "items": [
+        {
+          "title": "White Papers",
+          "description": "Documents stratégiques et analyses approfondies."
+        },
+        {
+          "title": "Blueprints",
+          "description": "Architectures réplicables et méthodes opérationnelles."
+        },
+        {
+          "title": "Manifestes",
+          "description": "Cadres éthiques et réflexions sur les usages."
+        }
+      ],
+      "disabledButton": "Bibliothèque documentaire disponible prochainement"
+    },
+    "method": {
+      "label": "Notre méthode",
+      "title": "Une démarche progressive, documentée et partageable",
+      "steps": [
+        "Identifier un besoin terrain",
+        "Concevoir avec les acteurs concernés",
+        "Expérimenter à petite échelle",
+        "Évaluer les retours",
+        "Documenter les enseignements",
+        "Partager librement"
+      ]
+    },
+    "collaboration": {
+      "label": "COLLABORER",
+      "title": "Construire ensemble\ndes solutions utiles.",
+      "paragraphs": [
+        "LFT-Lab s'appuie sur la conviction que les solutions les plus pertinentes émergent de la collaboration entre les acteurs de terrain, les associations, les bénéficiaires et les professionnels.",
+        "Vous souhaitez expérimenter une idée ou construire un projet avec nous ?"
+      ],
+      "button": "Nous contacter",
+      "quote": "L'innovation sociale n'a de valeur que lorsqu'elle améliore concrètement la vie des personnes concernées."
+    }
+  }
+}

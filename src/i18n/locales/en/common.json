@@ -1,0 +1,1392 @@
+{
+  "site": {
+    "name": "La Formation pour tous",
+    "baseline": "Free access to clear, reliable learning resources"
+  },
+  "navigation": {
+    "about": "About",
+    "committee": "Committee",
+    "pedagogicalCommittee": "Educational Committee",
+    "blog": "Blog",
+    "blogNewWindow": "Blog (new window)",
+    "contact": "Contact",
+    "donation": "Donate",
+    "donationNewWindow": "Donate (new window)",
+    "back": "Back",
+    "home": "Home",
+    "menu": "Menu",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "navigationMenu": "Navigation menu",
+    "lftLab": "LFT-Lab"
+  },
+  "appHeader": {
+    "back": "Back",
+    "home": "Home",
+    "increaseText": "Increase text size",
+    "decreaseText": "Decrease text size",
+    "changeLanguage": "Change language"
+  },
+  "backToTop": {
+    "ariaLabel": "Back to top of page"
+  },
+  "cookies": {
+    "banner": {
+      "ariaLabel": "Cookie consent",
+      "description": "This site uses audience measurement cookies (Google Analytics) only with your consent.",
+      "accept": "Accept",
+      "refuse": "Refuse",
+      "changeChoice": "You can change your choice at any time through Cookie settings."
+    }
+  },
+  "language": {
+    "label": "Language",
+    "switchTo": "Switch to {{lang}}"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Simple resources to help you use digital services.",
+      "subtitle": "Find what you need to do. Follow the steps.",
+      "cta": "Access Free Resources",
+      "note": "Direct access. No account required."
+    },
+    "human": {
+      "title": "Behind every digital difficulty, there is a person.",
+      "subtitle": "La Formation Pour Tous exists to make digital services simpler, more accessible and more human.",
+      "profiles": [
+        "A grandmother who wants to stay independent.",
+        "A family caregiver who wants to support a relative.",
+        "A person with a disability facing complex interfaces.",
+        "An adult who never really had the chance to learn."
+      ]
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "stepsLabel": "Steps",
+      "steps": {
+        "step1": {
+          "title": "You choose a need",
+          "description": "Go directly to an action or let yourself be guided."
+        },
+        "step2": {
+          "title": "You follow a simple guide",
+          "description": "Clear steps, with no jargon."
+        },
+        "step3": {
+          "title": "You do it step by step",
+          "description": "You move forward without getting lost."
+        }
+      }
+    },
+    "mission": {
+      "title": "Designed to be useful, built to be accessible.",
+      "description1": "We select simple, practical and easy-to-understand resources so everyone can become more independent with digital tools.",
+      "description2": "Our approach is based on a strong belief: access to essential digital services should never depend on age, disability or digital confidence.",
+      "items": [
+        "Reduce isolation when facing digital tools.",
+        "Make digital procedures accessible to everyone.",
+        "Help everyone take action, simply."
+      ],
+      "cta": "Learn more about our mission"
+    },
+    "committee": {
+      "label": "The committee",
+      "title": "Content validated in the field",
+      "text1": "Resources are selected, tested and organised with field-based partners.",
+      "text2": "The goal is to provide content that is useful, easy to understand and truly practical.",
+      "cta": "Discover the Educational Committee",
+      "quote": "You cannot teach someone who does not feel confident."
+    },
+    "finalCta": {
+      "ariaLabel": "Final quote",
+      "quote": "Every person deserves simple, clear and human access to digital knowledge — without jargon, without friction, without exclusion."
+    }
+  },
+  "profiles": {
+    "title": "You are...",
+    "subtitle": "Select your profile to access suitable resources",
+    "individual": {
+      "title": "Individual",
+      "description": "You want to develop your personal skills"
+    },
+    "employee": {
+      "title": "Employee",
+      "description": "You want to move forward in your professional career",
+      "comingSoon": "Coming soon"
+    },
+    "publicServant": {
+      "title": "Public sector worker",
+      "description": "You work in the public sector",
+      "comingSoon": "Coming soon"
+    }
+  },
+  "resources": {
+    "title": "Where should I start?",
+    "modes": {
+      "actionMode": {
+        "title": "Examples to Try",
+        "description": "Discover examples of actions you can do on the platform"
+      },
+      "guidedMode": {
+        "title": "Guide Me",
+        "description": "Answer the questions to find what you need"
+      },
+      "directoryMode": {
+        "title": "Guide directory",
+        "description": "Access all resources and find what you are looking for"
+      }
+    }
+  },
+  "guidedJourney": {
+    "progress": "Question {{current}} of {{total}}",
+    "back": "Back",
+    "restart": "Start again",
+    "viewResults": "See results"
+  },
+  "results": {
+    "pageTitle": "Results",
+    "title": "Here are the resources best suited to your need",
+    "card": {
+      "levelLabel": "Level:",
+      "viewFiche": "View the guide"
+    },
+    "empty": {
+      "title": "No resources found",
+      "message": "Try changing your search criteria",
+      "cta": "Start the guided path again"
+    },
+    "loadMore": "See more results",
+    "loadMoreResources": "See more resources ({{count}})"
+  },
+  "fiche": {
+    "level": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "video": {
+      "watchOnYoutube": "Watch on YouTube",
+      "loadVideo": "Click to load the video"
+    },
+    "audio": {
+      "listen": "Listen",
+      "pause": "Pause",
+      "resume": "Resume",
+      "stop": "Stop"
+    },
+    "pdf": {
+      "download": "Save as a PDF Guide"
+    }
+  },
+  "summary": {
+    "title": "What to remember",
+    "keyPoints": "Key Point",
+    "prepare": "What to prepare",
+    "watchOut": "Important Notice",
+    "understand": "To understand",
+    "pdf": {
+      "download": "Save as a PDF Guide",
+      "subtitle": "Summary guide",
+      "filename": "Summary_guide"
+    }
+  },
+  "translationBanner": {
+    "title": "Translation in progress",
+    "message": "This version is currently being translated. Some content may temporarily appear in French.",
+    "showFrench": "Show French",
+    "hideFrench": "Hide French"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "mainMenu": "Main menu",
+    "navigation": "Navigation",
+    "fontSize": {
+      "increase": "Increase Text Size",
+      "decrease": "Decrease Text Size",
+      "reset": "Reset text size"
+    },
+    "readingAid": {
+      "enable": "Enable reading aid",
+      "disable": "Disable reading aid"
+    }
+  },
+  "errors": {
+    "generic": "An error occurred",
+    "loading": "Loading...",
+    "notFound": "Page not found",
+    "notFoundDescription": "The page you requested does not exist or is no longer available.",
+    "backToHome": "Back to home",
+    "tryAgain": "Try again"
+  },
+  "footer": {
+    "navigation": {
+      "blog": "Blog",
+      "blogNewWindow": "Blog (new window)",
+      "pressKit": "Press kit",
+      "pressKitDownload": "Download the press kit (ZIP archive)"
+    },
+    "legal": {
+      "accessibility": "Accessibility",
+      "terms": "Terms of use",
+      "cookies": "Cookie settings",
+      "legalNotice": "Legal notice",
+      "privacy": "Privacy policy"
+    },
+    "social": {
+      "label": "Social media",
+      "followUs": "Follow us",
+      "newWindow": "{{name}} (new window)"
+    },
+    "copyright": {
+      "allRightsReserved": "All rights reserved"
+    }
+  },
+  "about": {
+    "pageTitle": "About",
+    "hero": {
+      "title": "Knowledge has become a luxury.",
+      "subtitle": "Learning should not be a privilege, but an accessible, clear and human right."
+    },
+    "constat": {
+      "label": "The observation",
+      "lead": "The story of La Formation pour tous began in 2024.",
+      "p1": "At first, it was not a platform. It was field work.",
+      "p2": "These sessions first focused on preventing cyber threats and digital risks. Very quickly, one thing became clear:"
+    },
+    "statements": {
+      "problemeNumerique": "The problem is not limited to cybersecurity.<br />It is about using digital tools in everyday life.",
+      "plateformeBarriere": "Even an e-learning platform becomes a barrier if it requires too many steps."
+    },
+    "fullWidthImage": {
+      "alt": "Field session with people with disabilities"
+    },
+    "terrain": {
+      "label": "The field",
+      "lead": "The first actions were carried out with people with disabilities.",
+      "p1": "In partnership with Handicap Services Alister, these sessions first focused on preventing cyber threats and scams linked to social networks.",
+      "p2": "The sessions then became more regular, more structured and more detailed.",
+      "quote": "You cannot teach someone who does not feel confident."
+    },
+    "genese": {
+      "2024": {
+        "year": "2024",
+        "title": "The field as a starting point",
+        "lead": "Direct sessions with the public, especially people facing digital vulnerability.",
+        "items": [
+          "Prevention of risks linked to social networks",
+          "Awareness of online scams",
+          "Identification of targeted threats, especially for people with disabilities"
+        ]
+      },
+      "2025": {
+        "year": "2025",
+        "title": "Structuring the first learning paths",
+        "lead": "Creation of a cycle of practical workshops, built from needs observed in the field.",
+        "ateliers": [
+          {
+            "title": "Digital tools and access to rights",
+            "desc": "Support for using administrative platforms: Ameli, mutual insurance services, taxes, DMP…"
+          },
+          {
+            "title": "Online security",
+            "desc": "Spotting online scams: phishing, fake emails, fraudulent SMS messages and malicious calls."
+          },
+          {
+            "title": "Digital assistance tools",
+            "desc": "Discovery of tools that support independence: voice commands, screen readers and digital assistants."
+          }
+        ]
+      },
+      "2026": {
+        "year": "2026",
+        "title": "Scaling up",
+        "leadHtml": "Creation of <1>La Formation pour tous</1>, a free learning resource aggregator and curator.",
+        "items": [
+          "Centralise useful resources",
+          "Make information easier to access",
+          "Make learning paths truly usable"
+        ]
+      },
+      "label": "Timeline",
+      "title": "How it began"
+    },
+    "methode": {
+      "label": "Our approach",
+      "title": "The method",
+      "steps": [
+        {
+          "title": "Work in the field",
+          "desc": "Meet people in their real environment."
+        },
+        {
+          "title": "Observe real difficulties",
+          "desc": "Identify what really blocks people, beyond assumptions."
+        },
+        {
+          "title": "Collect feedback",
+          "desc": "Listen to users, caregivers and support professionals."
+        },
+        {
+          "title": "Improve the solution",
+          "desc": "Correct, simplify and reorganise continuously."
+        },
+        {
+          "title": "Test again",
+          "desc": "Check that each change brings real progress."
+        }
+      ]
+    },
+    "solution": {
+      "title": "The solution",
+      "pillars": [
+        "Remove technical barriers",
+        "Reduce search time",
+        "Structure content",
+        "Guide people to what matters most"
+      ]
+    },
+    "approche": {
+      "label": "Philosophy",
+      "title": "A user-centred approach",
+      "lead": "The project is based on a strong belief: to be useful, a learning tool must be tested against real field experience.",
+      "intro": "People with disabilities, their caregivers and support professionals formed the project’s first real-life testing ground. Their feedback shaped:",
+      "impacts": [
+        "Simple learning paths",
+        "Clear explanations",
+        "No jargon",
+        "Removal of unnecessary friction",
+        "How content is organised"
+      ]
+    },
+    "partenaire": {
+      "logoAlt": "A joint project by La Formation pour tous and Handicap Services Alister",
+      "p1": "The first official partner of La Formation pour tous.",
+      "p2": "The first trials, workshops and field feedback helped structure the current model.",
+      "p3": "This partnership is the historical and operational foundation of the project."
+    },
+    "manifesto": {
+      "title": "We believe learning should never feel like an obstacle course.",
+      "subtitle": "Every person deserves simple, clear and human access to digital knowledge — without jargon, without friction, without exclusion."
+    },
+    "aujourdhui": {
+      "label": "Current situation",
+      "title": "Today",
+      "items": [
+        "Open access to content",
+        "A learning structure for Free Resources",
+        "An approach focused on practical use",
+        "A constant desire to simplify"
+      ],
+      "outro": "The project continues to evolve with the same logic as at the beginning: test, observe, correct and improve."
+    },
+    "futur": {
+      "title": "Changes planned from the second half of 2026",
+      "blocks": [
+        {
+          "title": "Very small businesses / SMEs",
+          "description": "Help employees build skills without slowing down production:",
+          "items": [
+            "Video e-learning available 24/7",
+            "Training organised by major themes (HR, soft skills, languages, digital marketing, office software…)",
+            "Flexible learning paths that adapt to the pace of work"
+          ]
+        },
+        {
+          "title": "User profiles",
+          "description": "Resources adapted to real audiences:",
+          "items": [
+            "Job seekers",
+            "Employees",
+            "Students",
+            "Public sector workers and civil servants"
+          ]
+        },
+        {
+          "title": "Theme-based sessions",
+          "description": "Short formats (half-day), focused on current topics:",
+          "items": [
+            "Artificial intelligence for everyone",
+            "Awareness of digital disconnection",
+            "Protecting yourself in the digital age"
+          ]
+        }
+      ]
+    },
+    "equipe": {
+      "label": "Who we are",
+      "title": "The team",
+      "members": [
+        {
+          "name": "Arnaud",
+          "title": "Founder — La Formation Pour Tous",
+          "photoAlt": "Arnaud",
+          "bio": "With more than 15 years in IT (development, project management, quality) and a digital culture built over more than 20 years, his work is to turn this expertise into practical learning tools focused on real uses.",
+          "conviction": "The digital divide is not a technical problem: it is a problem of understanding and ownership."
+        },
+        {
+          "name": "Alexandre",
+          "title": "Co-founder — La Formation Pour Tous",
+          "photoAlt": "Alexandre",
+          "bio": "A Qualiopi auditor with more than 20 years of experience in sales, management and professional training. His field experience and audit work help him identify in depth the gap between digital tools and how they are actually used.",
+          "conviction": "Difficulties with digital tools go far beyond the audiences first targeted."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Let’s talk",
+      "email": "info@formation-pour-tous.fr",
+      "pressKit": "Download the press kit"
+    }
+  },
+  "comite": {
+    "pageTitle": "Educational Committee",
+    "hero": {
+      "title": "La Formation pour tous does more than aggregate content.",
+      "subtitle": "It organises how content is selected, validated and improved over time."
+    },
+    "intro": {
+      "quote": "Offer the right content, at the right time, for the right uses - thanks to:",
+      "lead": "Committed field actors involved in selecting and improving content."
+    },
+    "cadre": {
+      "label": "The framework",
+      "title": "The Educational Committee provides the framework for this standard",
+      "p1": "The Educational Committee of La Formation pour tous structures how content is selected, assessed and organised over time.",
+      "p2": "It is not a symbolic body, but a practical mechanism that helps avoid simply accumulating content.",
+      "p3": "Each resource offered on the platform follows a simple logic:",
+      "items": [
+        "be useful",
+        "be easy to understand",
+        "be suited to real use"
+      ],
+      "p4": "The Educational Committee helps maintain this standard by comparing choices with outside perspectives from the field, professional expertise and real uses."
+    },
+    "statement": {
+      "line1": "Access to learning is not created by quantity.",
+      "line2": "It is created by relevance."
+    },
+    "pourquoi": {
+      "label": "Why",
+      "title": "Reject unnecessary abundance",
+      "p1": "Access to content is no longer the problem.",
+      "p2": "The problem has become:",
+      "items": [
+        "finding the right content",
+        "understanding it",
+        "using it in practice"
+      ],
+      "p3": "The Educational Committee exists to maintain this approach over time."
+    },
+    "actions": {
+      "label": "In practice",
+      "title": "A clear role: filter, qualify, guide",
+      "lead": "The Educational Committee is involved at several levels in building the platform:",
+      "items": [
+        {
+          "title": "Filter",
+          "desc": "Identify content that is truly useful and set aside content that is not"
+        },
+        {
+          "title": "Qualify",
+          "desc": "Assess relevance, clarity and suitability for the audiences"
+        },
+        {
+          "title": "Guide",
+          "desc": "Contribute to key learning choices and to the development of the learning paths"
+        },
+        {
+          "title": "Anchor in reality",
+          "desc": "Bring feedback from the field and from real uses"
+        }
+      ]
+    },
+    "regards": {
+      "label": "Governance",
+      "title": "Bring expertise together to make better decisions",
+      "p1": "The Educational Committee is based on a deliberate diversity of profiles.",
+      "p2": "This diversity helps avoid a single reading of content and compare choices with different realities:",
+      "items": [
+        "Non-profit field work",
+        "Professional expertise",
+        "Learning innovation",
+        "Real uses",
+        "Understanding audiences"
+      ],
+      "p3": "Each member brings a complementary perspective, helping build more relevant and responsible curation."
+    },
+    "membres": {
+      "title": "Members of the Educational Committee",
+      "lead": "The Educational Committee brings together organisations and actors committed to the quality and accessibility of the content offered.",
+      "items": [
+        {
+          "alt": "Association Plus Jamais Ça – Stop au Harcèlement",
+          "baseline": "Supporting adults and young people by giving them tools to prevent, detect and better understand harassment situations."
+        },
+        {
+          "alt": "Accélérateur M – Plug-in and Scale-up",
+          "baseline": "Accelerating the entrepreneurial transformation of local areas for a more inclusive, responsible, innovative, creative and supportive society."
+        },
+        {
+          "alt": "GEM Évasion – Mutual Support Group",
+          "baseline": "A mutual support group that encourages social connection, independence and well-being for its members through group activities."
+        }
+      ]
+    },
+    "transparence": {
+      "label": "Transparency",
+      "title": "A transparent framework",
+      "p1": "The way the Educational Committee works is defined by public documents.",
+      "p2": "They make it possible to understand:",
+      "items": [
+        "its role",
+        "how it works",
+        "how decisions are made"
+      ],
+      "pdfHint": "PDF — Download",
+      "documents": [
+        {
+          "label": "Educational Committee Charter"
+        },
+        {
+          "label": "Educational Collaboration Agreement"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "lead": "For any information request:"
+    }
+  },
+  "contact": {
+    "pageTitle": "Contact",
+    "hero": {
+      "title": "Contact us",
+      "subtitle": "Several ways to reach us and contribute to the project"
+    },
+    "cards": {
+      "contribute": {
+        "title": "Contribute to the project",
+        "description": "Suggest learning content and help us enrich our free resource base.",
+        "cta": "Suggest content"
+      },
+      "community": {
+        "title": "Follow us",
+        "description": "Stay connected with us and follow project news.",
+        "cta": "Join the community"
+      },
+      "project": {
+        "title": "Let’s talk about your project",
+        "description": "Do you have a professional training project? Let’s talk together.",
+        "cta": "Contact us"
+      }
+    }
+  },
+  "termsPage": {
+    "pageTitle": "Terms of use",
+    "title": "Terms of use for content",
+    "sections": {
+      "general": {
+        "title": "1. General framework",
+        "p1": "The content offered on the La Formation pour tous platform is freely accessible, with the aim of widening access to learning.",
+        "p2": "This accessibility does not mean there is no framework for use."
+      },
+      "ownContent": {
+        "title": "2. Content produced by La Formation pour tous",
+        "p1": "Learning content produced by La Formation pour tous (guides, summaries, materials) may be:",
+        "allowedItems": [
+          "viewed freely",
+          "used for personal or learning purposes"
+        ],
+        "p2": "Provided that you:",
+        "conditions": [
+          "clearly mention the source",
+          "do not use it for commercial purposes",
+          "do not modify it in a way that changes its meaning"
+        ],
+        "p3": "Any reproduction or distribution must keep a visible mention of its origin."
+      },
+      "thirdParty": {
+        "title": "3. Third-party content",
+        "p1": "Content offered through the platform, especially videos, remains the exclusive property of its respective authors.",
+        "p2": "La Formation pour tous acts only as:",
+        "items": [
+          "an aggregator",
+          "a content curator"
+        ],
+        "p3": "No ownership rights are claimed over this content."
+      },
+      "publicDocuments": {
+        "title": "4. Public documents",
+        "p1": "Structural documents (Educational Committee charter, collaboration agreement) are made public for transparency.",
+        "p2": "They may be viewed and shared for information purposes.",
+        "p3": "Any reproduction or use:",
+        "forbiddenItems": [
+          "for commercial purposes",
+          "without clearly mentioning the source"
+        ],
+        "p4": "is prohibited without prior permission."
+      },
+      "principle": {
+        "title": "5. Principle of use",
+        "p1": "The platform is based on free, responsible and non-commercial access.",
+        "p2": "Any use of the content must follow this spirit."
+      }
+    }
+  },
+  "legalNoticePage": {
+    "pageTitle": "Legal notice",
+    "title": "Legal notice — La Formation pour tous",
+    "sections": {
+      "publisher": {
+        "title": "1. Website publisher",
+        "p1": "The website “La Formation pour tous” is published by:",
+        "organization": {
+          "name": "La Formation pour tous",
+          "legalForm": "French non-profit association under the 1901 law",
+          "addressLine1": "30 BOULEVARD DE SEBASTOPOL",
+          "addressLine2": "75004 PARIS",
+          "country": "France"
+        },
+        "legalRepresentative": "Legal representative: Alexandre BASTIDE",
+        "contact": "Contact: alexandre.bastide@formation-pour-tous.fr",
+        "rna": "RNA number: W751279541",
+        "siren": "SIREN number: 988610895"
+      },
+      "publicationDirector": {
+        "title": "2. Publication director",
+        "p1": "The publication director is Alexandre BASTIDE, legal representative of the association La Formation Pour Tous."
+      },
+      "hosting": {
+        "title": "3. Hosting",
+        "provider": {
+          "name": "LWS – Ligne Web Services",
+          "company": "SAS with share capital of €500,000 — RCS Paris B 851 993 683 00024",
+          "address": "Address: 10 rue de Penthièvre, 75008 Paris, France",
+          "websiteLabel": "Website:"
+        }
+      },
+      "purpose": {
+        "title": "4. Purpose of the website",
+        "p1": "The purpose of the website is to:",
+        "items": [
+          "provide an aggregator of Free Resources;",
+          "select, sort and organise publicly accessible digital content;",
+          "provide learning support to users in their digital procedures."
+        ],
+        "p2": "Access to content is free. No user account, username or password is required."
+      },
+      "externalContent": {
+        "title": "5. Aggregation of external content",
+        "p1": "The platform acts as an aggregator and curator of public content.",
+        "p2": "Embedded videos, especially through YouTube, and external resources:",
+        "items": [
+          "remain the exclusive property of their authors;",
+          "are not modified or reappropriated;",
+          "are embedded using the official distribution tools;",
+          "keep the identity and visibility of their creators."
+        ],
+        "p3": "La Formation Pour Tous claims no ownership rights over this content."
+      },
+      "liability": {
+        "title": "6. Liability",
+        "p1": "The content offered is for learning and information purposes.",
+        "p2": "It does not constitute:",
+        "notItems": [
+          "legal advice,",
+          "tax advice,",
+          "personalised administrative advice."
+        ],
+        "p3": "The user remains responsible for their procedures.",
+        "p4": "The association cannot be held liable in the event of:",
+        "cases": [
+          "an error linked to a regulatory change,",
+          "misinterpretation of the information,",
+          "modification of the content of external resources."
+        ]
+      },
+      "personalData": {
+        "title": "7. Personal data collection",
+        "p1": "The website does not provide any member area.",
+        "p2": "Some data may be collected through external forms provided by Tally.so, including:",
+        "formItems": [
+          "contact form,",
+          "newsletter subscription,",
+          "specific requests."
+        ],
+        "p3": "The data collected may include:",
+        "dataItems": [
+          "last name,",
+          "first name,",
+          "email address,",
+          "message content."
+        ],
+        "p4": "This data is collected only to process requests or send information related to the project.",
+        "p5": "The forms are hosted by an external provider. Users are also invited to read that provider’s privacy policy."
+      },
+      "cookies": {
+        "title": "8. Cookies and audience measurement",
+        "p1": "The website uses Google Analytics to measure audience and improve the user experience.",
+        "p2": "These tools may place cookies that require the user’s prior consent.",
+        "p3": "An information banner allows the user to:",
+        "items": [
+          "accept,",
+          "refuse,",
+          "or configure cookies."
+        ]
+      },
+      "law": {
+        "title": "9. Applicable law",
+        "p1": "This legal notice is governed by French law.",
+        "p2": "Any dispute will be submitted to the competent French courts."
+      }
+    }
+  },
+  "privacyPolicyPage": {
+    "pageTitle": "Privacy policy",
+    "title": "Privacy policy",
+    "updatedAt": "La Formation Pour Tous — Last updated: 16/02/2026",
+    "sections": {
+      "controller": {
+        "title": "1. Data controller",
+        "organization": {
+          "name": "La Formation Pour Tous",
+          "legalForm": "French non-profit association under the 1901 law",
+          "addressLine1": "30 BOULEVARD DE SEBASTOPOL",
+          "addressLine2": "75004 PARIS",
+          "country": "France"
+        },
+        "rna": "RNA number: W751279541",
+        "siren": "SIREN number: 988610895",
+        "legalRepresentative": "Legal representative: Alexandre BASTIDE",
+        "contact": "Contact: alexandre.bastide@formation-pour-tous.fr",
+        "rgpdContact": "GDPR contact: rgpd@formation-pour-tous.fr",
+        "note": "Any request relating to personal data protection must be sent to this address."
+      },
+      "collectedData": {
+        "title": "2. Data collected",
+        "navigation": {
+          "title": "2.1 Browsing the website",
+          "p1": "When browsing the website, some technical data may be collected through Google Analytics:",
+          "items": [
+            "anonymised IP address",
+            "device type",
+            "browser type",
+            "pages viewed",
+            "viewing time",
+            "statistical traffic data"
+          ],
+          "p2": "This data is used only to measure audience and improve the website.",
+          "p3": "No personal identifying data is collected when simply viewing the website."
+        },
+        "forms": {
+          "title": "2.2 Contact forms and newsletter",
+          "p1": "The forms on the website are hosted by an external provider: Tally.so.",
+          "p2": "Depending on the form used, the following data may be collected:",
+          "items": [
+            "last name",
+            "first name",
+            "email address",
+            "message or specific request"
+          ],
+          "p3": "This data is provided voluntarily by the user."
+        }
+      },
+      "purposes": {
+        "title": "3. Purposes of processing",
+        "p1": "Data collected through forms is used to:",
+        "formItems": [
+          "reply to requests sent through the contact form",
+          "process specific requests",
+          "send project-related information to people subscribed to the newsletter"
+        ],
+        "p2": "Statistical data from Google Analytics is used only to:",
+        "analyticsItems": [
+          "analyse website traffic",
+          "improve usability and content",
+          "measure traffic changes"
+        ]
+      },
+      "legalBasis": {
+        "title": "4. Legal basis for processing",
+        "p1": "Processing is based on:",
+        "items": [
+          "the user’s consent (forms, newsletter, analytics cookies)",
+          "the association’s legitimate interest in improving its services (anonymous statistical analysis)"
+        ]
+      },
+      "recipients": {
+        "title": "5. Recipients of the data",
+        "p1": "The collected data is accessible only to:",
+        "items": [
+          "the data controller",
+          "authorised people within the association"
+        ],
+        "p2": "The data may be technically processed by:",
+        "providers": [
+          "Tally.so (form hosting)",
+          "Google (Google Analytics)"
+        ],
+        "p3": "These providers may be located outside the European Union. They use contractual mechanisms that comply with applicable regulations."
+      },
+      "retention": {
+        "title": "6. Retention period",
+        "items": [
+          "Data from forms: kept for a maximum of 3 years after the last contact.",
+          "Newsletter data: kept until unsubscribing.",
+          "Anonymised statistical data: kept according to Google Analytics settings."
+        ]
+      },
+      "userRights": {
+        "title": "7. User rights",
+        "p1": "In accordance with the General Data Protection Regulation (GDPR), the user has:",
+        "items": [
+          "a right of access",
+          "a right to rectification",
+          "a right to erasure",
+          "a right to object",
+          "a right to restriction of processing",
+          "a right to data portability"
+        ],
+        "contact": "To exercise these rights, the user can contact:",
+        "email": "rgpd@formation-pour-tous.fr",
+        "responseDelay": "A reply will be provided within a maximum of one month.",
+        "cnil": "In case of difficulty, the user may contact the CNIL (Commission Nationale de l’Informatique et des Libertés)."
+      },
+      "cookies": {
+        "title": "8. Cookies",
+        "p1": "The website uses:",
+        "items": [
+          "technical cookies required for the website to work",
+          "analytics cookies through Google Analytics"
+        ],
+        "p2": "Analytics cookies are placed only after the user has given consent through the banner provided for this purpose.",
+        "p3": "The user can accept, refuse or withdraw consent at any time."
+      },
+      "noAccount": {
+        "title": "9. No user account",
+        "p1": "The website does not provide:",
+        "items": [
+          "any member area",
+          "any username",
+          "any password",
+          "any account creation"
+        ],
+        "p2": "Access to learning content is free and open."
+      },
+      "externalContent": {
+        "title": "10. Aggregation of external content",
+        "p1": "The platform includes public content, especially YouTube videos, using official distribution tools.",
+        "p2": "This content:",
+        "items": [
+          "remains the property of its authors",
+          "is not modified",
+          "keeps the identity of its creators"
+        ],
+        "p3": "The platform acts only as a learning resource aggregator and curator."
+      },
+      "security": {
+        "title": "11. Security",
+        "p1": "The association implements reasonable technical and organisational measures to protect personal data against:",
+        "items": [
+          "unauthorised access",
+          "disclosure",
+          "loss",
+          "alteration"
+        ]
+      }
+    }
+  },
+  "accessibilityPage": {
+    "pageTitle": "Accessibility",
+    "title": "Accessibility",
+    "sections": {
+      "commitment": {
+        "title": "Commitment",
+        "p1": "The “La Formation pour tous” platform is committed to making its content accessible to as many people as possible, especially people with disabilities or difficulties using digital tools.",
+        "p2": "The accessibility approach is based on two ideas:",
+        "items": [
+          "compliance with digital accessibility standards (WCAG 2.1 / 2.2 level AA and RGAA 4.1.2),",
+          "design focused on real uses, in collaboration with the users concerned."
+        ]
+      },
+      "conformity": {
+        "title": "Conformity status",
+        "p1": "The site is partially compliant with RGAA 4.1.2.",
+        "p2": "This partial compliance is based on an internal self-assessment. The main accessibility fixes identified have been applied, but some points are still being improved and no formal independent RGAA audit has yet been carried out."
+      },
+      "metadata": {
+        "title": "Statement preparation",
+        "createdAt": "Statement established on: June 15, 2026.",
+        "updatedAt": "Last updated: June 15, 2026.",
+        "auditType": "This statement is based on an internal self-assessment and on analysis of the currently implemented code."
+      },
+      "method": {
+        "title": "Approach and methodology",
+        "p1": "An internal self-assessment was carried out on the main path to pedagogical resources, from the home page to the detailed guides, based on:",
+        "items": [
+          "WCAG 2.1 and 2.2 references (level AA),",
+          "RGAA 4.1.2,",
+          "reconstruction of the accessibility tree (roles, accessible names, states),",
+          "manual checks and internal analyses with assistive technology reading simulations."
+        ],
+        "p2": "The priority P0 and P1 fixes have been applied to improve navigation, understanding and compatibility with assistive technologies."
+      },
+      "userCentered": {
+        "title": "User-centred design",
+        "p1": "The platform was co-built with users with disabilities and people facing digital vulnerability.",
+        "p2": "People with:",
+        "items": [
+          "visual impairments, including severe ones,",
+          "motor limitations,",
+          "cognitive or neurological difficulties,",
+          "or low confidence with digital tools,"
+        ],
+        "p3": "contributed through their user feedback to guide interface, readability, navigation and simplification choices.",
+        "p4": "This feedback made it possible to design an interface that is:",
+        "interfaceItems": [
+          "readable,",
+          "not visually aggressive,",
+          "structured and well spaced,",
+          "understandable without technical expertise."
+        ],
+        "p5": "Additional tests with assistive technologies, especially screen readers, are part of a continuous improvement approach."
+      },
+      "assistiveTech": {
+        "title": "Technical accessibility and assistive tools",
+        "p1": "The platform is designed to be compatible with external assistive technologies, including:",
+        "compatibilityItems": [
+          "screen readers (NVDA, VoiceOver, JAWS),",
+          "keyboard navigation (without a mouse),",
+          "system settings (zoom, contrast, reduced motion)."
+        ],
+        "p2": "Practical measures in place:",
+        "measures": [
+          "semantic HTML structure (header, main, nav, footer),",
+          "centralized skip link available on initial page load; after internal navigation, focus may depend on browser behavior.",
+          "visible keyboard focus on all interactive elements,",
+          "appropriate ARIA roles and attributes (named icon buttons, announced guided path progress bar, exclusive selectors exposed as radio groups where relevant),",
+          "dynamic announcements (aria-live) to signal the audio segment currently being read,",
+          "several external links announce opening in a new window; some links still need to be harmonized.",
+          "touch targets sized for comfortable touch use (WCAG 2.2),",
+          "respect for the system setting “reduce motion” (prefers-reduced-motion),",
+          "contrasts checked according to WCAG AA, with a compliant accent color on light backgrounds in the current interface."
+        ]
+      },
+      "internalTools": {
+        "title": "Built-in usage support tools",
+        "p1": "In addition to this technical compatibility, the platform includes built-in accessibility tools designed to reduce cognitive load and make use easier:",
+        "items": [
+          "text size control (A+ / A−), applied to content without distorting the navigation menu,",
+          "contextual audio reading of learning content (guided path questions, guide explanations),",
+          "information structured by steps and summary blocks,",
+          "simplified access to essential content,",
+          "accessibility statement page available from the footer of every screen."
+        ],
+        "p2": "These tools do not conflict with external assistive technologies and allow each user to choose the interaction mode that best suits their situation."
+      },
+      "video": {
+        "title": "Video content",
+        "p1": "The videos offered are selected with particular attention to accessibility:",
+        "items": [
+          "subtitles sought or checked as much as possible on selected videos,",
+          "automatic subtitle activation when available,",
+          "explicit indication when availability depends on the video platform."
+        ],
+        "p2": "Because this content is hosted on third-party platforms, especially YouTube, the quality and exact behaviour of subtitles may depend on those services."
+      },
+      "limitations": {
+        "title": "Known limitations",
+        "p1": "Despite the efforts made, some limitations remain:",
+        "items": [
+          "some external links opening a new window do not yet announce it systematically,",
+          "after internal navigation without a full reload, keyboard focus does not automatically return to the skip link,",
+          "subtitles and the exact behavior of videos depend on third-party platforms such as YouTube,",
+          "no formal independent RGAA audit has yet been carried out."
+        ]
+      },
+      "continuousImprovement": {
+        "title": "Continuous improvement",
+        "p1": "Accessibility is part of a continuous improvement approach.",
+        "p2": "Feedback from users, especially people with disabilities or digital vulnerability, is regularly taken into account to adapt and improve the platform."
+      },
+      "contact": {
+        "title": "Contact",
+        "p1BeforeEmail": "If you have difficulty accessing content or a feature, you can contact us at",
+        "email": "info@formation-pour-tous.fr",
+        "p1AfterEmail": "so that we can offer you an alternative or a suitable solution."
+      },
+      "recourse": {
+        "title": "Remedies",
+        "p1": "If you report an accessibility issue and do not receive a satisfactory response, you may contact the Défenseur des droits.",
+        "items": [
+          "contact the Défenseur des droits via https://www.defenseurdesdroits.fr/nous-contacter",
+          "contact a local representative of the Défenseur des droits",
+          "send free postal mail to: Défenseur des droits, Libre réponse 71120, 75342 Paris CEDEX 07, France"
+        ]
+      }
+    }
+  },
+  "taxonomy": {
+    "intentions": {
+      "demarches_administratives": "Administrative procedures",
+      "sante": "Health",
+      "banque_argent": "Banking and money",
+      "se_deplacer": "Getting around",
+      "email_messages": "Email and messages",
+      "securite_en_ligne": "Online security",
+      "vie_quotidienne": "Everyday life"
+    },
+    "actions": {
+      "creer_compte": "Create an Account",
+      "se_connecter": "Log In",
+      "envoyer": "Send",
+      "recevoir": "Receive",
+      "telecharger": "Download",
+      "consulter": "View",
+      "proteger": "Protect",
+      "installer": "Install",
+      "scanner": "Scan",
+      "reserver": "Book",
+      "acheter": "Buy",
+      "configurer": "Set up",
+      "sauvegarder": "Save",
+      "imprimer": "Print",
+      "utiliser": "Use"
+    },
+    "devices": {
+      "mobile": "Smartphone",
+      "ordinateur": "Computer",
+      "les_deux": "Computer and smartphone"
+    },
+    "blocages": {
+      "ne_sait_pas_commencer": "Does not know where to start",
+      "connexion": "Login problem",
+      "document": "Missing document or document that is difficult to use",
+      "peur_erreur": "Afraid of making a mistake",
+      "ne_fonctionne_plus": "No longer works",
+      "ne_sait_pas": "Does not know how to do it"
+    },
+    "niveaux": {
+      "debutant": "Beginner",
+      "a_l_aise": "Comfortable",
+      "intermediaire": "Intermediate",
+      "avance": "Advanced",
+      "avance_plus": "Advanced plus",
+      "expert": "Expert"
+    },
+    "themes": {
+      "numerique": "Digital tools in everyday life",
+      "demarches": "Procedures"
+    },
+    "sousThemes": {
+      "demarches": "Administrative procedures",
+      "banque": "Online banking",
+      "sante": "Health and documents",
+      "securite": "Online security",
+      "email": "Email and messaging",
+      "smartphone": "Smartphone basics",
+      "ordinateur": "Computer basics",
+      "voyages": "Getting around and travelling",
+      "vie-quotidienne": "Everyday life",
+      "aides-sociales": "Social benefits"
+    }
+  },
+  "exploreThemes": {
+    "pageTitle": "Browse by Topic",
+    "intro": "Browse our {{count}} Learning Guides organised by category",
+    "count": {
+      "singular": "guide available",
+      "plural": "guides available"
+    },
+    "themeDescriptions": {
+      "numerique": "Most everyday procedures require using digital tools (taxes, CAF, Doctolib ...). Below you will find verified tutorials, tips and practical advice to help you feel more comfortable with digital tools every day."
+    }
+  },
+  "guidedPath": {
+    "pageTitle": "Guided path",
+    "emptyState": "No question configured",
+    "errorState": {
+      "title": "The guided path is unavailable",
+      "message": "We cannot display the next step at the moment.",
+      "backToResources": "Back to resources"
+    },
+    "progress": {
+      "label": "Question {{current}} of {{total}}",
+      "ariaLabel": "Guided path progress",
+      "ariaValueText": "Question {{current}} of {{total}}"
+    },
+    "actions": {
+      "restart": "Start again"
+    },
+    "questions": {
+      "q1-intention": {
+        "text": "What do you need?",
+        "subText": "Choose what best matches your situation.",
+        "responses": {
+          "q1-r1": "Complete an administrative procedure",
+          "q1-r2": "Manage my health",
+          "q1-r3": "Manage my money or bank",
+          "q1-r4": "Communicate by email or message",
+          "q1-r5": "Get around or plan a trip",
+          "q1-r6": "Protect myself online",
+          "q1-r7": "I don't know"
+        }
+      },
+      "q2-action-administratif": {
+        "text": "What would you like to do?",
+        "subText": "Choose the action that best matches your need.",
+        "responses": {
+          "q2a-r1": "Create an account",
+          "q2a-r2": "Log in",
+          "q2a-r5": "View my information",
+          "q2a-r3": "Download a document",
+          "q2a-r4": "Send a document",
+          "q2a-r7": "Book an appointment",
+          "q2a-r6": "I don't know"
+        }
+      },
+      "q2-action-sante": {
+        "text": "What would you like to do?",
+        "subText": "Choose the action that best matches your need.",
+        "responses": {
+          "q2s-r1": "Create an account",
+          "q2s-r2": "Log in",
+          "q2s-r5": "View my information",
+          "q2s-r3": "Download a document",
+          "q2s-r7": "Send a document",
+          "q2s-r4": "Book an appointment",
+          "q2s-r6": "I don't know"
+        }
+      },
+      "q2-action-banque": {
+        "text": "What would you like to do?",
+        "subText": "Choose the action that best matches your need.",
+        "responses": {
+          "q2b-r1": "Install an app",
+          "q2b-r2": "Log in",
+          "q2b-r3": "View my accounts",
+          "q2b-r6": "Download a document",
+          "q2b-r7": "Protect my access",
+          "q2b-r4": "I want to make a transaction",
+          "q2b-r5": "I don't know"
+        }
+      },
+      "q2-action-email": {
+        "text": "What would you like to do?",
+        "subText": "Choose the action that best matches your need.",
+        "responses": {
+          "q2e-r1": "Create an account",
+          "q2e-r2": "Log in",
+          "q2e-r3": "Send a message or document",
+          "q2e-r4": "Receive a message or document",
+          "q2e-r5": "Install an email app",
+          "q2e-r7": "Use an email app",
+          "q2e-r6": "I don't know"
+        }
+      },
+      "q2-action-deplacement": {
+        "text": "What would you like to do?",
+        "subText": "Choose the action that best matches your need.",
+        "responses": {
+          "q2d-r3": "View a route",
+          "q2d-r1": "Book",
+          "q2d-r2": "Buy a ticket",
+          "q2d-r5": "Use a travel app",
+          "q2d-r4": "I don't know"
+        }
+      },
+      "q2-action-securite": {
+        "text": "What would you like to do?",
+        "subText": "Choose the action that best matches your need.",
+        "responses": {
+          "q2sec-r1": "Protect myself from scams",
+          "q2sec-r2": "Set up protection",
+          "q2sec-r3": "Back up my data",
+          "q2sec-r4": "View security information",
+          "q2sec-r5": "I don't know"
+        }
+      },
+      "q2-action-generique": {
+        "text": "What would you like to do?",
+        "subText": "Choose what is closest to your need.",
+        "responses": {
+          "q2g-r1": "Create an account",
+          "q2g-r2": "Log in",
+          "q2g-r3": "Download",
+          "q2g-r4": "Send",
+          "q2g-r5": "Install",
+          "q2g-r7": "Configure",
+          "q2g-r6": "I don't know"
+        }
+      },
+      "q3-device": {
+        "text": "What device are you using?",
+        "subText": "Choose the one you use.",
+        "responses": {
+          "q3-r1": "Phone or Tablet",
+          "q3-r2": "Computer",
+          "q3-r3": "I don't know"
+        }
+      }
+    }
+  },
+  "fichePage": {
+    "pageTitle": "Guide: {{title}}",
+    "notFound": {
+      "title": "Guide not found",
+      "description": "This guide does not exist or is not currently available.",
+      "backToResources": "Back to resources"
+    },
+    "video": {
+      "iframeTitle": "Video: {{title}} (subtitles enabled if available)",
+      "subtitlesInfo": "Subtitles are enabled automatically if the video provides them.",
+      "by": "Video by"
+    },
+    "aria": {
+      "loadVideo": "Click to load the video",
+      "authorExternal": "{{author}} (new window)"
+    }
+  },
+  "actionsConcretes": {
+    "title": "What would you like to do?",
+    "actions": {
+      "caf": "Go to the CAF website",
+      "franceConnect": "Log in with FranceConnect",
+      "emails": "Read my emails",
+      "envoyerDocument": "Send a document",
+      "scanner": "Scan a document",
+      "doctolib": "Book an appointment on Doctolib",
+      "gps": "Use GPS navigation"
+    },
+    "aria": {
+      "openFiche": "Open the guide: {{label}}"
+    }
+  },
+  "fiches": {
+    "se-connecter-a-son-compte-caf": {
+      "titre": "Log in to your CAF account",
+      "description": "Log in to your CAF account to view and manage your file."
+    }
+  },
+  "audio": {
+    "speech": {
+      "optionsIntro": "The options are:",
+      "option": "Option {{n}}: {{text}}"
+    },
+    "ui": {
+      "listenQuestion": "Read the Question",
+      "stopReading": "Stop reading",
+      "ariaListenQuestion": "Read the Question and the Options",
+      "listenPage": "Read the page",
+      "listenExplanation": "Listen to the explanation",
+      "stopAudio": "Stop the audio",
+      "listenItem": "Listen: {{label}}",
+      "reading": "Reading: {{text}}",
+      "readingSummary": "Reading: summary of {{title}}"
+    }
+  },
+  "lftLab": {
+    "pageTitle": "LFT-Lab",
+    "hero": {
+      "title": "LFT-Lab",
+      "subtitle": "The social innovation laboratory of La Formation Pour Tous, as well as its experimentation space.",
+      "supportAria": "With technology support from ElevenLabs"
+    },
+    "introduction": {
+      "label": "THE LABORATORY",
+      "title": "Innovating with the field,\nnot in its place.",
+      "paragraphs": [
+        "We develop, test and document social innovation projects designed with non-profits, institutions, professionals and committed field actors.",
+        "Our goal: turn real-world issues into concrete, accessible and useful solutions."
+      ],
+      "support": {
+        "label": "TECHNOLOGY SUPPORT",
+        "title": "ElevenLabs Impact Program",
+        "description": "La Formation pour tous receives support from ElevenLabs through its Impact Program. Its text-to-speech technologies will notably be explored within LFT-Lab to develop accessible, multilingual audio learning content, as well as future voice assistants designed to help people with everyday digital tasks, among other uses.",
+        "cta": "Discover ElevenLabs",
+        "ctaAria": "Discover ElevenLabs (new window)",
+        "logoAlt": "ElevenLabs",
+        "linkAria": "Visit the ElevenLabs website (opens in a new window)"
+      }
+    },
+    "approach": {
+      "label": "Our approach",
+      "title": "Three pillars for useful experimentation",
+      "items": [
+        {
+          "title": "Co-build",
+          "description": "With non-profits, professionals, committed companies and beneficiaries."
+        },
+        {
+          "title": "Experiment",
+          "description": "Rapid prototyping, field testing and continuous improvement."
+        },
+        {
+          "title": "Document",
+          "description": "Manifestos, blueprints, white papers and lessons learned."
+        }
+      ]
+    },
+    "projects": {
+      "label": "Experiments",
+      "title": "Current experiments",
+      "demoAria": "Discover the project demo for {{title}} (new window)",
+      "items": [
+        {
+          "badge": "Pilot project",
+          "title": "Observatoire du Climat Relationnel",
+          "imageAlt": "Plus Jamais Ça - Stop au harcèlement, partner of the Observatoire du Climat Relationnel project",
+          "description": [
+            "Developed with the non-profit Plus Jamais Ça - Stop au harcèlement, the Observatoire du Climat Relationnel is an anonymous and caring digital tool designed to help identify weak signals that may be linked to harassment, school bullying or cyberbullying.",
+            "The project is based on a preventive, educational approach that respects the confidentiality of the people concerned."
+          ],
+          "button": "Discover the project demo",
+          "demoUrl": "https://lfpt-demo101-9f3a.formation-pour-tous.fr/",
+          "note": "Demo version intended to present the project concept and features."
+        }
+      ]
+    },
+    "resources": {
+      "label": "Open resources",
+      "title": "Our open resources",
+      "description": "LFT-Lab gradually documents its experiments to share methods, lessons learned and useful reflections with other field actors.",
+      "items": [
+        {
+          "title": "White Papers",
+          "description": "Strategic documents and in-depth analyses."
+        },
+        {
+          "title": "Blueprints",
+          "description": "Replicable architectures and operational methods."
+        },
+        {
+          "title": "Manifestos",
+          "description": "Ethical frameworks and reflections on usage."
+        }
+      ],
+      "disabledButton": "Document library coming soon"
+    },
+    "method": {
+      "label": "Our method",
+      "title": "A progressive, documented and shareable approach",
+      "steps": [
+        "Identify a field need",
+        "Design with the actors concerned",
+        "Experiment on a small scale",
+        "Assess feedback",
+        "Document lessons learned",
+        "Share freely"
+      ]
+    },
+    "collaboration": {
+      "label": "COLLABORATE",
+      "title": "Building useful solutions\ntogether.",
+      "paragraphs": [
+        "LFT-Lab is based on the belief that the most relevant solutions emerge from collaboration between field actors, non-profits, beneficiaries and professionals.",
+        "Would you like to experiment with an idea or build a project with us?"
+      ],
+      "button": "Contact us",
+      "quote": "Social innovation has value only when it concretely improves the lives of the people concerned."
+    }
+  }
+}

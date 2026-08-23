@@ -1,9 +1,23 @@
 ---
+import type { Locale } from "../types/fiche";
+
+type LocalizedPaths = Partial<Record<Locale, string>>;
+
 interface Props {
-  lang?: string;
+  lang?: Locale;
+  localizedPaths?: LocalizedPaths;
 }
 
-const { lang = "fr" } = Astro.props;
+const {
+  lang = "fr",
+  localizedPaths = {},
+} = Astro.props;
+
+const languagePaths: Record<Locale, string> = {
+  fr: localizedPaths.fr ?? "/fr/",
+  en: localizedPaths.en ?? "/en/",
+  it: localizedPaths.it ?? "/it/",
+};
 ---
 
 <header class="app-navbar">
@@ -56,10 +70,30 @@ const { lang = "fr" } = Astro.props;
           </svg>
         </span>
 
-        <select aria-label="Changer de langue">
-          <option value="fr" selected={lang === "fr"}>Français</option>
-          <option value="en" selected={lang === "en"}>English</option>
-          <option value="it" selected={lang === "it"}>Italiano</option>
+        <select
+          aria-label="Changer de langue"
+          onchange="window.location.href = this.value + window.location.search + window.location.hash"
+        >
+          <option
+            value={languagePaths.fr}
+            selected={lang === "fr"}
+          >
+            Français
+          </option>
+
+          <option
+            value={languagePaths.en}
+            selected={lang === "en"}
+          >
+            English
+          </option>
+
+          <option
+            value={languagePaths.it}
+            selected={lang === "it"}
+          >
+            Italiano
+          </option>
         </select>
       </label>
 
@@ -193,43 +227,43 @@ const { lang = "fr" } = Astro.props;
   }
 
   @media (max-width: 39.99rem) {
-  .app-navbar__back span:last-child {
-    display: none;
-  }
+    .app-navbar__back span:last-child {
+      display: none;
+    }
 
-  .app-navbar__text-size {
-    gap: var(--lft-space-1);
-  }
+    .app-navbar__text-size {
+      gap: var(--lft-space-1);
+    }
 
-  .app-navbar__separator {
-    display: none;
-  }
+    .app-navbar__separator {
+      display: none;
+    }
 
-  .app-navbar__language {
-    width: var(--lft-control-min-height);
-    height: var(--lft-control-min-height);
-    align-items: center;
-    justify-content: center;
-    border: 1px solid var(--lft-color-border);
-    border-radius: var(--lft-radius-md);
-    background: var(--lft-color-surface);
-  }
+    .app-navbar__language {
+      width: var(--lft-control-min-height);
+      height: var(--lft-control-min-height);
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--lft-color-border);
+      border-radius: var(--lft-radius-md);
+      background: var(--lft-color-surface);
+    }
 
-  .app-navbar__language-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--lft-color-heading);
-    pointer-events: none;
-  }
+    .app-navbar__language-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--lft-color-heading);
+      pointer-events: none;
+    }
 
-  .app-navbar__language select {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    opacity: 0;
-    cursor: pointer;
+    .app-navbar__language select {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+    }
   }
-}
 </style>

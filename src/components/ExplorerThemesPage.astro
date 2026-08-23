@@ -1,0 +1,244 @@
+---
+import AppLayout from "../layouts/AppLayout.astro";
+
+import {
+  getCatalogueFiches,
+  getCatalogueSousThemes,
+} from "../lib/catalogueFiches";
+
+import {
+  getExploreThemesTexts,
+  getSousThemeLabel,
+} from "../i18n/common";
+
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props;
+
+const sousThemes = getCatalogueSousThemes(locale);
+const totalFiches = getCatalogueFiches(locale).length;
+const texts = getExploreThemesTexts(locale);
+
+function interpolateCount(
+  text: string,
+  count: number,
+): string {
+  return text.replace("{{count}}", String(count));
+}
+
+function buildResultsPath(
+  locale: Locale,
+  sousTheme: string,
+): string {
+  const base = {
+    fr: "/fr/resultats",
+    en: "/en/results",
+    it: "/it/risultati",
+  }[locale];
+
+  return `${base}?sousTheme=${encodeURIComponent(sousTheme)}`;
+}
+
+function getCountLabel(count: number): string {
+  return count === 1
+    ? texts.count.singular
+    : texts.count.plural;
+}
+---
+
+<AppLayout
+  lang={locale}
+  title={texts.pageTitle}
+  description={interpolateCount(
+    texts.intro,
+    totalFiches,
+  )}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <section class="explorer">
+    <header class="explorer__header">
+      <h1>{texts.pageTitle}</h1>
+
+      <p>
+        {interpolateCount(
+          texts.intro,
+          totalFiches,
+        )}
+      </p>
+    </header>
+
+    <div class="explorer__grid">
+      {
+        sousThemes.map((sousTheme) => (
+          <a
+            class="explorer-card"
+            href={buildResultsPath(
+              locale,
+              sousTheme.id,
+            )}
+          >
+            <div class="explorer-card__content">
+              <h2>
+                {getSousThemeLabel(
+                  locale,
+                  sousTheme.id,
+                )}
+              </h2>
+
+              <p>
+                {sousTheme.count}{" "}
+                {getCountLabel(
+                  sousTheme.count,
+                )}
+              </p>
+            </div>
+
+            <svg
+              class="explorer-card__arrow"
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m13 6 6 6-6 6" />
+            </svg>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</AppLayout>
+
+<style>
+  .explorer {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-mobile))),
+      var(--lft-app-width)
+    );
+    margin-inline: auto;
+    padding-block: var(--lft-space-8);
+  }
+
+  .explorer__header {
+    max-width: 44rem;
+    margin-inline: auto;
+    margin-bottom: var(--lft-space-8);
+    text-align: center;
+  }
+
+  .explorer__header h1 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.15;
+  }
+
+  .explorer__header p {
+    margin:
+      var(--lft-space-4)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  .explorer__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-4);
+  }
+
+  .explorer-card {
+    min-height: 8rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--lft-space-4);
+    padding: var(--lft-space-5);
+    border: 2px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .explorer-card:hover {
+    border-color: var(--lft-color-heading);
+  }
+
+  .explorer-card:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  .explorer-card__content {
+    min-width: 0;
+  }
+
+  .explorer-card h2 {
+    margin: 0;
+    color: var(--lft-color-heading);
+    font-size: 1.125rem;
+    line-height: 1.35;
+  }
+
+  .explorer-card p {
+    margin:
+      var(--lft-space-2)
+      0
+      0;
+    color: var(--lft-color-text-muted);
+    font-size: 0.9375rem;
+  }
+
+  .explorer-card__arrow {
+    flex: 0 0 auto;
+    color: var(--lft-color-heading);
+  }
+
+  @media (min-width: 48rem) {
+    .explorer {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-tablet))),
+        var(--lft-app-width)
+      );
+      padding-block: var(--lft-space-10);
+    }
+
+    .explorer__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .explorer {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-desktop))),
+        var(--lft-app-width)
+      );
+    }
+
+    .explorer__grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>

@@ -1,0 +1,15 @@
+---
+import ExplorerThemesPage from "../../components/ExplorerThemesPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/explorer",
+  en: "/en/explore",
+  it: "/it/esplora",
+} as const;
+---
+
+<ExplorerThemesPage
+  locale="fr"
+  canonicalPath="/fr/explorer"
+  alternatePaths={alternatePaths}
+/>
