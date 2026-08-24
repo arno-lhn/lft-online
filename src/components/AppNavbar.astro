@@ -1,4 +1,5 @@
 ---
+import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
 
 type LocalizedPaths = Partial<Record<Locale, string>>;
@@ -6,23 +7,44 @@ type LocalizedPaths = Partial<Record<Locale, string>>;
 interface Props {
   lang?: Locale;
   localizedPaths?: LocalizedPaths;
+  backPath?: string;
 }
 
 const {
   lang = "fr",
   localizedPaths = {},
+  backPath,
 } = Astro.props;
 
-const languagePaths: Record<Locale, string> = {
-  fr: localizedPaths.fr ?? "/fr/",
-  en: localizedPaths.en ?? "/en/",
-  it: localizedPaths.it ?? "/it/",
+const common = getCommon(lang);
+
+const resourcesPaths: Record<Locale, string> = {
+  fr: "/fr/ressources",
+  en: "/en/resources",
+  it: "/it/risorse",
 };
+
+const languagePaths: Record<Locale, string> = {
+  fr: localizedPaths.fr ?? "/fr",
+  en: localizedPaths.en ?? "/en",
+  it: localizedPaths.it ?? "/it",
+};
+
+const resourcesPath = resourcesPaths[lang];
+
+// Tant qu'aucun précédent logique explicite n'est fourni,
+// le retour reste dans l'univers LFT et revient aux Ressources.
+const logicalBackPath = backPath ?? resourcesPath;
 ---
 
-<header class="app-navbar">
+<header class="app-navbar" data-app-navbar>
   <div class="app-navbar__inner">
-    <a class="app-navbar__back" href={`/${lang}/`}>
+
+    <a
+      class="app-navbar__back"
+      href={logicalBackPath}
+      aria-label={common.appHeader.back}
+    >
       <svg
         aria-hidden="true"
         viewBox="0 0 24 24"
@@ -38,21 +60,49 @@ const languagePaths: Record<Locale, string> = {
         <path d="M12 19l-7-7 7-7" />
       </svg>
 
-      <span>Retour</span>
+      <span>{common.appHeader.back}</span>
     </a>
 
     <div class="app-navbar__actions">
-      <div class="app-navbar__text-size" aria-label="Taille du texte">
-        <button type="button" aria-label="Réduire la taille du texte">− A</button>
-        <button type="button" aria-label="Augmenter la taille du texte">+ A</button>
+
+      <div
+        class="app-navbar__text-size"
+        role="group"
+        aria-label={`${common.appHeader.decreaseText} / ${common.appHeader.increaseText}`}
+      >
+        <button
+          type="button"
+          data-font-decrease
+          aria-label={common.appHeader.decreaseText}
+        >
+          <span aria-hidden="true">−</span>
+          A
+        </button>
+
+        <button
+          type="button"
+          data-font-increase
+          aria-label={common.appHeader.increaseText}
+        >
+          <span aria-hidden="true">+</span>
+          A
+        </button>
       </div>
 
-      <span class="app-navbar__separator" aria-hidden="true"></span>
+      <span
+        class="app-navbar__separator"
+        aria-hidden="true"
+      ></span>
 
       <label class="app-navbar__language">
-        <span class="sr-only">Changer de langue</span>
+        <span class="sr-only">
+          {common.appHeader.changeLanguage}
+        </span>
 
-        <span class="app-navbar__language-icon" aria-hidden="true">
+        <span
+          class="app-navbar__language-icon"
+          aria-hidden="true"
+        >
           <svg
             viewBox="0 0 24 24"
             width="20"
@@ -71,8 +121,8 @@ const languagePaths: Record<Locale, string> = {
         </span>
 
         <select
-          aria-label="Changer de langue"
-          onchange="window.location.href = this.value + window.location.search + window.location.hash"
+          aria-label={common.appHeader.changeLanguage}
+          data-language-select
         >
           <option
             value={languagePaths.fr}
@@ -97,7 +147,12 @@ const languagePaths: Record<Locale, string> = {
         </select>
       </label>
 
-      <a class="app-navbar__home" href={`/${lang}/`} aria-label="Accueil">
+      <a
+        class="app-navbar__home"
+        href={resourcesPath}
+        aria-label={common.appHeader.home}
+        title={common.appHeader.home}
+      >
         <svg
           aria-hidden="true"
           viewBox="0 0 24 24"
@@ -114,9 +169,106 @@ const languagePaths: Record<Locale, string> = {
           <path d="M9 20v-6h6v6" />
         </svg>
       </a>
+
     </div>
   </div>
 </header>
+
+<script>
+  const STORAGE_KEY = "lft:app-font-level";
+
+  const MIN_LEVEL = -2;
+  const MAX_LEVEL = 3;
+
+  const SCALE_BY_LEVEL: Record<number, number> = {
+    [-2]: 0.9,
+    [-1]: 0.95,
+    [0]: 1,
+    [1]: 1.08,
+    [2]: 1.16,
+    [3]: 1.25,
+  };
+
+  const navbar = document.querySelector<HTMLElement>("[data-app-navbar]");
+  const decreaseButton =
+    document.querySelector<HTMLButtonElement>("[data-font-decrease]");
+  const increaseButton =
+    document.querySelector<HTMLButtonElement>("[data-font-increase]");
+  const languageSelect =
+    document.querySelector<HTMLSelectElement>("[data-language-select]");
+
+  function readLevel(): number {
+    const stored = Number.parseInt(
+      sessionStorage.getItem(STORAGE_KEY) ?? "0",
+      10
+    );
+
+    if (Number.isNaN(stored)) {
+      return 0;
+    }
+
+    return Math.min(MAX_LEVEL, Math.max(MIN_LEVEL, stored));
+  }
+
+  let fontLevel = readLevel();
+
+  function applyFontLevel() {
+    const scale = SCALE_BY_LEVEL[fontLevel] ?? 1;
+
+    document.documentElement.style.setProperty(
+      "--lft-app-font-scale",
+      String(scale)
+    );
+
+    sessionStorage.setItem(
+      STORAGE_KEY,
+      String(fontLevel)
+    );
+
+    if (decreaseButton) {
+      decreaseButton.disabled = fontLevel <= MIN_LEVEL;
+    }
+
+    if (increaseButton) {
+      increaseButton.disabled = fontLevel >= MAX_LEVEL;
+    }
+  }
+
+  decreaseButton?.addEventListener("click", () => {
+    if (fontLevel <= MIN_LEVEL) {
+      return;
+    }
+
+    fontLevel -= 1;
+    applyFontLevel();
+  });
+
+  increaseButton?.addEventListener("click", () => {
+    if (fontLevel >= MAX_LEVEL) {
+      return;
+    }
+
+    fontLevel += 1;
+    applyFontLevel();
+  });
+
+  languageSelect?.addEventListener("change", () => {
+    const destination = languageSelect.value;
+
+    window.location.href =
+      destination +
+      window.location.search +
+      window.location.hash;
+  });
+
+  applyFontLevel();
+
+  // La navbar elle-même ne doit pas être agrandie
+  // par l'outil de taille du contenu.
+  if (navbar) {
+    navbar.style.fontSize = "16px";
+  }
+</script>
 
 <style>
   .app-navbar {
@@ -170,6 +322,11 @@ const languagePaths: Record<Locale, string> = {
     background: var(--lft-color-surface);
     color: var(--lft-color-heading);
     cursor: pointer;
+  }
+
+  .app-navbar__text-size button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
   }
 
   .app-navbar__separator {

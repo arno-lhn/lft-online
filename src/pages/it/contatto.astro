@@ -1,0 +1,15 @@
+---
+import ContactPage from "../../components/ContactPage.astro";
+
+const alternatePaths = {
+  fr: "/fr/contact",
+  en: "/en/contact",
+  it: "/it/contatto",
+} as const;
+---
+
+<ContactPage
+  locale="it"
+  canonicalPath="/it/contatto"
+  alternatePaths={alternatePaths}
+/>

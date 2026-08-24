@@ -1,0 +1,236 @@
+---
+import { Image } from "astro:assets";
+import logo from "../assets/logo.png";
+
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+type LocalizedPaths = Partial<Record<Locale, string>>;
+
+interface Props {
+  lang?: Locale;
+  localizedPaths?: LocalizedPaths;
+}
+
+const {
+  lang = "fr",
+  localizedPaths = {},
+} = Astro.props;
+
+const common = getCommon(lang);
+
+const routes = {
+  home: {
+    fr: "/fr",
+    en: "/en",
+    it: "/it",
+  },
+  about: {
+    fr: "/fr/a-propos",
+    en: "/en/about",
+    it: "/it/chi-siamo",
+  },
+  committee: {
+    fr: "/fr/comite-pedagogique",
+    en: "/en/committee",
+    it: "/it/comitato-pedagogico",
+  },
+  lftLab: {
+    fr: "/fr/lft-lab",
+    en: "/en/lft-lab",
+    it: "/it/lft-lab",
+  },
+  contact: {
+    fr: "/fr/contact",
+    en: "/en/contact",
+    it: "/it/contatto",
+  },
+} satisfies Record<string, Record<Locale, string>>;
+
+const languagePaths: Record<Locale, string> = {
+  fr: localizedPaths.fr ?? routes.home.fr,
+  en: localizedPaths.en ?? routes.home.en,
+  it: localizedPaths.it ?? routes.home.it,
+};
+
+const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
+---
+
+<header class="site-header">
+  <div class="site-header__inner">
+
+    <a
+      class="site-header__logo"
+      href={routes.home[lang]}
+      aria-label={common.site.name}
+    >
+      <Image
+        src={logo}
+        alt={common.site.name}
+        loading="eager"
+        fetchpriority="high"
+      />
+    </a>
+
+    <nav
+      class="site-header__nav"
+      aria-label={common.accessibility.navigation}
+    >
+      <a href={routes.about[lang]}>
+        {common.navigation.about}
+      </a>
+
+      <a
+        href={blogUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {common.navigation.blog}
+      </a>
+
+      <a href={routes.committee[lang]}>
+        {common.navigation.pedagogicalCommittee}
+      </a>
+
+      <a href={routes.lftLab[lang]}>
+        {common.navigation.lftLab}
+      </a>
+
+      <a href={routes.contact[lang]}>
+        {common.navigation.contact}
+      </a>
+      
+      <a
+        href="https://www.helloasso.com/associations/la-formation-pour-tous/formulaires/1"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {common.navigation.donation}
+      </a>
+    </nav>
+
+    <label class="site-header__language">
+      <span class="sr-only">
+        {common.appHeader.changeLanguage}
+      </span>
+
+      <select
+        aria-label={common.appHeader.changeLanguage}
+        onchange="window.location.href = this.value + window.location.search + window.location.hash"
+      >
+        <option
+          value={languagePaths.fr}
+          selected={lang === "fr"}
+        >
+          Français
+        </option>
+
+        <option
+          value={languagePaths.en}
+          selected={lang === "en"}
+        >
+          English
+        </option>
+
+        <option
+          value={languagePaths.it}
+          selected={lang === "it"}
+        >
+          Italiano
+        </option>
+      </select>
+    </label>
+
+  </div>
+</header>
+
+<style>
+  .site-header {
+    width: 100%;
+    background: var(--lft-color-surface);
+    border-bottom: 1px solid var(--lft-color-border);
+  }
+
+  .site-header__inner {
+    width: min(
+      calc(100% - (2 * var(--lft-page-padding-mobile))),
+      var(--lft-app-width)
+    );
+    min-height: 4rem;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--lft-space-4);
+  }
+
+  .site-header__logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+
+  .site-header__logo img {
+    display: block;
+    width: auto;
+    height: 2.5rem;
+  }
+
+  .site-header__nav {
+    display: flex;
+    align-items: center;
+    gap: var(--lft-space-3);
+  }
+
+  .site-header__nav a {
+    color: var(--lft-color-heading);
+    font-size: 0.9rem;
+    font-weight: var(--lft-font-weight-semibold);
+    text-decoration: none;
+  }
+
+  .site-header__language select {
+    min-height: var(--lft-control-min-height);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    color: var(--lft-color-heading);
+    cursor: pointer;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  @media (min-width: 48rem) {
+    .site-header__inner {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-tablet))),
+        var(--lft-app-width)
+      );
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .site-header__inner {
+      width: min(
+        calc(100% - (2 * var(--lft-page-padding-desktop))),
+        var(--lft-app-width)
+      );
+    }
+  }
+
+  @media (max-width: 47.99rem) {
+    .site-header__nav {
+      display: none;
+    }
+  }
+</style>

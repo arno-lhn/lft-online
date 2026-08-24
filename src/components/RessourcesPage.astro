@@ -23,6 +23,12 @@ const explorerPaths: Record<Locale, string> = {
   en: "/en/explore",
   it: "/it/esplora",
 };
+
+const homePaths: Record<Locale, string> = {
+  fr: "/fr",
+  en: "/en",
+  it: "/it",
+};
 ---
 
 <AppLayout
@@ -31,6 +37,7 @@ const explorerPaths: Record<Locale, string> = {
   description={common.site.baseline}
   canonicalPath={canonicalPath}
   alternatePaths={alternatePaths}
+  backPath={homePaths[locale]}
 >
   <main id="main-content" class="resources-page">
     <div class="resources-page__container">

@@ -1,0 +1,45 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+
+import type { Locale } from "../types/fiche";
+
+type AlternatePaths = Partial<Record<Locale, string>>;
+
+interface Props {
+  title?: string;
+  lang?: Locale;
+  description?: string;
+  canonicalPath?: string;
+  alternatePaths?: AlternatePaths;
+  robots?: string;
+}
+
+const {
+  title = "La Formation pour tous",
+  lang = "fr",
+  description = "Des ressources simples pour agir dans le numérique.",
+  canonicalPath,
+  alternatePaths = {},
+  robots = "index, follow",
+} = Astro.props;
+---
+
+<BaseLayout
+  title={title}
+  lang={lang}
+  description={description}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+  robots={robots}
+>
+  <SiteHeader
+    lang={lang}
+    localizedPaths={alternatePaths}
+  />
+
+  <slot />
+  <SiteFooter lang={lang} />
+
+</BaseLayout>
