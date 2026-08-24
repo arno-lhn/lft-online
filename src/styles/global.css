@@ -23,6 +23,14 @@ body {
   color: var(--lft-color-text);
 }
 
+:root {
+  --lft-app-font-scale: 1;
+}
+
+.lft-app-content {
+  font-size: calc(1rem * var(--lft-app-font-scale));
+}
+
 img,
 picture,
 video,

@@ -1,0 +1,1227 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  canonicalPath: string;
+  alternatePaths: Record<Locale, string>;
+}
+
+const {
+  locale,
+  canonicalPath,
+  alternatePaths,
+} = Astro.props as Props;
+
+const texts = {
+  fr: {
+    title: "Contactez-nous, discutons ensemble.",
+    introduction:
+      "Choisissez le sujet de votre message pour accéder directement au formulaire adapté.",
+
+    choices: {
+      contribution: {
+        title: "Contribuer à un contenu pédagogique",
+        description:
+          "Suggérez un sujet, une ressource ou un contenu que vous souhaiteriez retrouver sur La Formation pour tous.",
+      },
+      follow: {
+        title: "Suivre La Formation pour tous",
+        description:
+          "Recevez par email les principales actualités et évolutions de l'association.",
+      },
+      project: {
+        title: "Parler de mon projet",
+        description:
+          "Présentez-nous votre besoin afin que nous puissions échanger sur une intervention ou un projet.",
+      },
+      partnership: {
+        title: "Devenir partenaire",
+        description:
+          "Vous représentez une structure et souhaitez imaginer une collaboration avec La Formation pour tous.",
+      },
+    },
+
+    fields: {
+      firstName: "Prénom",
+      lastName: "Nom",
+      email: "Adresse email",
+      phone: "Téléphone",
+      contentSubject: "Sujet ou contenu pédagogique souhaité",
+      message: "Votre message",
+      profile: "Vous êtes",
+      professional: "Professionnel",
+      individual: "Particulier",
+      need: "Type de besoin",
+      projectDescription: "Décrivez-nous brièvement votre projet",
+      specificTopic: "Sujet de l'intervention spécifique",
+    },
+
+    needs: {
+      placeholder: "Sélectionnez un besoin",
+      occasional: "Intervention ponctuelle",
+      workshop: "Atelier thématique",
+      masterclass: "Masterclass de découverte et sensibilisation",
+      elearning: "Parcours e-learning",
+      specific: "Intervention spécifique",
+    },
+
+    specificTopics: {
+      placeholder: "Sélectionnez un sujet",
+      ai: "L'IA pour tous",
+      disconnection: "Les enjeux de la déconnexion numérique",
+      cybersecurity: "Se protéger à l'ère du numérique",
+    },
+
+    consent:
+      "Je souhaite recevoir par email des informations sur les actualités et l'évolution de l'association La Formation pour tous.",
+
+    submit: "Envoyer ma demande",
+    required: "Champs obligatoires",
+
+    feedback: {
+      sending: "Envoi en cours…",
+      success:
+        "Votre message a bien été envoyé. Merci, nous reviendrons vers vous prochainement.",
+      error:
+        "Votre message n'a pas pu être envoyé. Vérifiez les informations saisies et réessayez.",
+      technicalError:
+        "Une erreur technique est survenue. Merci de réessayer dans quelques instants.",
+    },
+  },
+
+  en: {
+    title: "Contact us, let's talk.",
+    introduction:
+      "Choose the subject of your message to access the appropriate form.",
+
+    choices: {
+      contribution: {
+        title: "Contribute to educational content",
+        description:
+          "Suggest a topic, resource or content you would like to find on La Formation pour tous.",
+      },
+      follow: {
+        title: "Follow La Formation pour tous",
+        description:
+          "Receive the main news and updates from the association by email.",
+      },
+      project: {
+        title: "Talk about my project",
+        description:
+          "Tell us about your needs so we can discuss an intervention or project.",
+      },
+      partnership: {
+        title: "Become a partner",
+        description:
+          "You represent an organisation and would like to explore a collaboration with La Formation pour tous.",
+      },
+    },
+
+    fields: {
+      firstName: "First name",
+      lastName: "Last name",
+      email: "Email address",
+      phone: "Phone",
+      contentSubject: "Desired educational topic or content",
+      message: "Your message",
+      profile: "You are",
+      professional: "Professional",
+      individual: "Individual",
+      need: "Type of need",
+      projectDescription: "Briefly describe your project",
+      specificTopic: "Specific intervention topic",
+    },
+
+    needs: {
+      placeholder: "Select a need",
+      occasional: "One-off intervention",
+      workshop: "Thematic workshop",
+      masterclass: "Discovery and awareness masterclass",
+      elearning: "E-learning programme",
+      specific: "Specific intervention",
+    },
+
+    specificTopics: {
+      placeholder: "Select a topic",
+      ai: "AI for everyone",
+      disconnection: "The challenges of digital disconnection",
+      cybersecurity: "Protecting yourself in the digital age",
+    },
+
+    consent:
+      "I would like to receive information by email about the news and development of La Formation pour tous.",
+
+    submit: "Send my request",
+    required: "Required fields",
+
+    feedback: {
+      sending: "Sending…",
+      success:
+        "Your message has been sent successfully. Thank you, we will get back to you soon.",
+      error:
+        "Your message could not be sent. Please check the information provided and try again.",
+      technicalError:
+        "A technical error occurred. Please try again in a few moments.",
+    },
+  },
+
+  it: {
+    title: "Contattaci, parliamone insieme.",
+    introduction:
+      "Scegli l'argomento del tuo messaggio per accedere direttamente al modulo più adatto.",
+
+    choices: {
+      contribution: {
+        title: "Contribuire a un contenuto didattico",
+        description:
+          "Suggerisci un argomento, una risorsa o un contenuto che vorresti trovare su La Formation pour tous.",
+      },
+      follow: {
+        title: "Seguire La Formation pour tous",
+        description:
+          "Ricevi via email le principali notizie e gli aggiornamenti dell'associazione.",
+      },
+      project: {
+        title: "Parlare del mio progetto",
+        description:
+          "Presentaci le tue esigenze per discutere insieme un intervento o un progetto.",
+      },
+      partnership: {
+        title: "Diventare partner",
+        description:
+          "Rappresenti un'organizzazione e desideri valutare una collaborazione con La Formation pour tous.",
+      },
+    },
+
+    fields: {
+      firstName: "Nome",
+      lastName: "Cognome",
+      email: "Indirizzo email",
+      phone: "Telefono",
+      contentSubject: "Argomento o contenuto didattico desiderato",
+      message: "Il tuo messaggio",
+      profile: "Sei",
+      professional: "Professionista",
+      individual: "Privato",
+      need: "Tipo di esigenza",
+      projectDescription: "Descrivi brevemente il tuo progetto",
+      specificTopic: "Argomento dell'intervento specifico",
+    },
+
+    needs: {
+      placeholder: "Seleziona un'esigenza",
+      occasional: "Intervento occasionale",
+      workshop: "Workshop tematico",
+      masterclass: "Masterclass di scoperta e sensibilizzazione",
+      elearning: "Percorso e-learning",
+      specific: "Intervento specifico",
+    },
+
+    specificTopics: {
+      placeholder: "Seleziona un argomento",
+      ai: "L'IA per tutti",
+      disconnection: "Le sfide della disconnessione digitale",
+      cybersecurity: "Proteggersi nell'era digitale",
+    },
+
+    consent:
+      "Desidero ricevere via email informazioni sulle attività e sull'evoluzione dell'associazione La Formation pour tous.",
+
+    submit: "Invia la mia richiesta",
+    required: "Campi obbligatori",
+
+    feedback: {
+      sending: "Invio in corso…",
+      success:
+        "Il tuo messaggio è stato inviato correttamente. Grazie, ti risponderemo al più presto.",
+      error:
+        "Non è stato possibile inviare il messaggio. Controlla le informazioni inserite e riprova.",
+      technicalError:
+        "Si è verificato un errore tecnico. Riprova tra qualche istante.",
+    },
+  },
+} as const;
+
+const contactEndpoint =
+  import.meta.env.PUBLIC_CONTACT_ENDPOINT ?? "/api/contact.php";
+
+const t = texts[locale];
+---
+
+<SiteLayout
+  lang={locale}
+  title={t.title}
+  description={t.introduction}
+  canonicalPath={canonicalPath}
+  alternatePaths={alternatePaths}
+>
+  <main id="main-content" class="contact-page">
+    <div class="contact-page__container">
+
+      <header class="contact-page__header">
+        <h1>{t.title}</h1>
+
+        <p>
+          {t.introduction}
+        </p>
+      </header>
+
+      <form
+        class="contact-form"
+        method="post"
+        action="{contactEndpoint}"
+        data-contact-form
+        data-sending-text={t.feedback.sending}
+        data-success-text={t.feedback.success}
+        data-error-text={t.feedback.error}
+        data-technical-error-text={t.feedback.technicalError}
+      >
+        <fieldset class="contact-choices">
+          <legend class="sr-only">{t.introduction}</legend>
+
+          <label class="contact-choice">
+            <input
+              type="radio"
+              name="contact_type"
+              value="contribution"
+              required
+            />
+
+            <span class="contact-choice__content">
+              <strong>{t.choices.contribution.title}</strong>
+              <span>{t.choices.contribution.description}</span>
+            </span>
+          </label>
+
+          <label class="contact-choice">
+            <input
+              type="radio"
+              name="contact_type"
+              value="follow"
+            />
+
+            <span class="contact-choice__content">
+              <strong>{t.choices.follow.title}</strong>
+              <span>{t.choices.follow.description}</span>
+            </span>
+          </label>
+
+          <label class="contact-choice">
+            <input
+              type="radio"
+              name="contact_type"
+              value="project"
+            />
+
+            <span class="contact-choice__content">
+              <strong>{t.choices.project.title}</strong>
+              <span>{t.choices.project.description}</span>
+            </span>
+          </label>
+
+          <label class="contact-choice">
+            <input
+              type="radio"
+              name="contact_type"
+              value="partnership"
+            />
+
+            <span class="contact-choice__content">
+              <strong>{t.choices.partnership.title}</strong>
+              <span>{t.choices.partnership.description}</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <!-- Contribution -->
+        <section
+          class="contact-panel"
+          data-contact-panel="contribution"
+          hidden
+        >
+          <div class="form-field">
+            <label for="contribution-email">
+              {t.fields.email} *
+            </label>
+
+            <input
+              id="contribution-email"
+              type="email"
+              name="contribution_email"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="content-subject">
+              {t.fields.contentSubject} *
+            </label>
+
+            <input
+              id="content-subject"
+              type="text"
+              name="content_subject"
+              maxlength="200"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="contribution-message">
+              {t.fields.message}
+            </label>
+
+            <textarea
+              id="contribution-message"
+              name="contribution_message"
+              rows="6"
+              maxlength="3000"
+            ></textarea>
+          </div>
+        </section>
+
+        <!-- Suivre LFT -->
+        <section
+          class="contact-panel"
+          data-contact-panel="follow"
+          hidden
+        >
+          <div class="form-field">
+            <label for="follow-email">
+              {t.fields.email} *
+            </label>
+
+            <input
+              id="follow-email"
+              type="email"
+              name="follow_email"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <label class="form-consent">
+            <input
+              type="checkbox"
+              name="follow_consent"
+              value="yes"
+              required
+            />
+
+            <span>
+              {t.consent}
+            </span>
+          </label>
+        </section>
+
+        <!-- Projet -->
+        <section
+          class="contact-panel"
+          data-contact-panel="project"
+          hidden
+        >
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="project-first-name">
+                {t.fields.firstName} *
+              </label>
+
+              <input
+                id="project-first-name"
+                type="text"
+                name="project_first_name"
+                autocomplete="given-name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="project-last-name">
+                {t.fields.lastName} *
+              </label>
+
+              <input
+                id="project-last-name"
+                type="text"
+                name="project_last_name"
+                autocomplete="family-name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="project-email">
+                {t.fields.email} *
+              </label>
+
+              <input
+                id="project-email"
+                type="email"
+                name="project_email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="project-phone">
+                {t.fields.phone} *
+              </label>
+
+              <input
+                id="project-phone"
+                type="tel"
+                name="project_phone"
+                autocomplete="tel"
+                required
+              />
+            </div>
+          </div>
+
+          <fieldset class="form-field">
+            <legend>
+              {t.fields.profile} *
+            </legend>
+
+            <div class="form-radio-group">
+              <label>
+                <input
+                  type="radio"
+                  name="project_profile"
+                  value="professional"
+                  required
+                />
+                {t.fields.professional}
+              </label>
+
+              <label>
+                <input
+                  type="radio"
+                  name="project_profile"
+                  value="individual"
+                />
+                {t.fields.individual}
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-field">
+            <label for="project-need">
+              {t.fields.need} *
+            </label>
+
+            <select
+              id="project-need"
+              name="project_need"
+              required
+              data-project-need
+            >
+              <option value="">
+                {t.needs.placeholder}
+              </option>
+
+              <option value="occasional">
+                {t.needs.occasional}
+              </option>
+
+              <option value="workshop">
+                {t.needs.workshop}
+              </option>
+
+              <option value="masterclass">
+                {t.needs.masterclass}
+              </option>
+
+              <option value="elearning">
+                {t.needs.elearning}
+              </option>
+
+              <option value="specific">
+                {t.needs.specific}
+              </option>
+            </select>
+          </div>
+
+          <div
+            class="form-field"
+            data-specific-topic
+            hidden
+          >
+            <label for="specific-topic">
+              {t.fields.specificTopic} *
+            </label>
+
+            <select
+              id="specific-topic"
+              name="specific_topic"
+            >
+              <option value="">
+                {t.specificTopics.placeholder}
+              </option>
+
+              <option value="ai-for-all">
+                {t.specificTopics.ai}
+              </option>
+
+              <option value="digital-disconnection">
+                {t.specificTopics.disconnection}
+              </option>
+
+              <option value="digital-protection">
+                {t.specificTopics.cybersecurity}
+              </option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="project-description">
+              {t.fields.projectDescription} *
+            </label>
+
+            <textarea
+              id="project-description"
+              name="project_description"
+              rows="7"
+              maxlength="4000"
+              required
+            ></textarea>
+          </div>
+        </section>
+
+        <!-- Partenariat -->
+        <section
+          class="contact-panel"
+          data-contact-panel="partnership"
+          hidden
+        >
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="partnership-first-name">
+                {t.fields.firstName} *
+              </label>
+
+              <input
+                id="partnership-first-name"
+                type="text"
+                name="partnership_first_name"
+                autocomplete="given-name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="partnership-last-name">
+                {t.fields.lastName} *
+              </label>
+
+              <input
+                id="partnership-last-name"
+                type="text"
+                name="partnership_last_name"
+                autocomplete="family-name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="partnership-email">
+                {t.fields.email} *
+              </label>
+
+              <input
+                id="partnership-email"
+                type="email"
+                name="partnership_email"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="partnership-phone">
+                {t.fields.phone}
+              </label>
+
+              <input
+                id="partnership-phone"
+                type="tel"
+                name="partnership_phone"
+                autocomplete="tel"
+              />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="partnership-message">
+              {t.fields.message} *
+            </label>
+
+            <textarea
+              id="partnership-message"
+              name="partnership_message"
+              rows="7"
+              maxlength="4000"
+              required
+            ></textarea>
+          </div>
+        </section>
+
+        <div
+          class="contact-form__footer"
+          data-contact-footer
+          hidden
+        >
+          <p class="contact-form__required">
+            * {t.required}
+          </p>
+
+          <button
+            type="submit"
+            data-submit-button
+          >
+            <span data-submit-label>
+              {t.submit}
+            </span>
+          </button>
+        </div>
+
+        <div
+          class="contact-form__feedback"
+          data-contact-feedback
+          role="status"
+          aria-live="polite"
+          tabindex="-1"
+          hidden
+        ></div>
+
+        <div
+          class="form-honeypot"
+          aria-hidden="true"
+        >
+          <label for="website">
+            Website
+          </label>
+
+          <input
+            id="website"
+            type="text"
+            name="website"
+            tabindex="-1"
+            autocomplete="off"
+          />
+        </div>
+
+      </form>
+    </div>
+  </main>
+</SiteLayout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>(
+    "[data-contact-form]"
+  );
+
+  if (form) {
+    const contactForm = form;
+
+    const typeInputs =
+      contactForm.querySelectorAll<HTMLInputElement>(
+        'input[name="contact_type"]'
+      );
+
+    const panels =
+      contactForm.querySelectorAll<HTMLElement>(
+        "[data-contact-panel]"
+      );
+
+    const footer =
+      contactForm.querySelector<HTMLElement>(
+        "[data-contact-footer]"
+      );
+
+    const projectNeed =
+      contactForm.querySelector<HTMLSelectElement>(
+        "[data-project-need]"
+      );
+
+    const specificTopicWrapper =
+      contactForm.querySelector<HTMLElement>(
+        "[data-specific-topic]"
+      );
+
+    const specificTopicSelect =
+      specificTopicWrapper?.querySelector<HTMLSelectElement>(
+        "select"
+      );
+
+    const submitButton =
+      contactForm.querySelector<HTMLButtonElement>(
+        "[data-submit-button]"
+      );
+
+    const submitLabel =
+      contactForm.querySelector<HTMLElement>(
+        "[data-submit-label]"
+      );
+
+    const feedback =
+      contactForm.querySelector<HTMLElement>(
+        "[data-contact-feedback]"
+      );
+
+    function setPanelEnabled(
+      panel: HTMLElement,
+      enabled: boolean
+    ) {
+      panel.hidden = !enabled;
+
+      const fields =
+        panel.querySelectorAll<
+          HTMLInputElement |
+          HTMLSelectElement |
+          HTMLTextAreaElement
+        >("input, select, textarea");
+
+      fields.forEach((field) => {
+        field.disabled = !enabled;
+      });
+    }
+
+    function updateContactType() {
+      const selected =
+        contactForm.querySelector<HTMLInputElement>(
+          'input[name="contact_type"]:checked'
+        );
+
+      const selectedType = selected?.value;
+
+      panels.forEach((panel) => {
+        setPanelEnabled(
+          panel,
+          panel.dataset.contactPanel === selectedType
+        );
+      });
+
+      if (footer) {
+        footer.hidden = !selectedType;
+      }
+
+      if (feedback) {
+        feedback.hidden = true;
+        feedback.textContent = "";
+        feedback.classList.remove(
+          "contact-form__feedback--success",
+          "contact-form__feedback--error"
+        );
+      }
+
+      updateSpecificTopic();
+    }
+
+    function updateSpecificTopic() {
+      if (
+        !projectNeed ||
+        !specificTopicWrapper ||
+        !specificTopicSelect
+      ) {
+        return;
+      }
+
+      const projectPanelActive =
+        !projectNeed.disabled;
+
+      const isSpecific =
+        projectPanelActive &&
+        projectNeed.value === "specific";
+
+      specificTopicWrapper.hidden = !isSpecific;
+      specificTopicSelect.disabled = !isSpecific;
+      specificTopicSelect.required = isSpecific;
+
+      if (!isSpecific) {
+        specificTopicSelect.value = "";
+      }
+    }
+
+    panels.forEach((panel) => {
+      setPanelEnabled(panel, false);
+    });
+
+    typeInputs.forEach((input) => {
+      input.addEventListener(
+        "change",
+        updateContactType
+      );
+    });
+
+    projectNeed?.addEventListener(
+      "change",
+      updateSpecificTopic
+    );
+
+    contactForm.addEventListener(
+      "submit",
+      async (event) => {
+        event.preventDefault();
+
+        if (!contactForm.checkValidity()) {
+          contactForm.reportValidity();
+          return;
+        }
+
+        if (
+          !submitButton ||
+          !submitLabel ||
+          !feedback
+        ) {
+          return;
+        }
+
+        const originalLabel =
+          submitLabel.textContent ?? "";
+
+        feedback.hidden = true;
+        feedback.textContent = "";
+        feedback.classList.remove(
+          "contact-form__feedback--success",
+          "contact-form__feedback--error"
+        );
+
+        submitButton.disabled = true;
+
+        submitLabel.textContent =
+          contactForm.dataset.sendingText ??
+          "Envoi en cours…";
+
+        try {
+          const response = await fetch(
+            contactForm.action,
+            {
+              method: "POST",
+              body: new FormData(contactForm),
+              headers: {
+                Accept: "application/json",
+              },
+            }
+          );
+
+          const result = await response.json();
+
+          if (
+            !response.ok ||
+            result.ok !== true
+          ) {
+            feedback.textContent =
+              contactForm.dataset.errorText ??
+              "Une erreur est survenue.";
+
+            feedback.classList.add(
+              "contact-form__feedback--error"
+            );
+
+            feedback.hidden = false;
+            feedback.focus();
+
+            return;
+          }
+
+          feedback.textContent =
+            contactForm.dataset.successText ??
+            "Message envoyé.";
+
+          feedback.classList.add(
+            "contact-form__feedback--success"
+          );
+
+          feedback.hidden = false;
+
+          contactForm.reset();
+
+          panels.forEach((panel) => {
+            setPanelEnabled(panel, false);
+          });
+
+          if (footer) {
+            footer.hidden = true;
+          }
+
+          updateSpecificTopic();
+
+          feedback.focus();
+        } catch (error) {
+          console.error(error);
+
+          feedback.textContent =
+            contactForm.dataset.technicalErrorText ??
+            "Une erreur technique est survenue.";
+
+          feedback.classList.add(
+            "contact-form__feedback--error"
+          );
+
+          feedback.hidden = false;
+          feedback.focus();
+        } finally {
+          submitButton.disabled = false;
+          submitLabel.textContent = originalLabel;
+        }
+      }
+    );
+  }
+</script>
+
+<style>
+  .contact-page {
+    padding:
+      clamp(3rem, 8vw, 5rem)
+      var(--lft-page-padding-mobile);
+  }
+
+  .contact-page__container {
+    width: 100%;
+    max-width: 58rem;
+    margin-inline: auto;
+  }
+
+  .contact-page__header {
+    max-width: 46rem;
+    margin-bottom: var(--lft-space-8);
+  }
+
+  .contact-page__header h1 {
+    margin-bottom: var(--lft-space-4);
+    font-family: var(--lft-font-display);
+    font-size: clamp(2rem, 5vw, 3rem);
+  }
+
+  .contact-page__header p {
+    color: var(--lft-color-text-muted);
+  }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-8);
+  }
+
+  .contact-choices {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-4);
+  }
+
+  .contact-choice {
+    position: relative;
+    display: block;
+    cursor: pointer;
+  }
+
+  .contact-choice input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .contact-choice__content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-2);
+    padding: var(--lft-space-5);
+    border: 2px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+  }
+
+  .contact-choice__content strong {
+    color: var(--lft-color-heading);
+    font-size: 1rem;
+  }
+
+  .contact-choice__content span {
+    color: var(--lft-color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .contact-choice input:checked +
+  .contact-choice__content {
+    border-color: var(--lft-color-heading);
+  }
+
+  .contact-choice input:focus-visible +
+  .contact-choice__content {
+    outline: 3px solid var(--lft-focus-color);
+    outline-offset: var(--lft-focus-offset);
+  }
+
+  .contact-panel {
+    padding: var(--lft-space-6);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-lg);
+    background: var(--lft-color-surface);
+  }
+
+  .contact-panel[hidden] {
+    display: none;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-5);
+  }
+
+  .form-field {
+    margin: 0 0 var(--lft-space-5);
+    padding: 0;
+    border: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-2);
+  }
+
+  .form-field:last-child {
+    margin-bottom: 0;
+  }
+
+  .form-field label,
+  .form-field legend {
+    color: var(--lft-color-heading);
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    width: 100%;
+    min-height: var(--lft-control-min-height);
+    padding: 0.75rem;
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-background);
+    color: var(--lft-color-text);
+  }
+
+  .form-field textarea {
+    resize: vertical;
+  }
+
+  .form-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .form-radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--lft-space-5);
+  }
+
+  .form-radio-group label,
+  .form-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--lft-space-2);
+  }
+
+  .form-consent input,
+  .form-radio-group input {
+    margin-top: 0.2rem;
+  }
+
+  .contact-form__footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--lft-space-4);
+  }
+
+  .contact-form__footer[hidden] {
+    display: none;
+  }
+
+  .contact-form__required {
+    color: var(--lft-color-text-muted);
+    font-size: 0.875rem;
+  }
+
+  .contact-form__footer button {
+    min-height: var(--lft-control-min-height);
+    padding: 0.8rem 1.5rem;
+    border: 0;
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-heading);
+    color: var(--lft-color-surface);
+    font-weight: var(--lft-font-weight-semibold);
+    cursor: pointer;
+  }
+
+  .contact-form__footer button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+  }
+
+  .contact-form__feedback {
+    padding: var(--lft-space-4);
+    border: 1px solid var(--lft-color-border);
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    line-height: 1.6;
+  }
+
+  .contact-form__feedback[hidden] {
+    display: none;
+  }
+
+  .contact-form__feedback--success {
+    border-color: currentColor;
+  }
+
+  .contact-form__feedback--error {
+    border-color: currentColor;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  @media (min-width: 48rem) {
+    .contact-page {
+      padding-inline: var(--lft-page-padding-tablet);
+    }
+
+    .contact-choices {
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    }
+
+    .form-grid {
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .contact-page {
+      padding-inline: var(--lft-page-padding-desktop);
+    }
+  }
+</style>

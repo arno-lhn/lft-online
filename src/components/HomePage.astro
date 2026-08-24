@@ -1,5 +1,5 @@
 ---
-import AppLayout from "../layouts/AppLayout.astro";
+import SiteLayout from "../layouts/SiteLayout.astro";
 import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
 
@@ -25,7 +25,7 @@ const resourcesPaths: Record<Locale, string> = {
 };
 ---
 
-<AppLayout
+<SiteLayout
   lang={locale}
   title={texts.hero.title}
   description={texts.hero.subtitle}
@@ -89,7 +89,7 @@ const resourcesPaths: Record<Locale, string> = {
       </div>
     </section>
   </main>
-</AppLayout>
+</SiteLayout>
 
 <style>
   .home-hero {

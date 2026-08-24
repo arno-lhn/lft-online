@@ -1,0 +1,108 @@
+---
+import "../styles/global.css";
+
+import type { Locale } from "../types/fiche";
+
+type AlternatePaths = Partial<Record<Locale, string>>;
+
+interface Props {
+  title?: string;
+  lang?: Locale;
+  description?: string;
+  canonicalPath?: string;
+  alternatePaths?: AlternatePaths;
+  robots?: string;
+}
+
+const SITE_URL = "https://formation-pour-tous.fr";
+
+const {
+  title = "La Formation pour tous",
+  lang = "fr",
+  description = "Des ressources simples pour agir dans le numérique.",
+  canonicalPath,
+  alternatePaths = {},
+  robots = "index, follow",
+} = Astro.props;
+
+function cleanPath(path: string): string {
+  const [withoutHash] = path.split("#");
+  const [withoutQuery] = withoutHash.split("?");
+
+  if (withoutQuery.length > 1 && withoutQuery.endsWith("/")) {
+    return withoutQuery.slice(0, -1);
+  }
+
+  return withoutQuery || "/";
+}
+
+function absoluteUrl(path: string): string {
+  if (path.startsWith("http://") || path.startsWith("https://")) {
+    return path;
+  }
+
+  const cleaned = cleanPath(path);
+
+  return `${SITE_URL}${cleaned.startsWith("/") ? cleaned : `/${cleaned}`}`;
+}
+
+const canonicalUrl = canonicalPath
+  ? absoluteUrl(canonicalPath)
+  : undefined;
+
+const xDefaultPath = alternatePaths.fr;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <title>{title}</title>
+
+    <meta
+      name="description"
+      content={description}
+    />
+
+    <meta name="robots" content={robots} />
+
+    {
+      canonicalUrl && (
+        <link
+          rel="canonical"
+          href={canonicalUrl}
+        />
+      )
+    }
+
+    {
+      (["fr", "en", "it"] as const).map((alternateLang) => {
+        const path = alternatePaths[alternateLang];
+
+        return path ? (
+          <link
+            rel="alternate"
+            hreflang={alternateLang}
+            href={absoluteUrl(path)}
+          />
+        ) : null;
+      })
+    }
+
+    {
+      xDefaultPath && (
+        <link
+          rel="alternate"
+          hreflang="x-default"
+          href={absoluteUrl(xDefaultPath)}
+        />
+      )
+    }
+  </head>
+
+  <body>
+    <slot />
+  </body>
+</html>

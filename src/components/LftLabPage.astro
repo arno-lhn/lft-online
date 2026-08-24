@@ -1,7 +1,7 @@
 ---
 import { Image } from "astro:assets";
 
-import AppLayout from "../layouts/AppLayout.astro";
+import SiteLayout from "../layouts/SiteLayout.astro";
 import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
 
@@ -25,7 +25,7 @@ const {
 const texts = getCommon(locale).lftLab;
 ---
 
-<AppLayout
+<SiteLayout
   lang={locale}
   title={texts.pageTitle}
   description={texts.hero.subtitle}
@@ -408,7 +408,7 @@ const texts = getCommon(locale).lftLab;
     </section>
 
   </main>
-</AppLayout>
+</SiteLayout>
 
 <style>
   .lab {
