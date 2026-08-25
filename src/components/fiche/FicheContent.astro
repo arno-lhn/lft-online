@@ -1,6 +1,5 @@
 ---
 import AppLayout from "../../layouts/AppLayout.astro";
-import AppFooter from "../AppFooter.astro";
 import FicheSummary from "./FicheSummary.astro";
 import ServiceSelector from "./ServiceSelector.astro";
 import VideoPlayer from "./VideoPlayer.astro";
@@ -113,6 +112,36 @@ const alternatePaths = props.seoPaths;
 
           <p class="fiche__caption">
             {common.fiche.video.captions}
+
+            {
+              (isMultiService || displayedSource.auteur) && (
+                <span
+                  class="fiche__video-source"
+                  data-video-source
+                  hidden={!displayedSource.auteur}
+                >
+                  {" ("}{common.fiche.video.by}{" "}
+
+                  <a
+                    href={displayedSource.auteurUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    hidden={!displayedSource.auteurUrl}
+                  >
+                    {displayedSource.auteur}
+                  </a>
+
+                  <span
+                    data-video-source-name
+                    hidden={Boolean(displayedSource.auteurUrl)}
+                  >
+                    {displayedSource.auteur}
+                  </span>
+
+                  {")"}
+                </span>
+              )
+            }
           </p>
         </div>
 
@@ -143,11 +172,6 @@ const alternatePaths = props.seoPaths;
     </article>
   </main>
 
-  <AppFooter
-    sourceLabel={common.fiche.video.by}
-    sourceName={displayedSource.auteur}
-    sourceUrl={displayedSource.auteurUrl}
-  />
 </AppLayout>
 
 {
@@ -165,7 +189,7 @@ const alternatePaths = props.seoPaths;
       const description = fiche?.querySelector("[data-fiche-description]");
       const videoPlayer = fiche?.querySelector("[data-video-player]");
       const summary = fiche?.querySelector("[data-fiche-summary]");
-      const footerSource = document.querySelector(".app-footer__source a");
+      const videoSource = fiche?.querySelector("[data-video-source]");
       const serviceStatus = fiche?.querySelector("[data-service-status]");
 
       selector?.addEventListener("change", (event) => {
@@ -209,9 +233,24 @@ const alternatePaths = props.seoPaths;
           }),
         );
 
-        if (footerSource instanceof HTMLAnchorElement) {
-          footerSource.textContent = service.source.auteur;
-          footerSource.href = service.source.auteurUrl;
+        if (videoSource instanceof HTMLElement) {
+          videoSource.hidden = !service.source.auteur;
+
+          const sourceLink = videoSource.querySelector("a");
+          const sourceName = videoSource.querySelector(
+            "[data-video-source-name]",
+          );
+
+          if (sourceLink instanceof HTMLAnchorElement) {
+            sourceLink.textContent = service.source.auteur;
+            sourceLink.href = service.source.auteurUrl;
+            sourceLink.hidden = !service.source.auteurUrl;
+          }
+
+          if (sourceName instanceof HTMLElement) {
+            sourceName.textContent = service.source.auteur;
+            sourceName.hidden = Boolean(service.source.auteurUrl);
+          }
         }
 
         if (serviceStatus instanceof HTMLElement) {
@@ -242,6 +281,11 @@ const alternatePaths = props.seoPaths;
     margin-top: var(--lft-space-2);
     color: var(--lft-color-text-muted);
     font-size: var(--lft-font-size-meta);
+  }
+
+  .fiche__video-source a {
+    color: inherit;
+    font-weight: var(--lft-font-weight-semibold);
   }
 
   .fiche__description {

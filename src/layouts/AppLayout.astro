@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import AppFooter from "../components/AppFooter.astro";
 import AppNavbar from "../components/AppNavbar.astro";
 
 import type { Locale } from "../types/fiche";
@@ -35,14 +36,18 @@ const {
   alternatePaths={alternatePaths}
   robots={robots}
 >
-  <AppNavbar
-    lang={lang}
-    localizedPaths={alternatePaths}
-    backPath={backPath}
-  />
+  <div class="lft-app-shell">
+    <AppNavbar
+      lang={lang}
+      localizedPaths={alternatePaths}
+      backPath={backPath}
+    />
 
-  <div class="lft-app-content">
-    <slot />
+    <div class="lft-app-content">
+      <slot />
+    </div>
+
+    <AppFooter />
   </div>
 
 </BaseLayout>

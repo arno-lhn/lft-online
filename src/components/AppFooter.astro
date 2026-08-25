@@ -1,43 +1,5 @@
----
-interface Props {
-  sourceLabel?: string;
-  sourceName?: string;
-  sourceUrl?: string;
-}
-
-const {
-  sourceLabel,
-  sourceName,
-  sourceUrl,
-} = Astro.props;
-
-const hasSource = sourceLabel && sourceName;
----
-
 <footer class="app-footer">
-  <div class="app-footer__inner">
-    {
-      hasSource && (
-        <p class="app-footer__source">
-          {sourceLabel}{" "}
-
-          {
-            sourceUrl ? (
-              <a
-                href={sourceUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {sourceName}
-              </a>
-            ) : (
-              <span>{sourceName}</span>
-            )
-          }
-        </p>
-      )
-    }
-  </div>
+  <div class="app-footer__inner"></div>
 </footer>
 
 <style>
@@ -56,15 +18,6 @@ const hasSource = sourceLabel && sourceName;
     margin-inline: auto;
     display: flex;
     align-items: center;
-  }
-
-  .app-footer__source {
-    font-size: var(--lft-font-size-meta);
-  }
-
-  .app-footer__source a {
-    color: inherit;
-    font-weight: var(--lft-font-weight-semibold);
   }
 
   @media (min-width: 48rem) {

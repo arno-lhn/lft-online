@@ -37,6 +37,42 @@ const resourcesPath = resourcesPaths[lang];
 const logicalBackPath = backPath ?? resourcesPath;
 ---
 
+<script is:inline>
+  (() => {
+    const STORAGE_KEY = "lft:app-font-level";
+    const MIN_LEVEL = -2;
+    const MAX_LEVEL = 3;
+    const SCALE_STEP = 0.125;
+
+    let level = 0;
+
+    try {
+      const stored = Number.parseInt(
+        sessionStorage.getItem(STORAGE_KEY) ?? "0",
+        10
+      );
+
+      if (!Number.isNaN(stored)) {
+        level = Math.min(MAX_LEVEL, Math.max(MIN_LEVEL, stored));
+      }
+    } catch {
+      level = 0;
+    }
+
+    const scale = 1 + level * SCALE_STEP;
+    const width = scale > 1 ? 100 / scale : 100;
+
+    document.documentElement.style.setProperty(
+      "--lft-app-content-zoom",
+      String(scale)
+    );
+    document.documentElement.style.setProperty(
+      "--lft-app-content-width",
+      `${width}%`
+    );
+  })();
+</script>
+
 <header class="app-navbar" data-app-navbar>
   <div class="app-navbar__inner">
 
@@ -179,15 +215,7 @@ const logicalBackPath = backPath ?? resourcesPath;
 
   const MIN_LEVEL = -2;
   const MAX_LEVEL = 3;
-
-  const SCALE_BY_LEVEL: Record<number, number> = {
-    [-2]: 0.9,
-    [-1]: 0.95,
-    [0]: 1,
-    [1]: 1.08,
-    [2]: 1.16,
-    [3]: 1.25,
-  };
+  const SCALE_STEP = 0.125;
 
   const navbar = document.querySelector<HTMLElement>("[data-app-navbar]");
   const decreaseButton =
@@ -198,32 +226,45 @@ const logicalBackPath = backPath ?? resourcesPath;
     document.querySelector<HTMLSelectElement>("[data-language-select]");
 
   function readLevel(): number {
-    const stored = Number.parseInt(
-      sessionStorage.getItem(STORAGE_KEY) ?? "0",
-      10
-    );
+    try {
+      const stored = Number.parseInt(
+        sessionStorage.getItem(STORAGE_KEY) ?? "0",
+        10
+      );
 
-    if (Number.isNaN(stored)) {
+      if (Number.isNaN(stored)) {
+        return 0;
+      }
+
+      return Math.min(MAX_LEVEL, Math.max(MIN_LEVEL, stored));
+    } catch {
       return 0;
     }
-
-    return Math.min(MAX_LEVEL, Math.max(MIN_LEVEL, stored));
   }
 
   let fontLevel = readLevel();
 
   function applyFontLevel() {
-    const scale = SCALE_BY_LEVEL[fontLevel] ?? 1;
+    const scale = 1 + fontLevel * SCALE_STEP;
+    const width = scale > 1 ? 100 / scale : 100;
 
     document.documentElement.style.setProperty(
-      "--lft-app-font-scale",
+      "--lft-app-content-zoom",
       String(scale)
     );
-
-    sessionStorage.setItem(
-      STORAGE_KEY,
-      String(fontLevel)
+    document.documentElement.style.setProperty(
+      "--lft-app-content-width",
+      `${width}%`
     );
+
+    try {
+      sessionStorage.setItem(
+        STORAGE_KEY,
+        String(fontLevel)
+      );
+    } catch {
+      // Le réglage reste actif pour la page courante.
+    }
 
     if (decreaseButton) {
       decreaseButton.disabled = fontLevel <= MIN_LEVEL;
@@ -282,7 +323,7 @@ const logicalBackPath = backPath ?? resourcesPath;
       calc(100% - (2 * var(--lft-page-padding-mobile))),
       var(--lft-app-width)
     );
-    min-height: 4rem;
+    min-height: 4.75rem;
     margin-inline: auto;
     display: flex;
     align-items: center;
@@ -299,7 +340,9 @@ const logicalBackPath = backPath ?? resourcesPath;
     gap: var(--lft-space-2);
     color: var(--lft-color-heading);
     text-decoration: none;
+    font-size: 1rem;
     font-weight: var(--lft-font-weight-semibold);
+    line-height: 1.2;
   }
 
   .app-navbar__actions {
@@ -322,6 +365,13 @@ const logicalBackPath = backPath ?? resourcesPath;
     background: var(--lft-color-surface);
     color: var(--lft-color-heading);
     cursor: pointer;
+  }
+
+  .app-navbar__text-size button {
+    font: inherit;
+    font-size: 1rem;
+    font-weight: var(--lft-font-weight-semibold);
+    line-height: 1.2;
   }
 
   .app-navbar__text-size button:disabled {
@@ -347,9 +397,18 @@ const logicalBackPath = backPath ?? resourcesPath;
 
   .app-navbar__language select {
     min-height: var(--lft-control-min-height);
+    padding:
+      0.6rem
+      1.8rem
+      0.6rem
+      0.4rem;
     border: 0;
     background: transparent;
     color: var(--lft-color-heading);
+    font: inherit;
+    font-size: 1rem;
+    font-weight: var(--lft-font-weight-semibold);
+    line-height: 1.2;
     cursor: pointer;
   }
 
