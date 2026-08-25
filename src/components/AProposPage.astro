@@ -24,6 +24,51 @@ const {
 
 const texts = getCommon(locale).about;
 
+const contactPaths: Record<Locale, string> = {
+  fr: "/fr/contact",
+  en: "/en/contact",
+  it: "/it/contatto",
+};
+
+const ctaCopy = {
+  fr: {
+    contactLabel: "Aller plus loin",
+    contactTitle: "Parlons de La Formation pour tous.",
+    contactText:
+      "Vous souhaitez comprendre le projet, proposer une collaboration ou simplement nous poser une question ?",
+    contactAction: "Nous contacter",
+
+    pressLabel: "Vous parlez de nous ?",
+    pressText:
+      "Retrouvez l’essentiel du projet, sa mission et ses engagements dans notre dossier de presse.",
+  },
+
+  en: {
+    contactLabel: "Go further",
+    contactTitle: "Let’s talk about La Formation pour tous.",
+    contactText:
+      "Would you like to understand the project, suggest a collaboration or simply ask us a question?",
+    contactAction: "Contact us",
+
+    pressLabel: "Talking about us?",
+    pressText:
+      "Find the essentials about the project, its mission and commitments in our press kit.",
+  },
+
+  it: {
+    contactLabel: "Per saperne di più",
+    contactTitle: "Parliamo di La Formation pour tous.",
+    contactText:
+      "Vuoi conoscere meglio il progetto, proporre una collaborazione o semplicemente farci una domanda?",
+    contactAction: "Contattaci",
+
+    pressLabel: "Parli di noi?",
+    pressText:
+      "Trova gli elementi essenziali del progetto, della sua missione e dei suoi impegni nel nostro press kit.",
+  },
+} as const;
+
+const cta = ctaCopy[locale];
 const statementProbleme = texts.statements.problemeNumerique
   .split("<br />");
 
@@ -425,16 +470,43 @@ const teamPhotos = [
 
     <!-- CTA -->
     <section class="about-cta">
-      <div>
-        <h2>{texts.cta.title}</h2>
+      <div class="about-cta__grid">
 
-        <a href={`mailto:${texts.cta.email}`}>
-          {texts.cta.email}
-        </a>
+        <div class="about-cta__block">
+          <span class="about-cta__label">
+            {cta.contactLabel}
+          </span>
 
-        <a href="/kit_media.zip" download>
-          {texts.cta.pressKit}
-        </a>
+          <p>
+            {cta.contactText}
+          </p>
+
+          <a
+            class="about-cta__primary"
+            href={contactPaths[locale]}
+          >
+            {cta.contactAction}
+          </a>
+        </div>
+
+        <div class="about-cta__block about-cta__block--press">
+          <span class="about-cta__label">
+            {cta.pressLabel}
+          </span>
+
+          <p>
+            {cta.pressText}
+          </p>
+
+          <a
+            class="about-cta__press-link"
+            href="/kit_media.zip"
+            download
+          >
+            {texts.cta.pressKit}
+          </a>
+        </div>
+
       </div>
     </section>
 
@@ -465,6 +537,7 @@ const teamPhotos = [
 
   .about-hero h1 {
     margin: 0;
+    color: var(--lft-color-surface);
     font-family: var(--lft-font-display);
     font-size: clamp(2.5rem, 7vw, 4.5rem);
     font-weight: 600;
@@ -962,32 +1035,98 @@ const teamPhotos = [
       var(--lft-page-padding-mobile);
     background: var(--lft-color-heading);
     color: var(--lft-color-surface);
-    text-align: center;
   }
 
-  .about-cta > div {
-    max-width: 37.5rem;
+  .about-cta__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--lft-space-10);
+    width: 100%;
+    max-width: 64rem;
     margin-inline: auto;
+  }
+
+  .about-cta__block {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-cta__label {
+    display: block;
+    margin-bottom: var(--lft-space-5);
+    font-family: var(--lft-font-display);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.72;
   }
 
   .about-cta h2 {
-    margin: 0 0 var(--lft-space-8);
+    max-width: 28rem;
+    margin: 0;
     font-family: var(--lft-font-display);
-    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-size: clamp(1.75rem, 4vw, 2.4rem);
+    line-height: 1.25;
   }
 
-  .about-cta a {
-    display: block;
-    width: fit-content;
-    margin-inline: auto;
-    color: inherit;
+  .about-cta__block p {
+    max-width: 30rem;
+    margin:
+      var(--lft-space-5)
+      0
+      0;
     font-size: 1.125rem;
-    text-underline-offset: 0.25rem;
+    line-height: 1.7;
+    opacity: 0.8;
   }
 
-  .about-cta a + a {
-    margin-top: var(--lft-space-6);
-    opacity: 0.75;
+  .about-cta__primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--lft-control-min-height);
+    margin-top: var(--lft-space-8);
+    padding:
+      0.8rem
+      1.5rem;
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    color: var(--lft-color-heading);
+    font-weight: var(--lft-font-weight-semibold);
+    text-decoration: none;
+  }
+
+  .about-cta__block--press {
+    padding-top: var(--lft-space-8);
+    border-top: 1px solid currentColor;
+  }
+
+  .about-cta__press-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--lft-space-3);
+    margin-top: var(--lft-space-8);
+    color: inherit;
+    font-size: 1.05rem;
+    font-weight: var(--lft-font-weight-semibold);
+    text-underline-offset: 0.3rem;
+  }
+
+  @media (min-width: 48rem) {
+    .about-cta__grid {
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+      gap: var(--lft-space-10);
+    }
+
+    .about-cta__block--press {
+      padding-top: 0;
+      padding-left: var(--lft-space-10);
+      border-top: 0;
+      border-left: 1px solid currentColor;
+    }
   }
 
   .about a:focus-visible {

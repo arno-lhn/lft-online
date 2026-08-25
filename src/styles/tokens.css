@@ -36,6 +36,11 @@
     "Times New Roman",
     serif;
 
+  --lft-font-display:
+    "Playfair Display",
+    Georgia,
+    serif;
+
   --lft-font-weight-regular: 400;
   --lft-font-weight-medium: 500;
   --lft-font-weight-semibold: 600;
@@ -51,14 +56,6 @@
   --lft-line-height-heading: 1.2;
   --lft-line-height-body: 1.6;
 
-  --lft-reading-width: 70ch;
-
-
-  --lft-font-weight-regular: 400;
-  --lft-font-weight-medium: 500;
-  --lft-font-weight-semibold: 600;
-  --lft-font-weight-bold: 700;
-
   --lft-font-size-meta: 0.875rem;      /* 14px */
   --lft-font-size-ui: 1rem;            /* 16px */
   --lft-font-size-body: 1.125rem;      /* 18px */
@@ -66,12 +63,6 @@
   --lft-font-size-h3: 1.375rem;        /* 22px */
   --lft-font-size-h2: 1.75rem;         /* 28px */
   --lft-font-size-h1: 2.25rem;         /* 36px */
-
-  --lft-line-height-heading: 1.2;
-  --lft-line-height-body: 1.6;
-
-  --lft-line-height-heading: 1.2;
-  --lft-line-height-body: 1.6;
 
   /* Spacing */
   --lft-space-1: 0.25rem;
@@ -82,6 +73,7 @@
   --lft-space-6: 2rem;
   --lft-space-7: 3rem;
   --lft-space-8: 4rem;
+  --lft-space-10: 6rem;
 
   /* Radius */
   --lft-radius-sm: 0.375rem;

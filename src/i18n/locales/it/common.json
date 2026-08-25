@@ -569,6 +569,66 @@
       "lead": "Per qualsiasi richiesta di informazioni:"
     }
   },
+  "contactPage": {
+    "title": "Contattaci, parliamone insieme.",
+    "introduction": "Scegli l'argomento del tuo messaggio per accedere direttamente al modulo più adatto.",
+    "choices": {
+      "contribution": {
+        "title": "Contribuire a un contenuto didattico",
+        "description": "Suggerisci un argomento, una risorsa o un contenuto che vorresti trovare su La Formation pour tous."
+      },
+      "follow": {
+        "title": "Seguire La Formation pour tous",
+        "description": "Ricevi via email le principali notizie e gli aggiornamenti dell'associazione."
+      },
+      "project": {
+        "title": "Parlare del mio progetto",
+        "description": "Presentaci le tue esigenze per discutere insieme un intervento o un progetto."
+      },
+      "partnership": {
+        "title": "Diventare partner",
+        "description": "Rappresenti un'organizzazione e desideri valutare una collaborazione con La Formation pour tous."
+      }
+    },
+    "fields": {
+      "firstName": "Nome",
+      "lastName": "Cognome",
+      "email": "Indirizzo email",
+      "phone": "Telefono",
+      "contentSubject": "Argomento o contenuto didattico desiderato",
+      "message": "Il tuo messaggio",
+      "profile": "Sei",
+      "professional": "Professionista",
+      "individual": "Privato",
+      "need": "Tipo di esigenza",
+      "projectDescription": "Descrivi brevemente il tuo progetto",
+      "specificTopic": "Argomento dell'intervento specifico"
+    },
+    "needs": {
+      "placeholder": "Seleziona un'esigenza",
+      "occasional": "Intervento occasionale",
+      "workshop": "Workshop tematico",
+      "masterclass": "Masterclass di scoperta e sensibilizzazione",
+      "elearning": "Percorso e-learning",
+      "specific": "Intervento specifico"
+    },
+    "specificTopics": {
+      "placeholder": "Seleziona un argomento",
+      "ai": "L'IA per tutti",
+      "disconnection": "Le sfide della disconnessione digitale",
+      "cybersecurity": "Proteggersi nell'era digitale"
+    },
+    "consent": "Desidero ricevere via email informazioni sulle attività e sull'evoluzione dell'associazione La Formation pour tous.",
+    "submit": "Invia la mia richiesta",
+    "required": "Campi obbligatori",
+    "choiceAction": "Scegli questa opzione",
+    "feedback": {
+      "sending": "Invio in corso…",
+      "success": "Il tuo messaggio è stato inviato correttamente. Grazie, ti risponderemo al più presto.",
+      "error": "Non è stato possibile inviare il messaggio. Controlla le informazioni inserite e riprova.",
+      "technicalError": "Si è verificato un errore tecnico. Riprova tra qualche istante."
+    }
+  },
   "contact": {
     "pageTitle": "Contatto",
     "hero": {
