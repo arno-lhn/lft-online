@@ -38,12 +38,17 @@ body {
   transform: translateY(0);
 }
 
-:root {
-  --lft-app-font-scale: 1;
+.lft-app-shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
 }
 
 .lft-app-content {
-  font-size: calc(1rem * var(--lft-app-font-scale));
+  zoom: var(--lft-app-content-zoom, 1);
+  width: var(--lft-app-content-width, 100%);
+  margin-inline: auto;
 }
 
 img,
