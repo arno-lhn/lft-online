@@ -1,5 +1,5 @@
 ---
-import AppLayout from "../layouts/AppLayout.astro";
+import SiteLayout from "../layouts/SiteLayout.astro";
 import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
 
@@ -43,7 +43,7 @@ function splitCodeTerms(
 }
 ---
 
-<AppLayout
+<SiteLayout
   lang={locale}
   title={texts.pageTitle}
   description={texts.sections.commitment.p1}
@@ -410,7 +410,7 @@ function splitCodeTerms(
 
     </div>
   </main>
-</AppLayout>
+</SiteLayout>
 
 <style>
   .legal-page {

@@ -166,17 +166,27 @@
     },
     "video": {
       "watchOnYoutube": "Voir sur YouTube",
-      "loadVideo": "Cliquer pour charger la vidéo"
+      "loadVideo": "Cliquer pour charger la vidéo",
+      "play": "Lire la vidéo : {{title}}",
+      "captions": "Les sous-titres sont activés automatiquement si la vidéo en propose.",
+      "by": "Vidéo par"
     },
     "audio": {
       "listen": "Écouter",
+      "listenExplanation": "Écouter l'explication",
       "pause": "Pause",
       "resume": "Reprendre",
       "stop": "Arrêter"
     },
     "pdf": {
-      "download": "Sauvegarder comme fiche mémo PDF"
-    }
+      "download": "Sauvegarder comme fiche mémo PDF",
+      "comingSoon": "Fonction bientôt disponible",
+      "creating": "Création du PDF…",
+      "memoTitle": "Fiche mémo — {{site}}",
+      "service": "Service : {{service}}",
+      "videoBy": "Vidéo par {{author}}"
+    },
+    "serviceContentUpdated": "Contenu mis à jour pour {{service}}."
   },
   "summary": {
     "title": "Ce qu'il faut retenir",
@@ -200,6 +210,8 @@
     "skipToContent": "Aller au contenu principal",
     "mainMenu": "Menu principal",
     "navigation": "Navigation",
+    "mainNavigation": "Navigation principale",
+    "footerNavigation": "Navigation du pied de page",
     "fontSize": {
       "increase": "Augmenter la taille du texte",
       "decrease": "Diminuer la taille du texte",

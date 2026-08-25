@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 
+import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
 
 type AlternatePaths = Partial<Record<Locale, string>>;
@@ -51,6 +52,7 @@ const canonicalUrl = canonicalPath
   : undefined;
 
 const xDefaultPath = alternatePaths.fr;
+const common = getCommon(lang);
 ---
 
 <!doctype html>
@@ -103,6 +105,9 @@ const xDefaultPath = alternatePaths.fr;
   </head>
 
   <body>
+    <a class="skip-link" href="#main-content">
+      {common.accessibility.skipToContent}
+    </a>
     <slot />
   </body>
 </html>

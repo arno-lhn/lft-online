@@ -23,6 +23,21 @@ body {
   color: var(--lft-color-text);
 }
 
+.skip-link {
+  position: absolute;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  padding: 0.75rem 1rem;
+  background: var(--lft-color-surface);
+  color: var(--lft-color-heading);
+  transform: translateY(-100%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
 :root {
   --lft-app-font-scale: 1;
 }
