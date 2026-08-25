@@ -72,8 +72,134 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
       />
     </a>
 
+    <button
+      class="site-header__menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-mobile-menu"
+      data-site-menu-open
+    >
+      <span class="sr-only">
+        {common.accessibility.mainNavigation}
+      </span>
+
+      <span aria-hidden="true" class="site-header__menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </button>
+
+    <div class="site-header__actions">
+
+      <nav
+        class="site-header__nav"
+        aria-label={common.accessibility.mainNavigation}
+      >
+        <a href={routes.about[lang]}>
+          {common.navigation.about}
+        </a>
+
+        <a
+          href={blogUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {common.navigation.blog}
+        </a>
+
+        <a href={routes.committee[lang]}>
+          {common.navigation.pedagogicalCommittee}
+        </a>
+
+        <a href={routes.lftLab[lang]}>
+          {common.navigation.lftLab}
+        </a>
+
+        <a href={routes.contact[lang]}>
+          {common.navigation.contact}
+        </a>
+
+        <a
+          href="https://www.helloasso.com/associations/la-formation-pour-tous/formulaires/1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {common.navigation.donation}
+        </a>
+      </nav>
+
+      <div
+        class="site-header__separator"
+        aria-hidden="true"
+      ></div>
+
+      <label class="site-header__language">
+        <span class="sr-only">
+          {common.appHeader.changeLanguage}
+        </span>
+
+        <select
+          aria-label={common.appHeader.changeLanguage}
+          onchange="window.location.href = this.value + window.location.search + window.location.hash"
+        >
+          <option
+            value={languagePaths.fr}
+            selected={lang === "fr"}
+          >
+            Français
+          </option>
+
+          <option
+            value={languagePaths.en}
+            selected={lang === "en"}
+          >
+            English
+          </option>
+
+          <option
+            value={languagePaths.it}
+            selected={lang === "it"}
+          >
+            Italiano
+          </option>
+        </select>
+      </label>
+
+    </div>
+
+  </div>
+
+  <div
+    class="site-header__overlay"
+    data-site-menu-overlay
+    hidden
+  ></div>
+
+  <aside
+    id="site-mobile-menu"
+    class="site-header__drawer"
+    aria-hidden="true"
+    data-site-menu
+    inert
+  >
+    <div class="site-header__drawer-header">
+      <span class="site-header__drawer-title">
+        Menu
+      </span>
+
+      <button
+        class="site-header__drawer-close"
+        type="button"
+        data-site-menu-close
+      >
+        <span class="sr-only">Fermer</span>
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+
     <nav
-      class="site-header__nav"
+      class="site-header__drawer-nav"
       aria-label={common.accessibility.mainNavigation}
     >
       <a href={routes.about[lang]}>
@@ -99,7 +225,7 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
       <a href={routes.contact[lang]}>
         {common.navigation.contact}
       </a>
-      
+
       <a
         href="https://www.helloasso.com/associations/la-formation-pour-tous/formulaires/1"
         target="_blank"
@@ -109,40 +235,95 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
       </a>
     </nav>
 
-    <label class="site-header__language">
-      <span class="sr-only">
+    <div class="site-header__drawer-languages">
+      <span class="site-header__drawer-language-title">
         {common.appHeader.changeLanguage}
       </span>
 
-      <select
-        aria-label={common.appHeader.changeLanguage}
-        onchange="window.location.href = this.value + window.location.search + window.location.hash"
+      <a
+        href={languagePaths.fr}
+        aria-current={lang === "fr" ? "page" : undefined}
       >
-        <option
-          value={languagePaths.fr}
-          selected={lang === "fr"}
-        >
-          Français
-        </option>
+        Français
+      </a>
 
-        <option
-          value={languagePaths.en}
-          selected={lang === "en"}
-        >
-          English
-        </option>
+      <a
+        href={languagePaths.en}
+        aria-current={lang === "en" ? "page" : undefined}
+      >
+        English
+      </a>
 
-        <option
-          value={languagePaths.it}
-          selected={lang === "it"}
-        >
-          Italiano
-        </option>
-      </select>
-    </label>
-
-  </div>
+      <a
+        href={languagePaths.it}
+        aria-current={lang === "it" ? "page" : undefined}
+      >
+        Italiano
+      </a>
+    </div>
+  </aside>
 </header>
+
+<script>
+  const menu = document.querySelector<HTMLElement>(
+    "[data-site-menu]"
+  );
+
+  const openButton = document.querySelector<HTMLButtonElement>(
+    "[data-site-menu-open]"
+  );
+
+  const closeButton = document.querySelector<HTMLButtonElement>(
+    "[data-site-menu-close]"
+  );
+
+  const overlay = document.querySelector<HTMLElement>(
+    "[data-site-menu-overlay]"
+  );
+
+  if (menu && openButton && closeButton && overlay) {
+    const openMenu = () => {
+      menu.removeAttribute("inert");
+      menu.setAttribute("data-open", "");
+      menu.setAttribute("aria-hidden", "false");
+
+      overlay.hidden = false;
+
+      openButton.setAttribute("aria-expanded", "true");
+
+      document.body.style.overflow = "hidden";
+
+      closeButton.focus();
+    };
+
+    const closeMenu = () => {
+      menu.removeAttribute("data-open");
+      menu.setAttribute("aria-hidden", "true");
+      menu.setAttribute("inert", "");
+
+      overlay.hidden = true;
+
+      openButton.setAttribute("aria-expanded", "false");
+
+      document.body.style.overflow = "";
+
+      openButton.focus();
+    };
+
+    openButton.addEventListener("click", openMenu);
+    closeButton.addEventListener("click", closeMenu);
+    overlay.addEventListener("click", closeMenu);
+
+    document.addEventListener("keydown", (event) => {
+      if (
+        event.key === "Escape" &&
+        menu.hasAttribute("data-open")
+      ) {
+        closeMenu();
+      }
+    });
+  }
+</script>
 
 <style>
   .site-header {
@@ -154,14 +335,73 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
   .site-header__inner {
     width: min(
       calc(100% - (2 * var(--lft-page-padding-mobile))),
-      var(--lft-app-width)
+      82rem
     );
-    min-height: 4rem;
+    min-height: 4.75rem;
     margin-inline: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--lft-space-4);
+    gap: var(--lft-space-6);
+  }
+
+  .site-header__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--lft-space-5);
+  }
+
+  .site-header__nav {
+    display: flex;
+    align-items: center;
+    gap: var(--lft-space-5);
+  }
+
+  .site-header__nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--lft-control-min-height);
+    padding-inline: 0.15rem;
+    color: var(--lft-color-heading);
+    font-size: 1rem;
+    font-weight: var(--lft-font-weight-semibold);
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .site-header__nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.3rem;
+  }
+
+  .site-header__separator {
+    width: 1px;
+    height: 1.75rem;
+    background: var(--lft-color-border);
+    flex-shrink: 0;
+  }
+
+  .site-header__language {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .site-header__language select {
+    min-height: var(--lft-control-min-height);
+    padding:
+      0.6rem
+      1.8rem
+      0.6rem
+      0.4rem;
+    border: 0;
+    background-color: transparent;
+    color: var(--lft-color-heading);
+    font: inherit;
+    font-size: 1rem;
+    font-weight: var(--lft-font-weight-semibold);
+    line-height: 1.2;
+    cursor: pointer;
   }
 
   .site-header__logo {
@@ -174,28 +414,6 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
     display: block;
     width: auto;
     height: 2.5rem;
-  }
-
-  .site-header__nav {
-    display: flex;
-    align-items: center;
-    gap: var(--lft-space-3);
-  }
-
-  .site-header__nav a {
-    color: var(--lft-color-heading);
-    font-size: 0.9rem;
-    font-weight: var(--lft-font-weight-semibold);
-    text-decoration: none;
-  }
-
-  .site-header__language select {
-    min-height: var(--lft-control-min-height);
-    border: 1px solid var(--lft-color-border);
-    border-radius: var(--lft-radius-md);
-    background: var(--lft-color-surface);
-    color: var(--lft-color-heading);
-    cursor: pointer;
   }
 
   .sr-only {
@@ -214,7 +432,7 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
     .site-header__inner {
       width: min(
         calc(100% - (2 * var(--lft-page-padding-tablet))),
-        var(--lft-app-width)
+        82rem
       );
     }
   }
@@ -223,14 +441,164 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
     .site-header__inner {
       width: min(
         calc(100% - (2 * var(--lft-page-padding-desktop))),
-        var(--lft-app-width)
+        82rem
       );
     }
   }
 
-  @media (max-width: 47.99rem) {
-    .site-header__nav {
-      display: none;
+.site-header__menu-toggle {
+  display: none;
+}
+
+.site-header__overlay,
+.site-header__drawer {
+  display: none;
+}
+
+@media (max-width: 47.99rem) {
+  .site-header__actions {
+    display: none;
+  }
+
+  .site-header__menu-toggle {
+    width: var(--lft-control-min-height);
+    height: var(--lft-control-min-height);
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--lft-color-heading);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .site-header__menu-icon {
+    width: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .site-header__menu-icon span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: currentColor;
+  }
+
+  .site-header__overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgb(0 0 0 / 0.35);
+  }
+
+  .site-header__overlay:not([hidden]) {
+    display: block;
+  }
+
+  .site-header__drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    width: min(88vw, 22rem);
+    height: 100dvh;
+    padding: var(--lft-space-5);
+    background: var(--lft-color-surface);
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 180ms ease;
+    overflow-y: auto;
+  }
+
+  .site-header__drawer[data-open] {
+    transform: translateX(0);
+  }
+
+  .site-header__drawer-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--lft-space-4);
+    padding-bottom: var(--lft-space-5);
+    border-bottom: 1px solid var(--lft-color-border);
+  }
+
+  .site-header__drawer-title {
+    color: var(--lft-color-heading);
+    font-size: 1.1rem;
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .site-header__drawer-close {
+    width: var(--lft-control-min-height);
+    height: var(--lft-control-min-height);
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--lft-color-heading);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .site-header__drawer-nav {
+    display: flex;
+    flex-direction: column;
+    padding-block: var(--lft-space-5);
+  }
+
+  .site-header__drawer-nav a {
+    min-height: var(--lft-control-min-height);
+    padding-block: var(--lft-space-3);
+    display: flex;
+    align-items: center;
+    color: var(--lft-color-heading);
+    font-size: 1.05rem;
+    font-weight: var(--lft-font-weight-semibold);
+    text-decoration: none;
+  }
+
+  .site-header__drawer-languages {
+    margin-top: auto;
+    padding-top: var(--lft-space-5);
+    border-top: 1px solid var(--lft-color-border);
+    display: flex;
+    flex-direction: column;
+    gap: var(--lft-space-2);
+  }
+
+  .site-header__drawer-language-title {
+    margin-bottom: var(--lft-space-2);
+    color: var(--lft-color-text-muted);
+    font-size: 0.9rem;
+    font-weight: var(--lft-font-weight-semibold);
+  }
+
+  .site-header__drawer-languages a {
+    min-height: var(--lft-control-min-height);
+    display: flex;
+    align-items: center;
+    color: var(--lft-color-heading);
+    text-decoration: none;
+  }
+
+  .site-header__drawer-languages a[aria-current="page"] {
+    font-weight: var(--lft-font-weight-semibold);
+    text-decoration: underline;
+    text-underline-offset: 0.25rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .site-header__drawer {
+      transition: none;
     }
   }
+}
 </style>
