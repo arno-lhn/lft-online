@@ -166,17 +166,27 @@
     },
     "video": {
       "watchOnYoutube": "Watch on YouTube",
-      "loadVideo": "Click to load the video"
+      "loadVideo": "Click to load the video",
+      "play": "Play video: {{title}}",
+      "captions": "Subtitles are enabled automatically when the video provides them.",
+      "by": "Video by"
     },
     "audio": {
       "listen": "Listen",
+      "listenExplanation": "Listen to the explanation",
       "pause": "Pause",
       "resume": "Resume",
       "stop": "Stop"
     },
     "pdf": {
-      "download": "Save as a PDF Guide"
-    }
+      "download": "Save as a PDF Guide",
+      "comingSoon": "Feature coming soon",
+      "creating": "Creating PDF…",
+      "memoTitle": "Summary guide — {{site}}",
+      "service": "Service: {{service}}",
+      "videoBy": "Video by {{author}}"
+    },
+    "serviceContentUpdated": "Content updated for {{service}}."
   },
   "summary": {
     "title": "What to remember",
@@ -200,6 +210,8 @@
     "skipToContent": "Skip to main content",
     "mainMenu": "Main menu",
     "navigation": "Navigation",
+    "mainNavigation": "Main navigation",
+    "footerNavigation": "Footer navigation",
     "fontSize": {
       "increase": "Increase Text Size",
       "decrease": "Decrease Text Size",

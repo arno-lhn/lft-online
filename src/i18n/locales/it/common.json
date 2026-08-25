@@ -166,17 +166,27 @@
     },
     "video": {
       "watchOnYoutube": "Vedere su YouTube",
-      "loadVideo": "Clicca per caricare il video"
+      "loadVideo": "Clicca per caricare il video",
+      "play": "Riproduci il video: {{title}}",
+      "captions": "I sottotitoli vengono attivati automaticamente se il video li prevede.",
+      "by": "Video di"
     },
     "audio": {
       "listen": "Ascolta",
+      "listenExplanation": "Ascolta la spiegazione",
       "pause": "Pausa",
       "resume": "Riprendi",
       "stop": "Ferma"
     },
     "pdf": {
-      "download": "Salva come guida PDF"
-    }
+      "download": "Salva come guida PDF",
+      "comingSoon": "Funzione disponibile prossimamente",
+      "creating": "Creazione del PDF…",
+      "memoTitle": "Scheda riepilogativa — {{site}}",
+      "service": "Servizio: {{service}}",
+      "videoBy": "Video di {{author}}"
+    },
+    "serviceContentUpdated": "Contenuto aggiornato per {{service}}."
   },
   "summary": {
     "title": "Cosa ricordare",
@@ -200,6 +210,8 @@
     "skipToContent": "Vai al contenuto principale",
     "mainMenu": "Menu principale",
     "navigation": "Navigazione",
+    "mainNavigation": "Navigazione principale",
+    "footerNavigation": "Navigazione a piè di pagina",
     "fontSize": {
       "increase": "Aumenta la dimensione del testo",
       "decrease": "Riduci la dimensione del testo",
