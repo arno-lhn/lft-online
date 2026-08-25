@@ -282,6 +282,10 @@ const logicalBackPath = backPath ?? resourcesPath;
 
     fontLevel -= 1;
     applyFontLevel();
+
+    if (fontLevel === MIN_LEVEL) {
+      increaseButton?.focus();
+    }
   });
 
   increaseButton?.addEventListener("click", () => {
@@ -291,6 +295,10 @@ const logicalBackPath = backPath ?? resourcesPath;
 
     fontLevel += 1;
     applyFontLevel();
+
+    if (fontLevel === MAX_LEVEL) {
+      decreaseButton?.focus();
+    }
   });
 
   languageSelect?.addEventListener("change", () => {

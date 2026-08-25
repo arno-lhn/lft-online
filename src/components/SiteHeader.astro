@@ -176,16 +176,22 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
     hidden
   ></div>
 
-  <aside
+  <div
     id="site-mobile-menu"
     class="site-header__drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="site-mobile-menu-title"
     aria-hidden="true"
     data-site-menu
     inert
   >
     <div class="site-header__drawer-header">
-      <span class="site-header__drawer-title">
-        Menu
+      <span
+        id="site-mobile-menu-title"
+        class="site-header__drawer-title"
+      >
+        {common.navigation.menu}
       </span>
 
       <button
@@ -193,7 +199,7 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
         type="button"
         data-site-menu-close
       >
-        <span class="sr-only">Fermer</span>
+        <span class="sr-only">{common.navigation.close}</span>
         <span aria-hidden="true">×</span>
       </button>
     </div>
@@ -261,7 +267,7 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
         Italiano
       </a>
     </div>
-  </aside>
+  </div>
 </header>
 
 <script>
@@ -282,10 +288,52 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
   );
 
   if (menu && openButton && closeButton && overlay) {
+    const focusableSelector = [
+      "a[href]",
+      "button:not([disabled])",
+      "select:not([disabled])",
+      "textarea:not([disabled])",
+      "input:not([disabled])",
+      '[tabindex]:not([tabindex="-1"])',
+    ].join(",");
+
+    const backgroundElements: HTMLElement[] = [];
+
+    const setBackgroundInert = () => {
+      const siteHeader = menu.closest<HTMLElement>(".site-header");
+      const headerInner = siteHeader?.querySelector<HTMLElement>(
+        ".site-header__inner"
+      );
+
+      const candidates = [
+        headerInner,
+        ...Array.from(document.body.children).filter(
+          (element): element is HTMLElement =>
+            element instanceof HTMLElement && element !== siteHeader
+        ),
+      ];
+
+      candidates.forEach((element) => {
+        if (element && !element.hasAttribute("inert")) {
+          element.setAttribute("inert", "");
+          backgroundElements.push(element);
+        }
+      });
+    };
+
+    const restoreBackground = () => {
+      backgroundElements.forEach((element) => {
+        element.removeAttribute("inert");
+      });
+      backgroundElements.length = 0;
+    };
+
     const openMenu = () => {
       menu.removeAttribute("inert");
       menu.setAttribute("data-open", "");
       menu.setAttribute("aria-hidden", "false");
+
+      setBackgroundInert();
 
       overlay.hidden = false;
 
@@ -301,6 +349,8 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
       menu.setAttribute("aria-hidden", "true");
       menu.setAttribute("inert", "");
 
+      restoreBackground();
+
       overlay.hidden = true;
 
       openButton.setAttribute("aria-expanded", "false");
@@ -315,6 +365,38 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
     overlay.addEventListener("click", closeMenu);
 
     document.addEventListener("keydown", (event) => {
+      if (
+        event.key === "Tab" &&
+        menu.hasAttribute("data-open")
+      ) {
+        const focusableElements = Array.from(
+          menu.querySelectorAll<HTMLElement>(focusableSelector)
+        ).filter((element) => element.getClientRects().length > 0);
+
+        const firstElement = focusableElements[0];
+        const lastElement = focusableElements.at(-1);
+
+        if (!firstElement || !lastElement) {
+          return;
+        }
+
+        if (
+          event.shiftKey &&
+          (document.activeElement === firstElement ||
+            !menu.contains(document.activeElement))
+        ) {
+          event.preventDefault();
+          lastElement.focus();
+        } else if (
+          !event.shiftKey &&
+          (document.activeElement === lastElement ||
+            !menu.contains(document.activeElement))
+        ) {
+          event.preventDefault();
+          firstElement.focus();
+        }
+      }
+
       if (
         event.key === "Escape" &&
         menu.hasAttribute("data-open")
