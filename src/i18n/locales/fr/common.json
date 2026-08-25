@@ -457,7 +457,7 @@
       "subtitle": "Elle organise leur sélection, leur validation et leur évolution dans le temps."
     },
     "intro": {
-      "quote": "Proposer les contenus justes, au bon moment, pour les bons usages - grâce à :",
+      "quote": "Proposer les contenus adaptés, au bon moment, pour les bons usages - grâce à :",
       "lead": "Des acteurs engagés du terrain, impliqués dans la sélection et l'évolution des contenus."
     },
     "cadre": {
@@ -567,6 +567,66 @@
     "contact": {
       "title": "Contact",
       "lead": "Pour toute demande d'information :"
+    }
+  },
+  "contactPage": {
+    "title": "Contactez-nous, discutons ensemble.",
+    "introduction": "Choisissez le sujet de votre message pour accéder directement au formulaire adapté.",
+    "choices": {
+      "contribution": {
+        "title": "Contribuer à un contenu pédagogique",
+        "description": "Suggérez un sujet, une ressource ou un contenu que vous souhaiteriez retrouver sur La Formation pour tous."
+      },
+      "follow": {
+        "title": "Suivre La Formation pour tous",
+        "description": "Recevez par email les principales actualités et évolutions de l'association."
+      },
+      "project": {
+        "title": "Parler de mon projet",
+        "description": "Présentez-nous votre besoin afin que nous puissions échanger sur une intervention ou un projet."
+      },
+      "partnership": {
+        "title": "Devenir partenaire",
+        "description": "Vous représentez une structure et souhaitez imaginer une collaboration avec La Formation pour tous."
+      }
+    },
+    "fields": {
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Adresse email",
+      "phone": "Téléphone",
+      "contentSubject": "Sujet ou contenu pédagogique souhaité",
+      "message": "Votre message",
+      "profile": "Vous êtes",
+      "professional": "Professionnel",
+      "individual": "Particulier",
+      "need": "Type de besoin",
+      "projectDescription": "Décrivez-nous brièvement votre projet",
+      "specificTopic": "Sujet de l'intervention spécifique"
+    },
+    "needs": {
+      "placeholder": "Sélectionnez un besoin",
+      "occasional": "Intervention ponctuelle",
+      "workshop": "Atelier thématique",
+      "masterclass": "Masterclass de découverte et sensibilisation",
+      "elearning": "Parcours e-learning",
+      "specific": "Intervention spécifique"
+    },
+    "specificTopics": {
+      "placeholder": "Sélectionnez un sujet",
+      "ai": "L'IA pour tous",
+      "disconnection": "Les enjeux de la déconnexion numérique",
+      "cybersecurity": "Se protéger à l'ère du numérique"
+    },
+    "consent": "Je souhaite recevoir par email des informations sur les actualités et l'évolution de l'association La Formation pour tous.",
+    "submit": "Envoyer ma demande",
+    "required": "Champs obligatoires",
+    "choiceAction": "Choisir cette option",
+    "feedback": {
+      "sending": "Envoi en cours…",
+      "success": "Votre message a bien été envoyé. Merci, nous reviendrons vers vous prochainement.",
+      "error": "Votre message n'a pas pu être envoyé. Vérifiez les informations saisies et réessayez.",
+      "technicalError": "Une erreur technique est survenue. Merci de réessayer dans quelques instants."
     }
   },
   "contact": {

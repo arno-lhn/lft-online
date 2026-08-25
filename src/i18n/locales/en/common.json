@@ -569,6 +569,66 @@
       "lead": "For any information request:"
     }
   },
+  "contactPage": {
+    "title": "Contact us, let's talk.",
+    "introduction": "Choose the subject of your message to access the appropriate form.",
+    "choices": {
+      "contribution": {
+        "title": "Contribute to educational content",
+        "description": "Suggest a topic, resource or content you would like to find on La Formation pour tous."
+      },
+      "follow": {
+        "title": "Follow La Formation pour tous",
+        "description": "Receive the main news and updates from the association by email."
+      },
+      "project": {
+        "title": "Talk about my project",
+        "description": "Tell us about your needs so we can discuss an intervention or project."
+      },
+      "partnership": {
+        "title": "Become a partner",
+        "description": "You represent an organisation and would like to explore a collaboration with La Formation pour tous."
+      }
+    },
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "phone": "Phone",
+      "contentSubject": "Desired educational topic or content",
+      "message": "Your message",
+      "profile": "You are",
+      "professional": "Professional",
+      "individual": "Individual",
+      "need": "Type of need",
+      "projectDescription": "Briefly describe your project",
+      "specificTopic": "Specific intervention topic"
+    },
+    "needs": {
+      "placeholder": "Select a need",
+      "occasional": "One-off intervention",
+      "workshop": "Thematic workshop",
+      "masterclass": "Discovery and awareness masterclass",
+      "elearning": "E-learning programme",
+      "specific": "Specific intervention"
+    },
+    "specificTopics": {
+      "placeholder": "Select a topic",
+      "ai": "AI for everyone",
+      "disconnection": "The challenges of digital disconnection",
+      "cybersecurity": "Protecting yourself in the digital age"
+    },
+    "consent": "I would like to receive information by email about the news and development of La Formation pour tous.",
+    "submit": "Send my request",
+    "required": "Required fields",
+    "choiceAction": "Choose this option",
+    "feedback": {
+      "sending": "Sending…",
+      "success": "Your message has been sent successfully. Thank you, we will get back to you soon.",
+      "error": "Your message could not be sent. Please check the information provided and try again.",
+      "technicalError": "A technical error occurred. Please try again in a few moments."
+    }
+  },
   "contact": {
     "pageTitle": "Contact",
     "hero": {

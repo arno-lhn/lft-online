@@ -23,6 +23,40 @@ const {
 
 const texts = getCommon(locale).comite;
 
+const contactPaths: Record<Locale, string> = {
+  fr: "/fr/contact",
+  en: "/en/contact",
+  it: "/it/contatto",
+};
+
+const contactCopy = {
+  fr: {
+    label: "Échanger avec nous",
+    title: "Une question sur le comité pédagogique ?",
+    text:
+      "Son fonctionnement, ses membres, sa démarche ou les documents publiés : nous pouvons en discuter avec vous.",
+    action: "Nous contacter",
+  },
+
+  en: {
+    label: "Talk with us",
+    title: "A question about the pedagogical committee?",
+    text:
+      "Its role, its members, its approach or the documents we publish: we would be happy to discuss them with you.",
+    action: "Contact us",
+  },
+
+  it: {
+    label: "Parliamone insieme",
+    title: "Una domanda sul comitato pedagogico?",
+    text:
+      "Il suo funzionamento, i suoi membri, il suo approccio o i documenti pubblicati: possiamo parlarne insieme.",
+    action: "Contattaci",
+  },
+} as const;
+
+const contactCta = contactCopy[locale];
+
 const members = [
   {
     ...texts.membres.items[0],
@@ -316,11 +350,23 @@ const documents = [
     <!-- Contact -->
     <section class="committee-contact">
       <div>
-        <h2>{texts.contact.title}</h2>
-        <p>{texts.contact.lead}</p>
+        <span class="committee-contact__label">
+          {contactCta.label}
+        </span>
 
-        <a href="mailto:info@formation-pour-tous.fr">
-          info@formation-pour-tous.fr
+        <h2>
+          {contactCta.title}
+        </h2>
+
+        <p>
+          {contactCta.text}
+        </p>
+
+        <a
+          class="committee-contact__cta"
+          href={contactPaths[locale]}
+        >
+          {contactCta.action}
         </a>
       </div>
     </section>
@@ -353,6 +399,7 @@ const documents = [
   .committee-hero h1 {
     max-width: 42rem;
     margin: 0;
+    color: var(--lft-color-surface);
     font-family: var(--lft-font-display);
     font-size: clamp(2.25rem, 6vw, 3.75rem);
     line-height: 1.15;
@@ -402,6 +449,10 @@ const documents = [
     font-family: var(--lft-font-display);
     font-size: clamp(1.75rem, 4vw, 2.25rem);
     line-height: 1.25;
+  }
+
+  .committee-contact h2 {
+    color: var(--lft-color-surface);
   }
 
   .committee-prose {
@@ -675,19 +726,59 @@ const documents = [
     margin-inline: auto;
   }
 
-  .committee-contact p {
-    margin:
-      var(--lft-space-6)
-      0
-      var(--lft-space-4);
-    font-size: 1.125rem;
-    opacity: 0.75;
+  .committee-contact__label {
+    display: block;
+    margin-bottom: var(--lft-space-5);
+    font-family: var(--lft-font-display);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.72;
   }
 
-  .committee-contact a {
-    color: inherit;
-    font-size: clamp(1.125rem, 3vw, 1.25rem);
-    text-underline-offset: 0.25rem;
+  .committee-contact p {
+    max-width: 32rem;
+    margin:
+      var(--lft-space-5)
+      auto
+      0;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    opacity: 0.8;
+  }
+
+  .committee-contact__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--lft-control-min-height);
+    margin-top: var(--lft-space-8);
+    padding:
+      0.8rem
+      1.5rem;
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    color: var(--lft-color-heading);
+    font-weight: var(--lft-font-weight-semibold);
+    text-decoration: none;
+  }
+
+  .committee-contact__cta {
+    display: block;
+    width: fit-content;
+    margin:
+      var(--lft-space-6)
+      auto
+      0;
+    padding:
+      0.8rem
+      1.5rem;
+    border-radius: var(--lft-radius-md);
+    background: var(--lft-color-surface);
+    color: var(--lft-color-heading);
+    font-weight: var(--lft-font-weight-semibold);
+    text-decoration: none;
   }
 
   .committee a:focus-visible {
