@@ -6,7 +6,7 @@ Ce backlog contient uniquement les sujets ouverts du projet Astro. Une entrée n
 
 Les diagnostics sont séparés des corrections. Les travaux terminés sont retirés du backlog au lieu d’y rester comme historique. Le code et la documentation normative spécialisée prévalent sur ce document.
 
-Les protocoles `START-FEATURE.md` et `START-BACKLOG.md` sont en cours de reconstruction. Lorsqu’ils existeront, les futures features seront lancées avec le premier et les sujets de fond seront cadrés avec le second.
+Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md` sont validés. Les nouvelles features sont cadrées avec le premier et les sujets de fond avec le second.
 
 ## Features futures
 
@@ -16,14 +16,14 @@ Les protocoles `START-FEATURE.md` et `START-BACKLOG.md` sont en cours de reconst
 * **État :** besoin produit confirmé ; solution métier, UX et technique non cadrée.
 * **Pourquoi :** concevoir un nouvel Assistant CV accessible à partir du `main` Astro du moment. Le prototype historique `prototype/assistant-lft-cv` pourra être consulté après validation du cadrage, sans constituer une base imposée ni autoriser un cherry-pick automatique.
 * **Définition de terminé :** besoin, publics, parcours, données, contraintes, accessibilité, critères d’acceptation et hors périmètre validés humainement.
-* **Dépendances / décisions :** cadrage humain ; lancement futur via `START-FEATURE.md` lorsqu’il existera.
+* **Dépendances / décisions :** cadrage humain ; lancement futur via `docs/prompts/START-FEATURE.md`.
 
 ## Internationalisation et médias pédagogiques
 
 ### Finaliser l’i18n et industrialiser les médias audio FR/EN/IT
 
 * **Type :** chantier éditorial et outillage — dépendance humaine.
-* **État :** contenus et médias partiellement complétés ; périmètre limité au français, à l’anglais et à l’italien.
+* **État :** contenus et médias partiellement complétés ; deux descriptions restent vides pour `fiche-035` en anglais et en italien, et la couverture audio est encore faible ; périmètre limité au français, à l’anglais et à l’italien.
 * **Pourquoi :** mesurer la couverture réelle, compléter et faire valider les contenus, préparer pour les fiches des scripts audio pédagogiques d’environ 90 secondes maximum, puis produire les audios FR/EN/IT avec les moyens ElevenLabs disponibles.
 * **Définition de terminé :** couverture documentée, contenus relus, scripts et audios validés, MP3 générés ponctuellement puis stockés comme assets statiques, association fiche/langue/script/audio traçable.
 * **Dépendances / décisions :** production et validation éditoriales humaines ; aucune nouvelle langue ni génération en temps réel.
@@ -43,18 +43,18 @@ Les protocoles `START-FEATURE.md` et `START-BACKLOG.md` sont en cours de reconst
 ### Reconstruire et aligner la gouvernance documentaire Astro
 
 * **Type :** documentation — chantier en cours.
-* **État :** backlog en reconstruction ; documents de reprise et protocoles opérationnels absents ou datés ; README encore générique ; `AGENTS.md` et `CLAUDE.md` dupliqués.
-* **Pourquoi :** établir une gouvernance courte, cohérente et sans duplication autour du backlog, de `PASSATION.md`, des futurs protocoles, du routage minimal des agents et des sources spécialisées.
-* **Définition de terminé :** documents cibles créés et reliés, README adapté au projet, document de migration requalifié ou archivé, duplication `AGENTS.md`/`CLAUDE.md` traitée.
-* **Dépendances / décisions :** valider la hiérarchie documentaire et le rôle futur de `CLAUDE.md`.
+* **État :** gouvernance reconstruite et audit global réalisé ; `README.md`, `AGENTS.md`, `CLAUDE.md`, `PASSATION.md`, le backlog et les deux protocoles sont opérationnels. La clôture documentaire reste en cours.
+* **Pourquoi :** terminer l’alignement des sources actuelles sans conserver de seconde gouvernance ni d’état de migration périmé.
+* **Définition de terminé :** `PASSATION.md` et backlog actualisés, document temporaire `docs/migration-astro-etat-2026-08-22.md` supprimé après transfert des informations utiles, puis cohérence documentaire finale vérifiée.
+* **Dépendances / décisions :** suppression du document temporaire dans une étape dédiée ; requalification des scripts de migration dans un chantier séparé si elle est retenue.
 
 ### Aligner le contrat et les validations des données pédagogiques
 
 * **Type :** dette de données — prêt à cadrer.
-* **État :** types TypeScript, JSON, audit, validateur et documentation normative ne sont pas parfaitement alignés.
-* **Pourquoi :** rendre le modèle et ses contrôles cohérents. `descriptionMediation` est conservé. `recommandable` doit devenir strictement `true` ou `false` et indiquer si une fiche peut être candidate à un futur système de recommandations contextuelles, sans conditionner sa publication.
-* **Définition de terminé :** types, corpus JSON, scripts d’audit, validateur et documentation normative alignés sur ces décisions et validés sur l’ensemble du corpus.
-* **Dépendances / décisions :** attribution éditoriale des valeurs `recommandable` actuellement indéterminées ; aucune logique de recommandation à développer dans ce chantier.
+* **État :** types TypeScript, loader, JSON, audit, validateur et documentation normative ne sont pas alignés. `descriptionMediation` n’a pas encore un contrat cohérent et 33 valeurs `recommandable` sont encore `null`.
+* **Pourquoi :** rendre le modèle et ses contrôles cohérents. `descriptionMediation` est conservé pour ses usages de médiation et médias. `recommandable` doit devenir strictement `true` ou `false` et indiquer si une fiche peut être candidate à de futures recommandations contextuelles, sans conditionner sa publication.
+* **Définition de terminé :** types, loader, corpus JSON, scripts d’audit, validateur et documentation normative alignés sur ces décisions et validés sur l’ensemble du corpus.
+* **Dépendances / décisions :** attribution éditoriale des 33 valeurs `recommandable` actuellement indéterminées ; aucun moteur de recommandation à développer dans ce chantier.
 
 ### Définir et générer le sitemap Astro
 
@@ -68,9 +68,17 @@ Les protocoles `START-FEATURE.md` et `START-BACKLOG.md` sont en cours de reconst
 
 * **Type :** dette de routing — correction cadrée.
 * **État :** ancienne route de migration sans vocation à être reconstruite ; les routes légitimes sont `/fr/explorer`, `/en/explore` et `/it/esplora`.
-* **Pourquoi :** supprimer le doublon obsolète tout en conservant les pages Explorer actuelles.
-* **Définition de terminé :** dépendances vérifiées, route retirée et, si nécessaire, redirection propre vers `/fr/explorer`, sans second annuaire.
+* **Pourquoi :** supprimer le doublon obsolète tout en conservant les pages Explorer actuelles. `src/components/directory/ThemeCard.astro` et `src/data/themes.ts` sont uniquement liés à cette route et doivent être évalués dans le même chantier.
+* **Définition de terminé :** dépendances vérifiées, route retirée et, si nécessaire, redirection propre vers `/fr/explorer`, sans second annuaire ; fichiers exclusivement liés requalifiés.
 * **Dépendances / décisions :** confirmer le besoin de redirection avant suppression.
+
+### Requalifier les scripts et sources temporaires de migration
+
+* **Type :** nettoyage et documentation — prêt à cadrer.
+* **État :** `src/script-mig/`, ses JSON historiques et `audit-fiches.csv` sont des résidus de migration ; certains scripts peuvent réécrire le corpus. Les interfaces `FicheService` et `FicheMaintenance` n’ont par ailleurs aucun consommateur identifié avec certitude suffisante pour les supprimer sans vérification.
+* **Pourquoi :** distinguer les outils encore utiles des sources temporaires, prévenir toute réutilisation accidentelle et retirer ultérieurement les éléments sans rôle actuel démontré.
+* **Définition de terminé :** chaque fichier concerné qualifié comme outil conservé et documenté ou comme résidu supprimable ; scripts d’écriture sécurisés ou retirés ; types candidats vérifiés séparément avant toute suppression.
+* **Dépendances / décisions :** décider humainement si un workflow d’audit ou d’import CSV doit subsister ; ne supprimer aucun élément sur la seule absence d’une référence textuelle.
 
 ### Documenter et vérifier le déploiement et les intégrations externes
 

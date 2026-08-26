@@ -8,15 +8,16 @@ Il route vers les sources pertinentes et résume seulement les invariants durabl
 
 ## 2. Hiérarchie documentaire
 
-Lire les sources dans cet ordre, puis compléter selon le chantier :
+La porte d’entrée humaine est `README.md`. Pour les agents, `AGENTS.md` reste le point d’entrée principal. Lire ensuite les sources dans cet ordre, puis compléter selon le chantier :
 
-1. `AGENTS.md` — point d’entrée des agents et règles minimales propres à l’environnement ;
-2. `PASSATION.md` — compréhension globale et reprise de contexte ;
-3. documentation spécialisée — notamment `docs/UI-CONTRACT.md` pour l’UI, l’UX, la cohérence visuelle et l’accessibilité cognitive ;
-4. `docs/BACKLOG.md` — source unique des sujets ouverts et dettes suivies ;
-5. protocoles opérationnels adaptés au chantier.
+1. `README.md` — présentation humaine concise du dépôt ;
+2. `AGENTS.md` — routage des agents et règles minimales propres à l’environnement ;
+3. `PASSATION.md` — compréhension globale et reprise de contexte ;
+4. documentation spécialisée — notamment `docs/UI-CONTRACT.md` pour l’UI, l’UX, la cohérence visuelle et l’accessibilité cognitive ;
+5. `docs/BACKLOG.md` — source unique des sujets ouverts et dettes suivies, à consulter lorsque le chantier le nécessite ;
+6. protocole opérationnel adapté au chantier.
 
-Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md` sont encore en cours de reconstruction. Tant qu’ils n’existent pas, ne pas inventer leur contenu ni considérer leur mention comme une autorisation d’exécution.
+Les protocoles validés sont `docs/prompts/START-FEATURE.md` pour un nouveau besoin produit ou technique cohérent et `docs/prompts/START-BACKLOG.md` pour une dette, une maintenance, un diagnostic, un travail de qualité, de documentation ou un sujet déjà suivi. Ils cadrent et préparent le chantier sans autoriser automatiquement son exécution.
 
 Le code, les configurations et les données actuels prévalent sur tout document daté ou contradictoire.
 
@@ -52,11 +53,11 @@ Les pages d’exploration légitimes sont `/fr/explorer`, `/en/explore` et `/it/
 
 Les décisions suivantes sont acquises :
 
-- `descriptionMediation` est conservé ;
+- `descriptionMediation` est conservé et ne doit pas être supprimé ; son contrat reste à aligner entre types, loader, données et validateur, notamment pour de futurs usages de médiation, transcription et préparation de scripts audio ;
 - `recommandable` doit converger vers un booléen strict `true` ou `false` ;
 - `recommandable` indique si une fiche peut être candidate à de futures recommandations contextuelles, sans conditionner sa publication.
 
-Le contrat entre types, JSON, audit, validateur et documentation comporte encore des incohérences. Leur alignement est un chantier du backlog ; ne pas les résoudre silencieusement ni inventer une logique de recommandation.
+Le corpus contient encore des valeurs `recommandable` à aligner et le contrat entre types, JSON, loader, audit, validateur et documentation comporte des incohérences. Leur traitement est un chantier du backlog ; ne pas les résoudre silencieusement ni inventer une logique de recommandation.
 
 ## 6. Internationalisation et médias
 
@@ -78,11 +79,12 @@ L’hébergement actuel repose sur Apache/LWS. La procédure complète de déplo
 
 Les validations humaines d’accessibilité et d’usage restent un chantier ouvert dans `docs/BACKLOG.md`.
 
-## 9. Documents à requalifier
+## 9. Statut des documents de routage
 
-- `README.md` provient encore largement du starter Astro. Il ne prévaut ni sur le code ni sur ce document ; sa reconstruction est suivie dans le chantier de gouvernance documentaire.
-- `docs/migration-astro-etat-2026-08-22.md` est un état historique et daté. Certaines informations sont dépassées ou contradictoires ; il ne constitue pas une norme permanente.
-- `CLAUDE.md` duplique actuellement `AGENTS.md`. Son statut doit être simplifié dans un chantier ultérieur afin d’éviter une divergence.
+- `README.md` est la porte d’entrée humaine concise du dépôt.
+- `AGENTS.md` est le point d’entrée principal des agents.
+- `CLAUDE.md` est un routeur minimal vers `AGENTS.md` et `PASSATION.md` ; il ne porte pas de gouvernance concurrente.
+- `docs/migration-astro-etat-2026-08-22.md` est un document temporaire utilisé pour l’audit de clôture. Il n’est ni normatif ni destiné à devenir une archive permanente et sera supprimé dans une étape ultérieure après transfert des informations encore utiles.
 
 ## 10. Principes Git
 
@@ -114,9 +116,9 @@ Codex inspecte le dépôt réel, vérifie Git, confronte documentation et code, 
 
 Le cycle durable est : comprendre le besoin, lire la gouvernance et les sources spécialisées, vérifier Git, analyser le périmètre, identifier les décisions manquantes, cadrer, obtenir la validation humaine, développer dans le périmètre autorisé, valider, documenter si nécessaire, puis committer. Fusion, push et déploiement restent des étapes distinctes soumises à la décision et à la procédure appropriées.
 
-Une future feature significative devra utiliser `docs/prompts/START-FEATURE.md` lorsque ce protocole existera. Il cadrera le besoin et Git, identifiera une branche adaptée et s’arrêtera avant développement tant que le cadrage n’est pas validé.
+Une feature significative utilise `docs/prompts/START-FEATURE.md`. Ce protocole cadre le besoin et Git, identifie une branche adaptée et s’arrête avant développement tant que le cadrage n’est pas validé.
 
-Un sujet ouvert doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prompts/START-BACKLOG.md` lorsque ce protocole existera. Une entrée backlog n’autorise jamais son exécution, un sujet différé n’est jamais repris automatiquement et un diagnostic n’autorise pas sa correction.
+Un sujet ouvert doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prompts/START-BACKLOG.md`. Une entrée backlog n’autorise jamais son exécution, un sujet différé n’est jamais repris automatiquement et un diagnostic n’autorise pas sa correction.
 
 ## 13. Validations de référence
 
@@ -138,7 +140,7 @@ Après une interruption :
 5. vérifier la racine du dépôt, la branche, les révisions et le working tree ;
 6. identifier précisément le chantier et les décisions encore nécessaires avant toute modification.
 
-Lorsque les protocoles seront disponibles : nouvelle feature vers `START-FEATURE.md`, travail de fond ou backlog vers `START-BACKLOG.md`.
+Utiliser ensuite le protocole approprié : nouvelle feature vers `docs/prompts/START-FEATURE.md`, travail de fond ou backlog vers `docs/prompts/START-BACKLOG.md`.
 
 ## 15. Mise à jour de ce document
 
