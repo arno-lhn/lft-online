@@ -40,14 +40,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 
 ## Diagnostics et dettes Astro confirmées
 
-### Reconstruire et aligner la gouvernance documentaire Astro
-
-* **Type :** documentation — chantier en cours.
-* **État :** gouvernance reconstruite et audit global réalisé ; `README.md`, `AGENTS.md`, `CLAUDE.md`, `PASSATION.md`, le backlog et les deux protocoles sont opérationnels. La clôture documentaire reste en cours.
-* **Pourquoi :** terminer l’alignement des sources actuelles sans conserver de seconde gouvernance ni d’état de migration périmé.
-* **Définition de terminé :** sources documentaires actuelles alignées et cohérence documentaire finale vérifiée.
-* **Dépendances / décisions :** requalification des scripts de migration dans un chantier séparé si elle est retenue.
-
 ### Aligner le contrat et les validations des données pédagogiques
 
 * **Type :** dette de données — prêt à cadrer.
