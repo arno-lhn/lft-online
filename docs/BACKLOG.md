@@ -56,21 +56,13 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 * **Définition de terminé :** périmètre validé, génération automatique reproductible, URL et variantes linguistiques vérifiées.
 * **Dépendances / décisions :** décider explicitement de l’articulation avec le blog séparé avant l’implémentation.
 
-### Retirer la route legacy `/annuaire`
+### Requalifier l’outil d’audit du corpus pédagogique
 
-* **Type :** dette de routing — correction cadrée.
-* **État :** ancienne route de migration sans vocation à être reconstruite ; les routes légitimes sont `/fr/explorer`, `/en/explore` et `/it/esplora`.
-* **Pourquoi :** supprimer le doublon obsolète tout en conservant les pages Explorer actuelles. `src/components/directory/ThemeCard.astro` et `src/data/themes.ts` sont uniquement liés à cette route et doivent être évalués dans le même chantier.
-* **Définition de terminé :** dépendances vérifiées, route retirée et, si nécessaire, redirection propre vers `/fr/explorer`, sans second annuaire ; fichiers exclusivement liés requalifiés.
-* **Dépendances / décisions :** confirmer le besoin de redirection avant suppression.
-
-### Requalifier les scripts et sources temporaires de migration
-
-* **Type :** nettoyage et documentation — prêt à cadrer.
-* **État :** `src/script-mig/`, ses JSON historiques et `audit-fiches.csv` sont des résidus de migration ; certains scripts peuvent réécrire le corpus. Les interfaces `FicheService` et `FicheMaintenance` n’ont par ailleurs aucun consommateur identifié avec certitude suffisante pour les supprimer sans vérification.
-* **Pourquoi :** distinguer les outils encore utiles des sources temporaires, prévenir toute réutilisation accidentelle et retirer ultérieurement les éléments sans rôle actuel démontré.
-* **Définition de terminé :** chaque fichier concerné qualifié comme outil conservé et documenté ou comme résidu supprimable ; scripts d’écriture sécurisés ou retirés ; types candidats vérifiés séparément avant toute suppression.
-* **Dépendances / décisions :** décider humainement si un workflow d’audit ou d’import CSV doit subsister ; ne supprimer aucun élément sur la seule absence d’une référence textuelle.
+* **Type :** diagnostic et outillage de données — à traiter avec le contrat des données pédagogiques.
+* **État :** `src/script-mig/audit-fiches.mjs` est le dernier outil issu de la migration encore conservé. Sa capacité d’audit reste potentiellement utile, mais son contrat n’est pas aligné avec le modèle de données courant et il ne constitue pas un outil normatif actuel.
+* **Pourquoi :** confronter son comportement aux types, JSON, loader et validations actuels avant de décider s’il doit devenir un outil durable.
+* **Définition de terminé :** contrat d’audit aligné et rôle explicite ; emplacement, sortie générée et éventuelle intégration à l’outillage courant décidés.
+* **Dépendances / décisions :** traiter ce besoin avec le chantier d’alignement du contrat et des validations des données pédagogiques, et non comme un workflow d’import legacy isolé.
 
 ### Documenter et vérifier le déploiement et les intégrations externes
 
