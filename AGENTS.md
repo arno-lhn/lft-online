@@ -1,22 +1,32 @@
-## Development
+# AGENTS — LFT Online
 
-When starting the dev server, use background mode:
+## Ordre de lecture
 
-```
+1. Lire `AGENTS.md`.
+2. Lire `PASSATION.md` pour comprendre le projet et reprendre le contexte.
+3. Lire uniquement la documentation spécialisée pertinente.
+4. Consulter `docs/BACKLOG.md` si le chantier concerne un sujet ouvert.
+5. Utiliser le protocole approprié :
+   - nouveau besoin produit ou technique cohérent : `docs/prompts/START-FEATURE.md` ;
+   - dette, maintenance, qualité, documentation, diagnostic ou sujet déjà suivi : `docs/prompts/START-BACKLOG.md`.
+
+Si le chantier touche l’UI, l’UX ou l’accessibilité cognitive, lire `docs/UI-CONTRACT.md`.
+
+## Garde-fous
+
+- Partir d’un état Git propre et signaler toute divergence ou modification inattendue.
+- Ne pas merger, rebaser, stasher ou restaurer automatiquement pour arranger un état Git.
+- Une entrée de backlog ne vaut jamais autorisation de modification.
+- Ne pas mélanger plusieurs sujets indépendants dans un même chantier.
+- Ne pas prendre automatiquement une décision produit, métier, UX ou d’architecture structurante.
+- En cas d’ambiguïté, rapporter la décision nécessaire et arrêter si elle est bloquante.
+
+## Serveur de développement
+
+Démarrer le serveur Astro en arrière-plan :
+
+```sh
 astro dev --background
 ```
 
-Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
-
-## Documentation
-
-Full documentation: https://docs.astro.build
-
-Consult these guides before working on related tasks:
-
-- [Adding pages, dynamic routes, or middleware](https://docs.astro.build/en/guides/routing/)
-- [Working with Astro components](https://docs.astro.build/en/basics/astro-components/)
-- [Using React, Vue, Svelte, or other framework components](https://docs.astro.build/en/guides/framework-components/)
-- [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
-- [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
-- [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+Le gérer avec `astro dev stop`, `astro dev status` et `astro dev logs`.
