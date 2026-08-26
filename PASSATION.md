@@ -84,7 +84,6 @@ Les validations humaines d’accessibilité et d’usage restent un chantier ouv
 - `README.md` est la porte d’entrée humaine concise du dépôt.
 - `AGENTS.md` est le point d’entrée principal des agents.
 - `CLAUDE.md` est un routeur minimal vers `AGENTS.md` et `PASSATION.md` ; il ne porte pas de gouvernance concurrente.
-- `docs/migration-astro-etat-2026-08-22.md` est un document temporaire utilisé pour l’audit de clôture. Il n’est ni normatif ni destiné à devenir une archive permanente et sera supprimé dans une étape ultérieure après transfert des informations encore utiles.
 
 ## 10. Principes Git
 
