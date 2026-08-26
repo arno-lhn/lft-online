@@ -1,22 +1,12 @@
-## Development
+# Claude — LFT Online
 
-When starting the dev server, use background mode:
+Ce dépôt utilise `AGENTS.md` comme point d’entrée principal de gouvernance pour les agents.
 
-```
-astro dev --background
-```
+Lire d’abord :
 
-Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
+- `AGENTS.md` ;
+- puis `PASSATION.md`.
 
-## Documentation
+Pour les sujets spécialisés, suivre ensuite le routage documentaire défini dans `AGENTS.md`.
 
-Full documentation: https://docs.astro.build
-
-Consult these guides before working on related tasks:
-
-- [Adding pages, dynamic routes, or middleware](https://docs.astro.build/en/guides/routing/)
-- [Working with Astro components](https://docs.astro.build/en/basics/astro-components/)
-- [Using React, Vue, Svelte, or other framework components](https://docs.astro.build/en/guides/framework-components/)
-- [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
-- [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
-- [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+Ne pas dupliquer ici les règles Git, les protocoles feature/backlog, l’architecture, les règles UI, le backlog ou les commandes détaillées.
