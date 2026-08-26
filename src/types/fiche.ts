@@ -74,15 +74,3 @@ export interface FicheServiceLocale {
   ficheSynthetique: FicheSynthetique;
   audio: FicheAudio;
 }
-
-export interface FicheService {
-  source: FicheSource;
-  content: Record<Locale, FicheServiceLocale>;
-}
-
-export interface FicheMaintenance {
-  derniereVerificationSource: string | null;
-  statutSource: string | null;
-  derniereRevisionContenu: string | null;
-  prochaineRevision: string | null;
-}

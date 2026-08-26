@@ -60,7 +60,14 @@ RewriteRule ^(fr|en|it)/blog/(.+[^/])$ /$1/blog/$2/ [R=301,L]
 
 
 ###############################################################################
-# 4. Normalisation des URLs Astro
+# 4. Route Astro historique
+###############################################################################
+
+RewriteRule ^annuaire/?$ /fr/explorer [R=301,L]
+
+
+###############################################################################
+# 5. Normalisation des URLs Astro
 ###############################################################################
 
 # Hors blog, les URLs publiques ne possedent pas de slash final.
@@ -71,7 +78,7 @@ RewriteRule ^(.+)/$ /$1 [R=301,L]
 
 
 ###############################################################################
-# 5. Redirections historiques
+# 6. Redirections historiques
 ###############################################################################
 
 # Ancienne homepage.
@@ -106,7 +113,7 @@ RewriteRule ^fiche/(.*)$ /fr/fiche/$1 [R=301,L]
 
 
 ###############################################################################
-# 6. Reecriture interne du blog
+# 7. Reecriture interne du blog
 ###############################################################################
 
 RewriteRule ^(fr|en|it)/blog/?$ /blog/$1/blog/ [L]
@@ -114,7 +121,7 @@ RewriteRule ^(fr|en|it)/blog/(.+)/$ /blog/$1/blog/$2/ [L]
 
 
 ###############################################################################
-# 7. Resolution des pages statiques Astro
+# 8. Resolution des pages statiques Astro
 ###############################################################################
 
 # Astro genere /chemin/index.html.
@@ -125,7 +132,7 @@ RewriteRule ^(.+)$ $1/index.html [L]
 
 
 ###############################################################################
-# 8. Erreurs HTTP
+# 9. Erreurs HTTP
 ###############################################################################
 
 ErrorDocument 404 /404.html
