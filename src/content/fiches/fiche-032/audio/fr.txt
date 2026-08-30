@@ -1,0 +1,9 @@
+Nous allons voir comment créer un compte Doctolib et prendre un rendez-vous médical en ligne.
+
+Préparez une adresse e-mail, un numéro de téléphone valide et vos informations personnelles, notamment votre nom, votre date de naissance et votre adresse.
+
+Rendez-vous sur le site officiel de Doctolib et cliquez sur Se connecter, puis sur S’inscrire. Remplissez les informations demandées. Validez votre numéro de téléphone avec le code reçu par S M S.
+
+Connectez-vous ensuite à votre compte et recherchez un médecin ou un spécialiste. Choisissez un créneau, c’est-à-dire une date et une heure disponibles. Avant de confirmer, contrôlez le nom du médecin, la date et l’horaire.
+
+Validez le rendez-vous et conservez le S M S ou l’e-mail de confirmation. Ce message prouve que le rendez-vous a bien été réservé et vous permettra de le retrouver.

@@ -1,0 +1,9 @@
+Nous allons voir comment connecter votre smartphone à un réseau Wi-Fi.
+
+Préparez le nom du réseau et son mot de passe. Vérifiez aussi que votre téléphone a assez de batterie pour terminer la connexion.
+
+Ouvrez les réglages rapides ou les paramètres du smartphone, puis activez le Wi-Fi. Affichez la liste des réseaux disponibles et choisissez celui que vous souhaitez utiliser. Vérifiez bien son nom pour ne pas vous connecter au mauvais réseau.
+
+Si le téléphone le demande, saisissez le mot de passe du Wi-Fi. Ce code secret permet d’utiliser le réseau. Lorsque la connexion est établie, le statut du réseau doit indiquer Connecté.
+
+Ne partagez pas le mot de passe avec des inconnus. Sur un réseau Wi-Fi public non protégé, évitez les opérations sensibles.

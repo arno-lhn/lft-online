@@ -1,0 +1,9 @@
+Nous allons voir comment numériser un document papier avec une imprimante reliée à votre ordinateur.
+
+Vérifiez que l’imprimante est installée, branchée à l’ordinateur et allumée. Préparez un document propre et lisible, ainsi qu’un dossier où enregistrer le fichier obtenu.
+
+Posez le document bien à plat sur la vitre de l’imprimante. Alignez-le soigneusement pour qu’aucune partie ne soit coupée. Ouvrez ensuite l’outil de numérisation de Windows et choisissez le scanner correspondant à votre imprimante.
+
+Lancez la numérisation. Attendez qu’elle soit terminée avant d’ouvrir le capot. Enregistrez ensuite le document sur l’ordinateur, par exemple au format P D F, couramment utilisé pour envoyer ou archiver un document.
+
+Notez bien le dossier choisi afin de pouvoir retrouver facilement le fichier numérisé.

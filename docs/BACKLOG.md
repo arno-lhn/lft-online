@@ -40,14 +40,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 
 ## Diagnostics et dettes Astro confirmées
 
-### Aligner le contrat et les validations des données pédagogiques
-
-* **Type :** dette de données — prêt à cadrer.
-* **État :** types TypeScript, loader, JSON, audit, validateur et documentation normative ne sont pas alignés. `descriptionMediation` n’a pas encore un contrat cohérent et 33 valeurs `recommandable` sont encore `null`.
-* **Pourquoi :** rendre le modèle et ses contrôles cohérents. `descriptionMediation` est conservé pour ses usages de médiation et médias. `recommandable` doit devenir strictement `true` ou `false` et indiquer si une fiche peut être candidate à de futures recommandations contextuelles, sans conditionner sa publication.
-* **Définition de terminé :** types, loader, corpus JSON, scripts d’audit, validateur et documentation normative alignés sur ces décisions et validés sur l’ensemble du corpus.
-* **Dépendances / décisions :** attribution éditoriale des 33 valeurs `recommandable` actuellement indéterminées ; aucun moteur de recommandation à développer dans ce chantier.
-
 ### Définir et générer le sitemap Astro
 
 * **Type :** diagnostic SEO/routing puis correction.

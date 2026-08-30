@@ -1,7 +1,6 @@
 {
   "nom": "Crédit Agricole",
   "description": "Download, install and open the Crédit Agricole app on your smartphone.",
-  "descriptionMediation": "You open the app store on your phone. You search for the Crédit Agricole app, then install it. You launch the app after installation. You log in with your online banking login details. You then access your accounts from the app.",
   "ficheSynthetique": {
     "essentiel": [
       "Open the Play Store or App Store on your smartphone.",

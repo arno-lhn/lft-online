@@ -51,13 +51,11 @@ Les pages d’exploration légitimes sont `/fr/explorer`, `/en/explore` et `/it/
 
 ## 5. Données pédagogiques
 
-Les décisions suivantes sont acquises :
+Le champ canonique de présentation d’une fiche ou d’un service est `description`. L’ancien champ de médiation a été retiré du modèle et du corpus.
 
-- `descriptionMediation` est conservé et ne doit pas être supprimé ; son contrat reste à aligner entre types, loader, données et validateur, notamment pour de futurs usages de médiation, transcription et préparation de scripts audio ;
-- `recommandable` doit converger vers un booléen strict `true` ou `false` ;
-- `recommandable` indique si une fiche peut être candidate à de futures recommandations contextuelles, sans conditionner sa publication.
+`recommandable` est un booléen strict. Toutes les fiches de la V1 utilisent actuellement `false` ; elles pourront être rendues candidates à de futures recommandations contextuelles individuellement, sans que cette valeur conditionne leur publication ou leur accès direct.
 
-Le corpus contient encore des valeurs `recommandable` à aligner et le contrat entre types, JSON, loader, audit, validateur et documentation comporte des incohérences. Leur traitement est un chantier du backlog ; ne pas les résoudre silencieusement ni inventer une logique de recommandation.
+Toute source vidéo doit renseigner `dureeSecondes` avec sa durée réelle, exprimée en secondes sous la forme d’un nombre strictement positif. Une durée inconnue doit rester signalée comme donnée manquante plutôt que recevoir une valeur estimée.
 
 ## 6. Internationalisation et médias
 

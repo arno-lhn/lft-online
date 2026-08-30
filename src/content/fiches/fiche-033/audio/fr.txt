@@ -1,0 +1,9 @@
+Nous allons voir comment rechercher et réserver une chambre d’hôtel sur Booking.
+
+Préparez la ville et les dates du séjour, le nombre de voyageurs et de chambres, ainsi qu’un moyen de paiement accepté si nécessaire.
+
+Connectez-vous ou créez un compte sur le site. Saisissez la destination, les dates et le nombre de personnes, puis lancez la recherche. Choisissez un hébergement adapté. Consultez sa note et ses principaux avis.
+
+Avant de réserver, vérifiez le prix et les conditions d’annulation, c’est-à-dire les règles appliquées si vous devez modifier ou annuler le séjour.
+
+Cliquez sur Réserver et remplissez les informations demandées. Contrôlez le nom et les coordonnées du voyageur, puis validez. Notez enfin les détails du séjour afin de pouvoir retrouver facilement votre réservation dans votre compte utilisateur.

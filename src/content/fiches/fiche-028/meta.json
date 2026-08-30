@@ -1,7 +1,7 @@
 {
   "id": "fiche-028",
   "actif": true,
-  "recommandable": null,
+  "recommandable": false,
   "niveau": "debutant",
   "theme": "numerique",
   "sousTheme": "ordinateur",

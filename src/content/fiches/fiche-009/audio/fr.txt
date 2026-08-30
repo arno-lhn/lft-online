@@ -1,0 +1,9 @@
+Nous allons voir comment utiliser FranceConnect pour accéder à un service public en ligne avec un compte que vous possédez déjà.
+
+Avant de commencer, préparez l’identifiant et le mot de passe d’un compte proposé par FranceConnect, par exemple votre compte des impôts, Ameli ou La Poste. Gardez aussi votre messagerie accessible si un code de sécurité vous est envoyé.
+
+Ouvrez le site du service souhaité et vérifiez que son adresse est correcte. Cliquez sur le bouton FranceConnect, puis choisissez le compte que vous voulez utiliser. Saisissez les identifiants de ce compte et validez.
+
+Acceptez ensuite la connexion pour accéder au service demandé. FranceConnect vous permet ainsi de vous connecter avec un compte existant. FranceConnect Plus est une version plus sécurisée destinée aux démarches sensibles.
+
+Ne communiquez jamais votre mot de passe par téléphone ou par e-mail. Sur un ordinateur partagé, déconnectez-vous lorsque votre démarche est terminée.

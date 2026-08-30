@@ -1,0 +1,15 @@
+Nous allons voir comment vous connecter à votre compte Ameli en utilisant un code de sécurité reçu par e-mail.
+
+Avant de commencer, vérifiez que vous pouvez ouvrir la boîte e-mail associée à votre compte Ameli. Lorsque vous consulterez vos messages, gardez la page de connexion ouverte. Si vous souhaitez ensuite activer la biométrie, gardez également votre smartphone à portée de main.
+
+Rendez-vous sur le site du compte Ameli. Saisissez votre identifiant et votre mot de passe.
+
+Une adresse e-mail s’affiche. Vérifiez attentivement qu’il s’agit bien de la vôtre. Demandez ensuite l’envoi du code de sécurité, puis ouvrez votre messagerie.
+
+Vous allez recevoir un e-mail contenant une suite de chiffres. Cette suite est le code de sécurité qui permet de vérifier votre identité. Notez ce code. Si le message n’apparaît pas dans votre boîte de réception, regardez aussi dans le dossier spam.
+
+Revenez ensuite sur la page Ameli restée ouverte et saisissez le code. Faites-le dans le temps indiqué. Si le code n’est plus valable, demandez-en un nouveau. Prenez aussi le temps de vérifier les chiffres saisis. Plusieurs erreurs peuvent bloquer temporairement le compte pendant quelques minutes.
+
+Une fois le code accepté, vous êtes connecté à votre compte Ameli.
+
+Si vous choisissez d’activer la biométrie sur votre smartphone, vous pourrez utiliser votre empreinte digitale ou la reconnaissance de votre visage pour vous connecter.

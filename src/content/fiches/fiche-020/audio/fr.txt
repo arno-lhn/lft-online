@@ -1,0 +1,9 @@
+Nous allons voir comment installer une application depuis le Play Store sur un smartphone Android.
+
+Avant de commencer, activez votre connexion internet, par Wi-Fi ou avec les données mobiles. Vérifiez que le téléphone dispose d’assez de place et qu’un compte Google est déjà configuré.
+
+Ouvrez le Play Store, qui est la boutique d’applications des téléphones Android. Saisissez le nom de l’application dans la barre de recherche, puis choisissez-la dans la liste des résultats.
+
+Avant de continuer, vérifiez le nom de l’éditeur. Si vous hésitez, consultez aussi la note globale. N’installez pas une application dont vous ne connaissez pas l’origine.
+
+Appuyez sur Installer. Le téléphone télécharge puis ajoute l’application. Attendez la fin de l’installation, puis appuyez sur Ouvrir pour la lancer.

@@ -1,0 +1,9 @@
+Nous allons voir comment organiser vos fichiers dans des dossiers clairs pour les retrouver plus facilement.
+
+Avant de commencer, choisissez un classement simple, par thème ou par année. Préparez une liste des documents importants à regrouper et prévoyez un peu de temps pour les premiers rangements.
+
+Ouvrez l’explorateur de fichiers, l’outil qui affiche les dossiers et les fichiers de l’ordinateur. Dans le bon emplacement, créez un nouveau dossier et donnez-lui un nom précis, par exemple Impôts deux mille vingt-cinq.
+
+Déplacez les fichiers dans les dossiers adaptés. Évitez d’accumuler trop de sous-dossiers, car un classement trop profond devient difficile à parcourir. Ne déplacez pas un fichier si vous risquez de ne plus savoir où le retrouver.
+
+Vous pouvez placer les dossiers importants dans l’accès rapide ou sur le bureau pour créer un raccourci vers ceux que vous utilisez souvent.

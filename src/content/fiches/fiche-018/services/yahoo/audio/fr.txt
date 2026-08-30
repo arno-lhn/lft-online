@@ -1,0 +1,9 @@
+Nous allons voir comment envoyer un e-mail avec une ou plusieurs pièces jointes depuis Yahoo Mail.
+
+Préparez les fichiers déjà enregistrés sur l’ordinateur, l’adresse e-mail du destinataire et un accès à Internet.
+
+Ouvrez Yahoo Mail et cliquez sur Écrire. Saisissez l’adresse du destinataire et l’objet du message, puis écrivez un court texte.
+
+Cliquez sur le bouton en forme de trombone pour joindre les fichiers. Une pièce jointe est un fichier ajouté au message. Vérifiez que les bons fichiers apparaissent et qu’ils ne dépassent pas la taille maximale autorisée.
+
+Relisez l’adresse du destinataire et contrôlez son orthographe. Lorsque les pièces jointes et l’adresse sont correctes, cliquez sur Envoyer.

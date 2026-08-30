@@ -1,7 +1,7 @@
 {
   "id": "fiche-001",
   "actif": true,
-  "recommandable": true,
+  "recommandable": false,
   "multiService": false,
   "niveau": "debutant",
   "theme": "numerique",

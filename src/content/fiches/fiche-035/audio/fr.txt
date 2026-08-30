@@ -1,0 +1,9 @@
+Nous allons voir comment débloquer une carte SIM verrouillée avec son code PUK, puis choisir un nouveau code PIN.
+
+Préparez le téléphone contenant la carte SIM verrouillée, le code PUK associé à cette carte et le nouveau code PIN que vous souhaitez utiliser.
+
+Commencez par retrouver le bon code PUK. Ne le confondez pas avec le code PIN. Le code PIN protège l’accès à la carte SIM, tandis que le code PUK permet de la débloquer.
+
+Saisissez le code PUK sur le téléphone, puis validez-le. Choisissez ensuite un nouveau code PIN. Saisissez ce nouveau code une deuxième fois pour le confirmer.
+
+Vérifiez que les deux saisies du nouveau code PIN sont identiques. Utilisez uniquement le code PUK correspondant à la carte SIM qui est actuellement verrouillée.

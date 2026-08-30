@@ -1,7 +1,7 @@
 {
   "id": "fiche-016",
-  "actif": false,
-  "recommandable": null,
+  "actif": true,
+  "recommandable": false,
   "niveau": "debutant",
   "theme": "numerique",
   "sousTheme": "email",
@@ -22,7 +22,6 @@
   "serviceDefaut": "gmail",
   "services": [
     "gmail",
-    "yahoo",
     "outlook"
   ]
 }

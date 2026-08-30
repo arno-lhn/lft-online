@@ -1,11 +1,32 @@
 {
   "nom": "Outlook",
-  "description": "Créer une adresse Outlook gratuite pour envoyer et recevoir des emails.",
+  "description": "Créer un compte e-mail sur Outlook pour accéder à sa boîte mail.",
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Se rendre sur Google, rechercher - outlook - et cliquer sur le premier lien.",
+      "Cliquer sur - connexion - en haut de l'écran puis sur 'vous n'avez pas encore de compte'.",
+      "Choisir le nom de l'adresse e-mail et cliquer sur suivant.",
+      "Créer un mot de passe bien sécurisé.",
+      "Saisir son nom et son prénom.",
+      "Renseigner sa date de naissance et son pays.",
+      "Remplir le test de sécurité pour s'assurer que vous n'êtes pas un robot et terminer."
+    ],
+    "aPrevoir": [
+      "Une idée de nom d'adresse e-mail à utiliser.",
+      "Un mot de passe sécurisé.",
+      "Saisir son prénom, son nom, sa date de naissance et son pays."
+    ],
+    "pointsVigilance": [
+      "Choisir un mot de passe bien sécurisé.",
+      "Remplir avec succès le test de sécurité anti-robot."
+    ],
+    "comprendre": [
+      "adresse Outlook = nom d'utilisateur choisi suivi de l'extension de messagerie - @outlook.fr",
+      "mot de passe = code secret sécurisé pour accéder à sa boîte mail",
+      "test robot = vérification de sécurité pour s'assurer que vous êtes un humain"
+    ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-016-outlook.mp3"
+  }
 }

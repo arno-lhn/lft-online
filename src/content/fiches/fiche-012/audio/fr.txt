@@ -1,0 +1,9 @@
+Nous allons voir comment reconnaître un faux e-mail, aussi appelé phishing, et éviter de transmettre vos informations à un fraudeur.
+
+Prenez votre temps et lisez le message sans cliquer. Regardez l’adresse de l’expéditeur, c’est-à-dire la personne ou le service qui a envoyé l’e-mail. Comparez le message avec ceux que vous recevez habituellement.
+
+Méfiez-vous d’une adresse étrange, d’un ton pressant, d’une demande d’argent ou de codes. N’envoyez jamais d’informations sensibles en réponse à ce type de message.
+
+N’ouvrez pas un lien qui paraît inhabituel, raccourci ou suspect. Un lien suspect est une adresse internet qui ne semble pas normale. N’ouvrez pas non plus une pièce jointe si vous avez un doute.
+
+Ces vérifications simples vous permettent de repérer un message conçu pour voler vos informations sans agir dans la précipitation.

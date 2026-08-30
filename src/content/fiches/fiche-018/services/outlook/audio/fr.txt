@@ -1,0 +1,9 @@
+Nous allons voir comment envoyer un e-mail avec une pièce jointe depuis Outlook.
+
+Préparez l’adresse du destinataire, repérez l’endroit où le fichier est enregistré sur l’ordinateur et vérifiez que la connexion Internet fonctionne.
+
+Ouvrez Outlook et cliquez sur Nouveau message. Saisissez l’adresse du destinataire et l’objet, puis écrivez un message simple.
+
+Cliquez sur Joindre, ou sur l’icône en forme d’agrafe, et choisissez le fichier. La pièce jointe est le fichier ajouté à votre e-mail. Évitez d’envoyer un fichier trop lourd.
+
+Avant de cliquer sur Envoyer, vérifiez que le bon fichier est joint et relisez attentivement l’adresse du destinataire. Lorsque ces informations sont correctes, envoyez le message.

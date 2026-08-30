@@ -1,0 +1,9 @@
+Nous allons voir comment activer des options d’accessibilité sur votre smartphone, comme le lecteur d’écran.
+
+Prévoyez un moment au calme et vérifiez que le téléphone a assez de batterie. Si vous craignez de vous tromper, vous pouvez demander l’aide d’une autre personne.
+
+Ouvrez les paramètres du smartphone, puis entrez dans le menu Accessibilité. Activez le lecteur d’écran, par exemple TalkBack. Cette fonction utilise une voix pour lire ce qui est affiché.
+
+Suivez les consignes pour apprendre les gestes de base. Les mouvements du doigt servant à se déplacer et à valider changent lorsque le lecteur d’écran est actif. Avancez lentement pour éviter de vous perdre dans les menus.
+
+Vous pouvez aussi ajuster la taille du texte ou activer d’autres aides. Notez comment désactiver l’option afin de pouvoir revenir au réglage précédent si nécessaire.

@@ -1,0 +1,9 @@
+Nous allons voir comment trouver et suivre un itinéraire avec Google Maps.
+
+Préparez l’adresse exacte ou le nom du lieu à rejoindre. Vérifiez que votre connexion internet est active et, si vous utilisez un téléphone en déplacement, que sa batterie est suffisante.
+
+Ouvrez Google Maps sur l’ordinateur ou le téléphone. Saisissez le lieu recherché dans la barre de recherche, puis cliquez sur Itinéraire. Vérifiez le point de départ proposé.
+
+Choisissez votre mode de transport : voiture, transports en commun, marche ou vélo. Regardez la durée du trajet et l’heure d’arrivée estimée. Lancez ensuite l’itinéraire et suivez les indications jusqu’à destination.
+
+Si vous conduisez, ne manipulez pas le téléphone. Utilisez un support ou confiez-le à un passager. Vérifiez toujours que le point de départ correspond bien à votre position avant de commencer.

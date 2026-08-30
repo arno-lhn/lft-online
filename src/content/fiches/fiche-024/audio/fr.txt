@@ -1,0 +1,7 @@
+Nous allons voir comment télécharger un fichier depuis Internet et l’ouvrir sur votre ordinateur.
+
+Avant de commencer, vérifiez que la connexion internet fonctionne et que le disque de l’ordinateur dispose d’assez de place. Repérez si possible le nom du fichier ou son type, par exemple un P D F, une image ou un document.
+
+Cliquez sur le lien ou le bouton de téléchargement, puis attendez la fin de l’opération dans le navigateur. Ouvrez ensuite le dossier Téléchargements de l’ordinateur et repérez le fichier dans la liste. Double-cliquez dessus pour l’ouvrir.
+
+Téléchargez uniquement depuis des sites de confiance. Avant d’ouvrir le fichier, vérifiez son nom et son extension, c’est-à-dire la fin du nom qui indique son type. N’ouvrez jamais un fichier si vous ne savez pas d’où il vient.

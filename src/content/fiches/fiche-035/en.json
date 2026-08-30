@@ -1,7 +1,7 @@
 {
   "slug": "unlock-your-phone-with-a-puk-code",
   "titre": "Unlock your phone with a PUK code",
-  "description": "",
+  "description": "Find and enter the PUK code, then choose a new PIN code to unlock a locked SIM card.",
   "tags": [
     "smartphone",
     "code-puk",
@@ -9,10 +9,28 @@
     "deblocage"
   ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Find the PUK code associated with the SIM card.",
+      "Enter the PUK code on the phone.",
+      "Confirm the PUK code.",
+      "Choose a new PIN code.",
+      "Enter the new PIN code a second time to confirm it."
+    ],
+    "aPrevoir": [
+      "The phone containing the locked SIM card.",
+      "The PUK code associated with this SIM card.",
+      "A new PIN code."
+    ],
+    "pointsVigilance": [
+      "Do not confuse the PIN code with the PUK code.",
+      "Use the PUK code associated with the locked SIM card.",
+      "Enter the same new PIN code when confirming it."
+    ],
+    "comprendre": [
+      "SIM card = card that allows you to use your mobile phone plan",
+      "PIN code = code that protects access to the SIM card",
+      "PUK code = code that unlocks a locked SIM card"
+    ]
   },
   "audio": {}
 }

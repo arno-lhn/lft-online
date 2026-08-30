@@ -57,7 +57,7 @@ function requireArray(object, field, filename) {
   }
 }
 
-function validateSource(source, filename, durationRequired) {
+function validateSource(source, filename) {
   requireString(source, "type", filename);
   requireString(source, "url", filename);
   requireString(source, "videoId", filename);
@@ -71,14 +71,11 @@ function validateSource(source, filename, durationRequired) {
   }
 
   if (
-    (durationRequired || source.dureeSecondes !== undefined) &&
-    (
-      typeof source.dureeSecondes !== "number" ||
-      source.dureeSecondes <= 0
-    )
+    typeof source.dureeSecondes !== "number" ||
+    source.dureeSecondes <= 0
   ) {
     addError(
-      `${filename} : "dureeSecondes" doit être un nombre supérieur à 0`,
+      `${filename} : "dureeSecondes" est obligatoire et doit être un nombre supérieur à 0`,
     );
   }
 }
@@ -122,7 +119,7 @@ function validateSimpleFiche(meta) {
   const source = readJson(ficheDirectory, "source.json");
 
   if (source) {
-    validateSource(source, "source.json", true);
+    validateSource(source, "source.json");
   }
 
   for (const locale of locales) {
@@ -136,7 +133,6 @@ function validateSimpleFiche(meta) {
     requireString(content, "slug", filename);
     requireString(content, "titre", filename);
     requireString(content, "description", filename);
-    requireString(content, "descriptionMediation", filename);
     requireArray(content, "tags", filename);
     validateSummary(content, filename);
     validateAudio(content, filename);
@@ -202,7 +198,7 @@ function validateMultiServiceFiche(meta) {
     const source = readJson(serviceDirectory, "source.json", sourceLabel);
 
     if (source) {
-      validateSource(source, sourceLabel, false);
+      validateSource(source, sourceLabel);
     }
 
     for (const locale of locales) {
@@ -216,7 +212,6 @@ function validateMultiServiceFiche(meta) {
 
       requireString(content, "nom", contentLabel);
       requireString(content, "description", contentLabel);
-      requireString(content, "descriptionMediation", contentLabel);
       validateSummary(content, contentLabel);
       validateAudio(content, contentLabel);
     }
@@ -262,7 +257,6 @@ if (meta) {
 if (maintenance) {
   const nullableFields = [
     "derniereVerificationSource",
-    "statutSource",
     "derniereRevisionContenu",
     "prochaineRevision",
   ];

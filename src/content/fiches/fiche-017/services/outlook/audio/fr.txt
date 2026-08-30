@@ -1,0 +1,9 @@
+Nous allons voir comment vous connecter à Outlook pour consulter vos messages.
+
+Préparez votre adresse e-mail Microsoft, qui peut être une adresse Outlook, Hotmail, Live ou M S N. Gardez aussi votre mot de passe et vérifiez que la connexion Internet fonctionne.
+
+Ouvrez un navigateur et rendez-vous sur la page officielle de connexion Outlook. Cliquez sur Connexion, puis saisissez votre adresse e-mail. Entrez ensuite le mot de passe de votre compte Microsoft et validez.
+
+Attendez que la boîte de réception apparaisse. Cette page affiche les nouveaux messages. Cliquez sur celui que vous souhaitez lire.
+
+Ne communiquez jamais votre mot de passe à une autre personne. Si vous utilisez un ordinateur partagé, déconnectez-vous de votre compte après avoir consulté vos messages.

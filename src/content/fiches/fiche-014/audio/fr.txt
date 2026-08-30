@@ -1,0 +1,9 @@
+Nous allons voir comment utiliser un gestionnaire de mots de passe, aussi appelé coffre-fort, pour conserver vos codes.
+
+Avant de commencer, choisissez une phrase que vous retiendrez facilement pour créer un mot de passe maître. Ce sera le seul mot de passe permettant d’ouvrir le coffre-fort. Préparez aussi quelques sites que vous utilisez souvent.
+
+Installez le gestionnaire sur votre appareil, puis créez un mot de passe maître long et difficile à deviner. Ouvrez le coffre-fort avec ce mot de passe. Ajoutez ensuite vos identifiants pour chaque site : le nom du site, votre nom d’utilisateur et le mot de passe correspondant.
+
+Le gestionnaire pourra alors remplir vos mots de passe sur les sites concernés.
+
+Ne partagez jamais le mot de passe maître. Ne le laissez pas écrit en clair sur un papier. Lorsque vous quittez votre ordinateur ou votre téléphone, verrouillez le coffre-fort.

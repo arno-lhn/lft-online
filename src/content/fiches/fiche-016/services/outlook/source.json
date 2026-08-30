@@ -1,7 +1,8 @@
 {
   "type": "youtube",
-  "url": "",
-  "videoId": "",
-  "auteur": "",
-  "auteurUrl": ""
+  "url": "https://www.youtube.com/watch?v=Kxz8AbDv_UM",
+  "videoId": "Kxz8AbDv_UM",
+  "auteur": "@En1minute",
+  "auteurUrl": "https://www.youtube.com/@En1minute",
+  "dureeSecondes": 219
 }

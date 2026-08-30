@@ -1,0 +1,9 @@
+Nous allons voir comment chercher un trajet, acheter un billet sur SNCF Connect et conserver la confirmation.
+
+Préparez les gares de départ et d’arrivée, votre carte bancaire et un accès à votre boîte e-mail ou à votre compte.
+
+Indiquez la gare de départ, la gare d’arrivée, la date et l’heure. Choisissez un train et un tarif adapté. Vérifiez le sens du trajet et la date avant de poursuivre.
+
+Saisissez les informations du voyageur. Contrôlez le nombre de personnes et la classe choisie. Lisez ensuite le récapitulatif du trajet, le prix et les conditions. Assurez-vous que tout vous convient avant de payer.
+
+Effectuez le paiement en ligne et conservez la confirmation. Elle peut contenir un billet numérique à présenter sur un écran ainsi qu’une référence de commande, c’est-à-dire le code qui permet de retrouver votre billet.

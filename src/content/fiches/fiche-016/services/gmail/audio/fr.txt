@@ -1,0 +1,9 @@
+Nous allons voir comment créer une adresse Gmail pour utiliser une messagerie et les services Google.
+
+Préparez votre prénom, votre nom et votre date de naissance. Réfléchissez à une adresse Gmail que vous aimeriez utiliser et à un mot de passe long, facile à retenir pour vous mais difficile à deviner.
+
+Ouvrez la page de création d’un compte Google. Remplissez les champs obligatoires avec les informations demandées. Choisissez ensuite une adresse Gmail encore disponible. Cette adresse sera composée d’un nom d’utilisateur suivi de arobase Gmail point com.
+
+Créez votre mot de passe et saisissez-le une seconde fois pour le confirmer. Validez enfin les informations pour terminer la création du compte.
+
+Notez exactement votre nouvelle adresse Gmail et conservez votre mot de passe en lieu sûr. Ne partagez jamais ce mot de passe avec une autre personne.

@@ -1,7 +1,6 @@
 {
   "nom": "Crédit Mutuel",
   "description": "Download, install and open the Crédit Mutuel app on your smartphone.",
-  "descriptionMediation": "You open the app store on your phone. You search for the Crédit Mutuel app and install it. You launch the app and enter your banking login details. You confirm your identity with the code received by SMS. You then access your accounts from the app.",
   "ficheSynthetique": {
     "essentiel": [
       "Open the app store on your smartphone.",

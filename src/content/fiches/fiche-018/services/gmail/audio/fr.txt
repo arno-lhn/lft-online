@@ -1,0 +1,9 @@
+Nous allons voir comment envoyer un e-mail avec une pièce jointe depuis Gmail.
+
+Avant de commencer, connectez-vous à Gmail. Vérifiez que le fichier est déjà enregistré sur l’ordinateur et préparez l’adresse e-mail du destinataire.
+
+Cliquez sur Nouveau message. Saisissez l’adresse du destinataire et l’objet de l’e-mail, puis écrivez quelques mots dans le message.
+
+Cliquez sur le bouton en forme de trombone pour choisir le fichier à joindre. Une pièce jointe est un fichier ajouté à l’e-mail. Attendez la fin de son chargement sans fermer la fenêtre.
+
+Avant l’envoi, relisez l’adresse du destinataire et vérifiez que vous avez sélectionné le bon fichier. Lorsque tout est correct et que le chargement est terminé, cliquez sur Envoyer.

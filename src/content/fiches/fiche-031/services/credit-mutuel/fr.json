@@ -1,7 +1,6 @@
 {
   "nom": "Crédit Mutuel",
   "description": "Télécharger, installer et ouvrir l’application Crédit Mutuel sur son smartphone.",
-  "descriptionMediation": "Vous ouvrez la boutique d’applications de votre téléphone. Vous cherchez l’application Crédit Mutuel et vous l’installez. Vous lancez l’application et saisissez vos identifiants bancaires. Vous confirmez votre identité avec le code reçu par SMS. Vous accédez ensuite à vos comptes depuis l’application.",
   "ficheSynthetique": {
     "essentiel": [
       "Ouvrir la boutique d’applications de son smartphone.",

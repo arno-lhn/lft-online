@@ -1,7 +1,7 @@
 {
   "slug": "sbloccare-il-telefono-con-un-codice-puk",
   "titre": "Sbloccare il telefono con un codice PUK",
-  "description": "",
+  "description": "Recuperare e inserire il codice PUK, poi scegliere un nuovo codice PIN per sbloccare una scheda SIM bloccata.",
   "tags": [
     "smartphone",
     "code-puk",
@@ -9,10 +9,28 @@
     "deblocage"
   ],
   "ficheSynthetique": {
-    "essentiel": [],
-    "aPrevoir": [],
-    "pointsVigilance": [],
-    "comprendre": []
+    "essentiel": [
+      "Recuperare il codice PUK associato alla scheda SIM.",
+      "Inserire il codice PUK sul telefono.",
+      "Confermare il codice PUK.",
+      "Scegliere un nuovo codice PIN.",
+      "Inserire una seconda volta il nuovo codice PIN per confermarlo."
+    ],
+    "aPrevoir": [
+      "Il telefono che contiene la scheda SIM bloccata.",
+      "Il codice PUK associato a questa scheda SIM.",
+      "Un nuovo codice PIN."
+    ],
+    "pointsVigilance": [
+      "Non confondere il codice PIN con il codice PUK.",
+      "Usare il codice PUK associato alla scheda SIM bloccata.",
+      "Inserire lo stesso nuovo codice PIN durante la conferma."
+    ],
+    "comprendre": [
+      "scheda SIM = scheda che permette di usare il proprio abbonamento telefonico",
+      "codice PIN = codice che protegge l’accesso alla scheda SIM",
+      "codice PUK = codice che permette di sbloccare una scheda SIM bloccata"
+    ]
   },
   "audio": {}
 }

@@ -1,7 +1,6 @@
 {
   "nom": "Crédit Agricole",
   "description": "Scaricare, installare e aprire l’app Crédit Agricole sullo smartphone.",
-  "descriptionMediation": "Apri la boutique di app del telefono. Cerchi l’app Crédit Agricole, poi la installi. Avvii l’app dopo l’installazione. Accedi con gli identificativi della banca online. Poi accedi ai conti dall’app.",
   "ficheSynthetique": {
     "essentiel": [
       "Aprire il Play Store o l’App Store sullo smartphone.",

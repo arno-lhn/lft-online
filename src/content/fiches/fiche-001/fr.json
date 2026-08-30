@@ -2,7 +2,6 @@
   "slug": "creer-un-compte-ameli",
   "titre": "Créer un compte Ameli",
   "description": "Créer son compte Ameli pour accéder à ses services de santé en ligne.",
-  "descriptionMediation": "Le tutoriel guide pas à pas la création d'un compte Ameli en ligne. Il explique comment remplir le formulaire d'inscription, valider son identité avec la carte Vitale, fournir ses coordonnées bancaires et créer un mot de passe sécurisé.",
   "tags": [
     "ameli",
     "sante",
@@ -31,6 +30,6 @@
     ]
   },
   "audio": {
-    "resume": "/audio/fiches/fr/resume_creation_compte_ameli.mp3"
+    "resume": "/audio/fiches/fr/fiche-001.mp3"
   }
 }

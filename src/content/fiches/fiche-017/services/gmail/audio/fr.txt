@@ -1,0 +1,9 @@
+Nous allons voir comment vous connecter à Gmail pour lire vos messages.
+
+Préparez votre adresse Gmail complète, votre mot de passe de compte Google et une connexion Internet active.
+
+Ouvrez un navigateur ou l’application Gmail. Vérifiez que vous utilisez bien la page officielle de Gmail. Saisissez votre adresse Gmail, puis appuyez sur Suivant. Entrez votre mot de passe et validez la connexion.
+
+Attendez l’affichage de la boîte de réception. C’est l’endroit où arrivent les nouveaux messages. Cliquez sur un message pour l’ouvrir et le lire.
+
+Votre mot de passe est le code secret qui protège votre compte. Ne le partagez jamais. Si vous consultez Gmail depuis un ordinateur partagé, déconnectez-vous lorsque vous avez terminé.

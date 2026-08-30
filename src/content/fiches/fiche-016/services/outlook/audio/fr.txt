@@ -1,0 +1,13 @@
+Nous allons voir comment créer une adresse e-mail Outlook pour accéder à votre boîte mail.
+
+Avant de commencer, réfléchissez au nom que vous souhaitez utiliser pour votre adresse. Préparez aussi un mot de passe bien sécurisé. Vous devrez renseigner votre prénom, votre nom, votre date de naissance et votre pays.
+
+Rendez-vous sur Google et recherchez Outlook. Cliquez sur le premier lien proposé. En haut de la page, cliquez sur Connexion, puis choisissez l’option indiquant que vous n’avez pas encore de compte.
+
+Choisissez le nom de votre nouvelle adresse e-mail, puis cliquez sur Suivant. Une adresse Outlook est composée du nom d’utilisateur choisi, suivi de arobase Outlook point fr.
+
+Créez ensuite votre mot de passe. Ce code secret protège l’accès à votre boîte mail. Prenez donc le temps d’en choisir un qui soit bien sécurisé.
+
+Saisissez votre nom et votre prénom. Indiquez ensuite votre date de naissance et votre pays.
+
+Pour terminer, remplissez le test de sécurité anti-robot. Cette vérification sert à confirmer que vous êtes bien une personne. Une fois le test réussi, la création du compte est terminée.

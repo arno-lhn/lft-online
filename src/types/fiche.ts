@@ -35,7 +35,7 @@ export interface FicheSource {
   videoId: string;
   auteur: string;
   auteurUrl: string;
-  dureeSecondes?: number;
+  dureeSecondes: number;
 }
 
 export interface FicheSynthetique {

@@ -1,7 +1,7 @@
 {
   "id": "fiche-030",
   "actif": true,
-  "recommandable": null,
+  "recommandable": false,
   "niveau": "debutant",
   "theme": "numerique",
   "sousTheme": "vie-quotidienne",

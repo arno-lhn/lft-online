@@ -1,0 +1,9 @@
+Nous allons voir comment sauvegarder vos documents importants sur un disque externe ou une clé U S B.
+
+Préparez un support avec assez de place et la liste des fichiers à sauvegarder. Choisissez un moment calme pour laisser la copie se terminer.
+
+Branchez le disque externe ou la clé U S B à l’ordinateur. Ouvrez l’explorateur de fichiers et repérez ce support. Créez dessus un dossier de sauvegarde.
+
+Sélectionnez vos documents importants, puis copiez-les dans ce dossier. Vérifiez que vous copiez bien depuis l’ordinateur vers le disque externe, et non dans le sens inverse. Attendez la fin de la copie, puis contrôlez que les fichiers sont présents sur le support.
+
+Ne débranchez jamais le disque pendant la copie. Lorsque tout est terminé, éjectez-le correctement avant de le retirer. Cette copie constitue une sauvegarde de sécurité de vos fichiers.
