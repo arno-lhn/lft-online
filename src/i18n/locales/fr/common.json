@@ -125,7 +125,6 @@
     "intro": "Décrivez simplement ce que vous cherchez.",
     "search": { "label": "Que recherchez-vous ?", "placeholder": "Par exemple : prendre rendez-vous avec un médecin", "submit": "Rechercher" },
     "voice": { "start": "Dicter ma recherche", "listening": "Je vous écoute…", "unavailable": "La saisie vocale n'est pas disponible sur ce navigateur.", "denied": "L'accès au micro a été refusé. Vous pouvez toujours écrire votre recherche.", "error": "La saisie vocale n'a pas fonctionné. Vous pouvez toujours écrire votre recherche." },
-    "shortcuts": { "title": "Accès rapides", "health": { "label": "Santé", "query": "santé" }, "cafTaxes": { "label": "CAF et Impôts", "query": "caf et impôts" }, "bank": { "label": "Banque et Argent", "query": "banque" } },
     "results": { "title": "Fiches proposées", "singular": "1 fiche trouvée.", "plural": "{{count}} fiches trouvées.", "open": "Ouvrir la fiche" },
     "empty": { "title": "Aucune fiche correspondante", "message": "Essayez avec d'autres mots ou consultez l'annuaire des fiches." },
     "directory": { "title": "Annuaire des fiches", "description": "Parcourez toutes les ressources par thème.", "action": "Consulter l'annuaire" },

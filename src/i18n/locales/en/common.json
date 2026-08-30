@@ -125,7 +125,6 @@
     "intro": "Simply describe what you are looking for.",
     "search": { "label": "What are you looking for?", "placeholder": "For example: book an appointment with a doctor", "submit": "Search" },
     "voice": { "start": "Speak my search", "listening": "Listening…", "unavailable": "Voice input is not available in this browser.", "denied": "Microphone access was denied. You can still type your search.", "error": "Voice input did not work. You can still type your search." },
-    "shortcuts": { "title": "Quick access", "health": { "label": "Health", "query": "health" }, "cafTaxes": { "label": "CAF and Taxes", "query": "caf and taxes" }, "bank": { "label": "Banking and Money", "query": "bank" } },
     "results": { "title": "Suggested guides", "singular": "1 guide found.", "plural": "{{count}} guides found.", "open": "Open the guide" },
     "empty": { "title": "No matching guide", "message": "Try different words or browse the guide directory." },
     "directory": { "title": "Guide directory", "description": "Browse all resources by topic.", "action": "Browse the directory" },

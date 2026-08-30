@@ -9,6 +9,9 @@ const cases = {
     ["doktolib", "rank", "fiche-032"],
     ["prendre rendez-vous médecin", "rank", "fiche-032"],
     ["caf", "rank", "fiche-005"],
+    ["la CAF", "rank", "fiche-005"],
+    ["site CAF", "rank", "fiche-005"],
+    ["un compte CAF", "rank", "fiche-005"],
     ["caf et impôts", "rank", "fiche-005"],
     ["apl", "rank", "fiche-005"],
     ["aide logement", "rank", "fiche-005"],
@@ -19,6 +22,14 @@ const cases = {
     ["Crédit Mutuel", "rank", "fiche-031"],
     ["Crédit Agricole", "rank", "fiche-031"],
     ["appli bancaire", "rank", "fiche-031"],
+    ["application Crédit Agricole", "rank", "fiche-031"],
+    ["mon compte ameli", "rank", "fiche-001"],
+    ["connexion france connect", "rank", "fiche-009"],
+    ["FranceConnect", "rank", "fiche-009"],
+    ["France Connect", "rank", "fiche-009"],
+    ["France-Connect", "rank", "fiche-009"],
+    ["booking", "rank", "fiche-033"],
+    ["hotel booking", "rank", "fiche-033"],
     ["recette gâteau chocolat", "empty"],
   ],
   en: [
@@ -27,11 +38,14 @@ const cases = {
     ["housing benefit", "rank", "fiche-005"],
     ["health", "rank", "fiche-001"],
     ["caf and taxes", "rank", "fiche-005"],
+    ["the CAF site", "rank", "fiche-005"],
     ["create ameli account", "rank", "fiche-001"],
     ["password manager", "rank", "fiche-014"],
     ["install an app", "rank", "fiche-020"],
     ["banking app", "rank", "fiche-031"],
     ["Credit Mutuel", "rank", "fiche-031"],
+    ["France Connect login", "rank", "fiche-009"],
+    ["hotel booking", "rank", "fiche-033"],
     ["chocolate cake recipe", "empty"],
   ],
   it: [
@@ -40,11 +54,14 @@ const cases = {
     ["aiuto per alloggio", "rank", "fiche-005"],
     ["salute", "rank", "fiche-001"],
     ["caf e imposte", "rank", "fiche-005"],
+    ["il sito CAF", "rank", "fiche-005"],
     ["creare account ameli", "rank", "fiche-001"],
     ["gestore password", "rank", "fiche-014"],
     ["installare app", "rank", "fiche-020"],
     ["app bancaria", "rank", "fiche-031"],
     ["Credit Agricole", "rank", "fiche-031"],
+    ["accesso France Connect", "rank", "fiche-009"],
+    ["hotel booking", "rank", "fiche-033"],
     ["ricetta torta cioccolato", "empty"],
   ],
 };
@@ -78,7 +95,7 @@ let failures = 0;
 for (const [locale, localeCases] of Object.entries(cases)) {
   const documents = readBuiltDocuments(locale);
   const ids = new Set(documents.map(({ id }) => id));
-  const core = createSearchCore(documents);
+  const core = createSearchCore(documents, locale);
   const expectedPrefix = { fr: "/fr/fiche/", en: "/en/sheet/", it: "/it/scheda/" }[locale];
 
   if (documents.length !== 33 || ids.size !== documents.length) {
