@@ -9,6 +9,12 @@
     "medecin",
     "sante"
   ],
+  "searchIntentions": [
+    "prendre rendez-vous médecin",
+    "rendez-vous médical",
+    "réserver un médecin",
+    "doctolib"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Aller sur le site Doctolib et cliquer sur Se connecter.",

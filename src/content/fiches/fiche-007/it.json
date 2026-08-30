@@ -8,6 +8,11 @@
     "compte-en-ligne",
     "demarches"
   ],
+  "searchIntentions": [
+    "imposte francesi",
+    "caf e imposte",
+    "creare il mio account fiscale"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Preparare il proprio numero fiscale, il reddito fiscale di riferimento e il numero di accesso online.",

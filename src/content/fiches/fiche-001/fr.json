@@ -8,6 +8,10 @@
     "compte-en-ligne",
     "demarches"
   ],
+  "searchIntentions": [
+    "créer compte ameli",
+    "ouvrir mon compte ameli"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Va sur assure.ameli.fr",

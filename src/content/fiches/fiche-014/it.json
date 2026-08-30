@@ -8,6 +8,13 @@
     "cnil",
     "securite"
   ],
+  "searchIntentions": [
+    "password",
+    "gestore password",
+    "tenere al sicuro le password",
+    "gestore di password",
+    "cassaforte per password"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Installare un gestore di password sul proprio dispositivo.",

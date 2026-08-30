@@ -8,6 +8,14 @@
     "compte-en-ligne",
     "demarches"
   ],
+  "searchIntentions": [
+    "sussidi caf",
+    "caf e imposte",
+    "aiuto per l'alloggio",
+    "aiuto per alloggio",
+    "assegno per l'alloggio",
+    "creare il mio account caf"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Andare sul sito della CAF e aprire la pagina Il mio account.",

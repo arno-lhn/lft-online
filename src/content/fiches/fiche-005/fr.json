@@ -8,6 +8,15 @@
     "compte-en-ligne",
     "demarches"
   ],
+  "searchIntentions": [
+    "caf",
+    "caf et impôts",
+    "allocation",
+    "apl",
+    "aide au logement",
+    "aide logement",
+    "mon compte caf"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Aller sur le site de la CAF et ouvrir la page Mon compte.",

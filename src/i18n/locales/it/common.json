@@ -121,21 +121,14 @@
     }
   },
   "resources": {
-    "title": "Da dove cominciare?",
-    "modes": {
-      "actionMode": {
-        "title": "Esempi da fare",
-        "description": "Scopri esempi di azioni da fare sulla piattaforma"
-      },
-      "guidedMode": {
-        "title": "Guidami",
-        "description": "Rispondi alle domande per trovare ciò di cui hai bisogno"
-      },
-      "directoryMode": {
-        "title": "Elenco delle guide",
-        "description": "Accedi a tutte le risorse e trova ciò che cerchi"
-      }
-    }
+    "title": "Cosa vuoi fare oggi?",
+    "intro": "Descrivi semplicemente ciò che stai cercando.",
+    "search": { "label": "Cosa stai cercando?", "placeholder": "Per esempio: prenotare una visita medica", "submit": "Cerca" },
+    "voice": { "start": "Dettare la ricerca", "listening": "Ti ascolto…", "unavailable": "La ricerca vocale non è disponibile in questo browser.", "denied": "L'accesso al microfono è stato negato. Puoi comunque scrivere la ricerca.", "error": "La ricerca vocale non ha funzionato. Puoi comunque scrivere la ricerca." },
+    "results": { "title": "Guide proposte", "singular": "1 guida trovata.", "plural": "{{count}} guide trovate.", "open": "Apri la guida" },
+    "empty": { "title": "Nessuna guida corrispondente", "message": "Prova con altre parole o consulta l'elenco delle guide." },
+    "directory": { "title": "Elenco delle guide", "description": "Consulta tutte le risorse per argomento.", "action": "Consulta l'elenco" },
+    "guided": { "title": "Lasciati guidare", "description": "La guida passo-passo sarà presto disponibile.", "unavailable": "Prossimamente" }
   },
   "guidedJourney": {
     "progress": "Domanda {{current}} su {{total}}",

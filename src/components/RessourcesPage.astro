@@ -1,6 +1,7 @@
 ---
 import AppLayout from "../layouts/AppLayout.astro";
 import { getCommon } from "../i18n/common";
+import { getSearchIndex } from "../lib/searchIndex";
 import type { Locale } from "../types/fiche";
 
 interface Props {
@@ -9,14 +10,10 @@ interface Props {
   alternatePaths: Record<Locale, string>;
 }
 
-const {
-  locale,
-  canonicalPath,
-  alternatePaths,
-} = Astro.props as Props;
-
+const { locale, canonicalPath, alternatePaths } = Astro.props as Props;
 const common = getCommon(locale);
 const texts = common.resources;
+const searchIndex = getSearchIndex(locale);
 
 const explorerPaths: Record<Locale, string> = {
   fr: "/fr/explorer",
@@ -29,6 +26,22 @@ const homePaths: Record<Locale, string> = {
   en: "/en",
   it: "/it",
 };
+
+const voiceLanguages: Record<Locale, string> = {
+  fr: "fr-FR",
+  en: "en-GB",
+  it: "it-IT",
+};
+
+const clientConfig = JSON.stringify({
+  locale,
+  documents: searchIndex,
+  voiceLanguage: voiceLanguages[locale],
+  texts: {
+    results: texts.results,
+    voice: texts.voice,
+  },
+});
 ---
 
 <AppLayout
@@ -39,229 +52,261 @@ const homePaths: Record<Locale, string> = {
   alternatePaths={alternatePaths}
   backPath={homePaths[locale]}
 >
-  <main id="main-content" class="resources-page">
+  <main id="main-content" class="resources-page" data-search-page>
     <div class="resources-page__container">
-
       <header class="resources-page__header">
         <h1>{texts.title}</h1>
+        <p>{texts.intro}</p>
       </header>
 
-      <div class="resources-grid">
-
-        <!-- Exemples à faire — placeholder -->
-        <article
-          class="resource-card resource-card--disabled"
-        >
-          <div
-            class="resource-card__icon"
-            aria-hidden="true"
+      <form class="search-form" role="search" data-search-form>
+        <label for={`resource-search-${locale}`}>{texts.search.label}</label>
+        <div class="search-form__controls">
+          <input
+            id={`resource-search-${locale}`}
+            type="search"
+            name="search"
+            autocomplete="off"
+            placeholder={texts.search.placeholder}
+            data-search-input
+          />
+          <button
+            class="search-form__voice"
+            type="button"
+            aria-pressed="false"
+            data-voice-button
           >
-            <svg
-              viewBox="0 0 24 24"
-              width="24"
-              height="24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M4 14a1 1 0 0 1-.78-1.63l9-11a.5.5 0 0 1 .87.46l-1.57 6.26A1 1 0 0 0 11.49 9H20a1 1 0 0 1 .78 1.63l-9 11a.5.5 0 0 1-.87-.46l1.57-6.26A1 1 0 0 0 12.51 14z" />
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="2" width="6" height="12" rx="3" />
+              <path d="M5 10a7 7 0 0 0 14 0" />
+              <path d="M12 17v5" />
             </svg>
-          </div>
+            <span data-voice-label>{texts.voice.start}</span>
+          </button>
+          <button class="search-form__submit" type="submit">
+            {texts.search.submit}
+          </button>
+        </div>
+        <p class="search-form__status" role="status" aria-live="polite" data-voice-status hidden></p>
+      </form>
 
-          <h2>
-            {texts.modes.actionMode.title}
-          </h2>
+      <p class="sr-only" role="status" aria-live="polite" data-results-status></p>
 
-          <p>
-            {texts.modes.actionMode.description}
-          </p>
+      <section class="search-results" aria-labelledby={`results-title-${locale}`} data-results-section hidden>
+        <h2 id={`results-title-${locale}`}>{texts.results.title}</h2>
+        <div class="search-results__list" data-results-list></div>
+      </section>
+
+      <section class="search-empty" data-empty-state hidden>
+        <h2>{texts.empty.title}</h2>
+        <p>{texts.empty.message}</p>
+      </section>
+
+      <div class="resource-options">
+        <article class="resource-option">
+          <h2>{texts.directory.title}</h2>
+          <p>{texts.directory.description}</p>
+          <a href={explorerPaths[locale]}>{texts.directory.action}</a>
         </article>
-
-        <!-- Guidez-moi — placeholder -->
-        <article
-          class="resource-card resource-card--disabled"
-        >
-          <div
-            class="resource-card__icon"
-            aria-hidden="true"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              width="24"
-              height="24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <circle cx="12" cy="12" r="10" />
-              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
-            </svg>
-          </div>
-
-          <h2>
-            {texts.modes.guidedMode.title}
-          </h2>
-
-          <p>
-            {texts.modes.guidedMode.description}
-          </p>
+        <article class="resource-option resource-option--unavailable">
+          <h2>{texts.guided.title}</h2>
+          <p>{texts.guided.description}</p>
+          <button type="button" disabled>{texts.guided.unavailable}</button>
         </article>
-
-        <!-- Annuaire des fiches — actif -->
-        <a
-          class="resource-card resource-card--active"
-          href={explorerPaths[locale]}
-        >
-          <div
-            class="resource-card__icon"
-            aria-hidden="true"
-          >
-            <svg
-              viewBox="0 0 24 24"
-              width="24"
-              height="24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M3 7V5a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v2" />
-              <path d="M3 9h18l-2 10H5L3 9Z" />
-            </svg>
-          </div>
-
-          <h2>
-            {texts.modes.directoryMode.title}
-          </h2>
-
-          <p>
-            {texts.modes.directoryMode.description}
-          </p>
-        </a>
-
       </div>
-
     </div>
+
+    <script id={`search-config-${locale}`} type="application/json" set:html={clientConfig}></script>
+
+    <script>
+      import { createSearchCore } from "../lib/searchCore";
+
+      interface RecognitionResultEvent extends Event {
+        results: ArrayLike<{ 0: { transcript: string } }>;
+      }
+
+      interface RecognitionErrorEvent extends Event {
+        error: string;
+      }
+
+      interface Recognition extends EventTarget {
+        lang: string;
+        interimResults: boolean;
+        continuous: boolean;
+        start(): void;
+        stop(): void;
+        onresult: ((event: RecognitionResultEvent) => void) | null;
+        onerror: ((event: RecognitionErrorEvent) => void) | null;
+        onend: (() => void) | null;
+      }
+
+      type RecognitionConstructor = new () => Recognition;
+
+      const page = document.querySelector<HTMLElement>("[data-search-page]");
+      const configElement = page?.querySelector<HTMLScriptElement>("script[type='application/json']");
+      const form = page?.querySelector<HTMLFormElement>("[data-search-form]");
+      const input = page?.querySelector<HTMLInputElement>("[data-search-input]");
+      const resultsSection = page?.querySelector<HTMLElement>("[data-results-section]");
+      const resultsList = page?.querySelector<HTMLElement>("[data-results-list]");
+      const resultsStatus = page?.querySelector<HTMLElement>("[data-results-status]");
+      const emptyState = page?.querySelector<HTMLElement>("[data-empty-state]");
+      const voiceButton = page?.querySelector<HTMLButtonElement>("[data-voice-button]");
+      const voiceLabel = page?.querySelector<HTMLElement>("[data-voice-label]");
+      const voiceStatus = page?.querySelector<HTMLElement>("[data-voice-status]");
+
+      if (configElement && form && input && resultsSection && resultsList && resultsStatus && emptyState && voiceButton && voiceLabel && voiceStatus) {
+        const config = JSON.parse(configElement.textContent ?? "{}");
+        const searchCore = createSearchCore(config.documents ?? [], config.locale);
+
+        const renderResults = (query: string) => {
+          const results = searchCore.search(query);
+          resultsList.replaceChildren();
+
+          if (results.length === 0) {
+            resultsSection.hidden = true;
+            emptyState.hidden = false;
+            resultsStatus.textContent = config.texts.results.plural.replace("{{count}}", "0");
+            return;
+          }
+
+          emptyState.hidden = true;
+          resultsSection.hidden = false;
+
+          for (const { document: result } of results) {
+            const link = document.createElement("a");
+            link.className = "search-result";
+            link.href = result.path;
+            const title = document.createElement("h3");
+            title.textContent = result.title;
+            const description = document.createElement("p");
+            description.textContent = result.description;
+            const action = document.createElement("span");
+            action.className = "search-result__action";
+            action.textContent = `${config.texts.results.open} →`;
+            link.append(title, description, action);
+            resultsList.append(link);
+          }
+
+          resultsStatus.textContent = results.length === 1
+            ? config.texts.results.singular
+            : config.texts.results.plural.replace("{{count}}", String(results.length));
+        };
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+          renderResults(input.value);
+        });
+
+        input.addEventListener("keydown", (event) => {
+          if (event.key !== "Enter") {
+            return;
+          }
+
+          event.preventDefault();
+          renderResults(input.value);
+        });
+
+        const speechWindow = window as typeof window & {
+          SpeechRecognition?: RecognitionConstructor;
+          webkitSpeechRecognition?: RecognitionConstructor;
+        };
+        const RecognitionApi = speechWindow.SpeechRecognition ?? speechWindow.webkitSpeechRecognition;
+
+        if (!RecognitionApi) {
+          voiceButton.disabled = true;
+          voiceStatus.textContent = config.texts.voice.unavailable;
+          voiceStatus.hidden = false;
+        } else {
+          const recognition = new RecognitionApi();
+          recognition.lang = config.voiceLanguage;
+          recognition.interimResults = false;
+          recognition.continuous = false;
+          let listening = false;
+
+          const setListening = (value: boolean) => {
+            listening = value;
+            voiceButton.setAttribute("aria-pressed", String(value));
+            voiceLabel.textContent = value ? config.texts.voice.listening : config.texts.voice.start;
+          };
+
+          voiceButton.addEventListener("click", () => {
+            voiceStatus.hidden = true;
+            if (listening) {
+              recognition.stop();
+              return;
+            }
+            setListening(true);
+            try {
+              recognition.start();
+            } catch {
+              setListening(false);
+              voiceStatus.textContent = config.texts.voice.error;
+              voiceStatus.hidden = false;
+            }
+          });
+
+          recognition.onresult = (event) => {
+            const transcript = event.results[0]?.[0]?.transcript?.trim();
+            if (transcript) {
+              input.value = transcript;
+              renderResults(transcript);
+              input.focus();
+            }
+          };
+
+          recognition.onerror = (event) => {
+            setListening(false);
+            voiceStatus.textContent = event.error === "not-allowed" || event.error === "service-not-allowed"
+              ? config.texts.voice.denied
+              : config.texts.voice.error;
+            voiceStatus.hidden = false;
+          };
+
+          recognition.onend = () => setListening(false);
+        }
+      }
+    </script>
   </main>
 </AppLayout>
 
 <style>
-  .resources-page {
-    min-height: calc(100vh - 4rem);
-    padding:
-      clamp(3rem, 8vw, 5rem)
-      var(--lft-page-padding-mobile);
-  }
-
-  .resources-page__container {
-    width: 100%;
-    max-width: 56rem;
-    margin-inline: auto;
-  }
-
-  .resources-page__header {
-    margin-bottom: var(--lft-space-10);
-    text-align: center;
-  }
-
-  .resources-page__header h1 {
-    margin: 0;
-    color: var(--lft-color-heading);
-    font-family: var(--lft-font-display);
-    font-size: clamp(2rem, 5vw, 2.75rem);
-    font-weight: 600;
-    line-height: 1.2;
-  }
-
-  .resources-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--lft-space-4);
-  }
-
-  .resource-card {
-    display: block;
-    min-width: 0;
-    padding: var(--lft-space-6);
-    border: 2px solid var(--lft-color-border);
-    border-radius: var(--lft-radius-lg);
-    background: var(--lft-color-surface);
-    color: var(--lft-color-heading);
-    text-align: left;
-    text-decoration: none;
-  }
-
-  .resource-card__icon {
-    width: 3rem;
-    height: 3rem;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: var(--lft-space-4);
-    border-radius: var(--lft-radius-md);
-    background: var(--lft-color-app-navbar);
-  }
-
-  .resource-card h2 {
-    margin: 0;
-    font-family: var(--lft-font-display);
-    font-size: 1.15rem;
-    font-weight: 600;
-    line-height: 1.35;
-  }
-
-  .resource-card p {
-    margin:
-      var(--lft-space-3)
-      0
-      0;
-    color: var(--lft-color-text-muted);
-    font-size: 0.95rem;
-    line-height: 1.65;
-  }
-
-  .resource-card--disabled {
-    cursor: default;
-    opacity: 0.48;
-  }
-
-  .resource-card--disabled .resource-card__icon {
-    opacity: 0.65;
-  }
-
-  .resource-card--active {
-    border-color: var(--lft-color-heading);
-  }
-
-  .resource-card--active .resource-card__icon {
-    background: var(--lft-color-heading);
-    color: var(--lft-color-surface);
-  }
-
-  .resource-card--active:focus-visible {
-    outline: 3px solid currentColor;
-    outline-offset: 4px;
-  }
-
+  .resources-page { min-height: calc(100vh - 4rem); padding: var(--lft-space-7) var(--lft-page-padding-mobile); }
+  .resources-page__container { width: min(100%, var(--lft-narrow-width)); margin-inline: auto; }
+  .resources-page__header { margin-bottom: var(--lft-space-6); text-align: center; }
+  .resources-page__header h1 { margin: 0; color: var(--lft-color-heading); font-family: var(--lft-font-display); font-size: clamp(2rem, 5vw, 2.75rem); line-height: 1.2; }
+  .resources-page__header p { margin: var(--lft-space-3) 0 0; color: var(--lft-color-text-muted); font-size: var(--lft-font-size-md); }
+  .search-form label { display: block; margin-bottom: var(--lft-space-2); color: var(--lft-color-heading); font-weight: var(--lft-font-weight-semibold); }
+  .search-form__controls { display: grid; grid-template-columns: 1fr; gap: var(--lft-space-3); }
+  .search-form input, .search-form button, .resource-option a, .resource-option button { min-height: var(--lft-control-min-height); border-radius: var(--lft-radius-md); font: inherit; }
+  .search-form input { width: 100%; padding: var(--lft-space-3) var(--lft-space-4); border: 2px solid var(--lft-color-border); background: var(--lft-color-surface); color: var(--lft-color-text); font-size: var(--lft-font-size-md); }
+  .search-form button, .resource-option button { padding: var(--lft-space-3) var(--lft-space-4); border: 1px solid var(--lft-color-border); cursor: pointer; }
+  .search-form__voice { display: inline-flex; align-items: center; justify-content: center; gap: var(--lft-space-2); background: var(--lft-color-surface); color: var(--lft-color-heading); }
+  .search-form__voice[aria-pressed="true"] { border-width: 2px; border-color: var(--lft-color-heading); font-weight: var(--lft-font-weight-semibold); }
+  .search-form .search-form__submit { border-color: var(--lft-color-primary); background: var(--lft-color-primary); color: var(--lft-color-surface); font-weight: var(--lft-font-weight-semibold); }
+  .search-form__status { margin: var(--lft-space-3) 0 0; }
+  .search-results, .search-empty, .resource-options { margin-top: var(--lft-space-7); }
+  .search-results h2, .search-empty h2, .resource-option h2 { margin: 0; color: var(--lft-color-heading); font-family: var(--lft-font-sans); font-size: var(--lft-font-size-lg); }
+  .search-results__list { display: grid; gap: var(--lft-space-4); margin-top: var(--lft-space-4); }
+  :global(.search-result) { display: block; padding: var(--lft-space-5); border: 2px solid var(--lft-color-border); border-radius: var(--lft-radius-lg); background: var(--lft-color-surface); color: inherit; text-decoration: none; }
+  :global(.search-result:hover) { border-color: var(--lft-color-heading); }
+  :global(.search-result h3) { margin: 0; color: var(--lft-color-heading); font-size: 1.25rem; }
+  :global(.search-result p) { margin: var(--lft-space-3) 0; color: var(--lft-color-text-muted); line-height: var(--lft-line-height-body); }
+  :global(.search-result__action) { color: var(--lft-color-heading); font-weight: var(--lft-font-weight-semibold); }
+  .search-empty { padding: var(--lft-space-5); border: 1px solid var(--lft-color-border); border-radius: var(--lft-radius-lg); background: var(--lft-color-surface-soft); }
+  .search-empty p, .resource-option p { margin: var(--lft-space-3) 0 0; color: var(--lft-color-text-muted); line-height: var(--lft-line-height-body); }
+  .resource-options { display: grid; gap: var(--lft-space-4); }
+  .resource-option { padding: var(--lft-space-5); border: 1px solid var(--lft-color-border); border-radius: var(--lft-radius-lg); background: var(--lft-color-surface); }
+  .resource-option a, .resource-option button { display: inline-flex; align-items: center; margin-top: var(--lft-space-4); padding-inline: var(--lft-space-4); text-decoration: none; }
+  .resource-option a { border: 1px solid var(--lft-color-heading); color: var(--lft-color-heading); font-weight: var(--lft-font-weight-semibold); }
+  .resource-option--unavailable { background: var(--lft-color-surface-soft); }
+  .resource-option button:disabled, .search-form button:disabled { cursor: not-allowed; opacity: 0.65; }
+  .search-form input:focus-visible, .search-form button:focus-visible, .resource-option a:focus-visible, :global(.search-result:focus-visible) { outline: 3px solid var(--lft-focus-color); outline-offset: var(--lft-focus-offset); }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  [hidden] { display: none; }
   @media (min-width: 48rem) {
-    .resources-page {
-      padding-inline: var(--lft-page-padding-tablet);
-    }
-
-    .resources-grid {
-      grid-template-columns:
-        repeat(3, minmax(0, 1fr));
-    }
+    .resources-page { padding-inline: var(--lft-page-padding-tablet); }
+    .search-form__controls { grid-template-columns: minmax(0, 1fr) auto auto; }
+    .resource-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-
-  @media (min-width: 64rem) {
-    .resources-page {
-      padding-inline: var(--lft-page-padding-desktop);
-    }
-  }
+  @media (min-width: 64rem) { .resources-page { padding-inline: var(--lft-page-padding-desktop); } }
 </style>
