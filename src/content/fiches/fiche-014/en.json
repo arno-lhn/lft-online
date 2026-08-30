@@ -8,6 +8,12 @@
     "cnil",
     "securite"
   ],
+  "searchIntentions": [
+    "password",
+    "keep my passwords safe",
+    "password manager",
+    "password vault"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Install a password manager on your device.",

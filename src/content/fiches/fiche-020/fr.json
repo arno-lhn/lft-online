@@ -8,6 +8,13 @@
     "applications",
     "installation"
   ],
+  "searchIntentions": [
+    "installer une application",
+    "installer application",
+    "télécharger une appli",
+    "mettre une application sur mon téléphone",
+    "play store"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Ouvrir l’application Play Store sur le smartphone.",

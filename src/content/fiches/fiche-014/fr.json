@@ -8,6 +8,12 @@
     "cnil",
     "securite"
   ],
+  "searchIntentions": [
+    "mot de passe",
+    "garder mes mots de passe",
+    "gestionnaire de mots de passe",
+    "coffre-fort numérique"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Installer un gestionnaire de mots de passe sur son appareil.",

@@ -55,6 +55,7 @@ export interface FicheLocale {
   description: string;
 
   tags: string[];
+  searchIntentions?: string[];
 
   ficheSynthetique: FicheSynthetique;
 
@@ -66,6 +67,7 @@ export interface FicheMultiServiceLocale {
   titre: string;
   serviceQuestion: string;
   tags: string[];
+  searchIntentions?: string[];
 }
 
 export interface FicheServiceLocale {

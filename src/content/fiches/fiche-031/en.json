@@ -7,5 +7,11 @@
     "application-bancaire",
     "smartphone",
     "vie-quotidienne"
+  ],
+  "searchIntentions": [
+    "bank",
+    "banking app",
+    "mobile banking",
+    "install my bank app"
   ]
 }

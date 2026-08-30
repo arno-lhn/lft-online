@@ -8,6 +8,12 @@
     "applications",
     "installation"
   ],
+  "searchIntentions": [
+    "install an app",
+    "download an app",
+    "put an app on my phone",
+    "play store"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Open the Play Store app on the smartphone.",

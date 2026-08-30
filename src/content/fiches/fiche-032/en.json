@@ -9,6 +9,13 @@
     "medecin",
     "sante"
   ],
+  "searchIntentions": [
+    "health",
+    "book a doctor appointment",
+    "medical appointment",
+    "find a doctor",
+    "doctolib"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Go to the Doctolib website and click Log in.",

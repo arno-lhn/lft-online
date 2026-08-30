@@ -57,6 +57,29 @@ function requireArray(object, field, filename) {
   }
 }
 
+function validateOptionalStringArray(object, field, filename) {
+  const value = object?.[field];
+
+  if (value === undefined) {
+    return;
+  }
+
+  if (!Array.isArray(value)) {
+    addError(`${filename} : "${field}" doit être un tableau s’il est renseigné`);
+    return;
+  }
+
+  if (
+    value.some(
+      (item) => typeof item !== "string" || item.trim() === "",
+    )
+  ) {
+    addError(
+      `${filename} : chaque valeur de "${field}" doit être une chaîne non vide`,
+    );
+  }
+}
+
 function validateSource(source, filename) {
   requireString(source, "type", filename);
   requireString(source, "url", filename);
@@ -134,6 +157,7 @@ function validateSimpleFiche(meta) {
     requireString(content, "titre", filename);
     requireString(content, "description", filename);
     requireArray(content, "tags", filename);
+    validateOptionalStringArray(content, "searchIntentions", filename);
     validateSummary(content, filename);
     validateAudio(content, filename);
   }
@@ -170,6 +194,7 @@ function validateMultiServiceFiche(meta) {
     requireString(content, "titre", filename);
     requireString(content, "serviceQuestion", filename);
     requireArray(content, "tags", filename);
+    validateOptionalStringArray(content, "searchIntentions", filename);
   }
 
   if (!Array.isArray(meta.services)) {

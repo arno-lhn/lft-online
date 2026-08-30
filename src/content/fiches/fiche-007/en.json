@@ -8,6 +8,11 @@
     "compte-en-ligne",
     "demarches"
   ],
+  "searchIntentions": [
+    "french taxes",
+    "caf and taxes",
+    "create my tax account"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Prepare your numéro fiscal, your revenu fiscal de référence and your online access number.",

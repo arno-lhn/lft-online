@@ -9,6 +9,13 @@
     "medecin",
     "sante"
   ],
+  "searchIntentions": [
+    "salute",
+    "prenotare una visita medica",
+    "appuntamento medico",
+    "trovare un medico",
+    "doctolib"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Andare sul sito Doctolib e cliccare su Accedi.",

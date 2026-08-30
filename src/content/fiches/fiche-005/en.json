@@ -8,6 +8,13 @@
     "compte-en-ligne",
     "demarches"
   ],
+  "searchIntentions": [
+    "caf benefits",
+    "caf and taxes",
+    "housing benefit",
+    "housing allowance",
+    "create my caf account"
+  ],
   "ficheSynthetique": {
     "essentiel": [
       "Go to the CAF website and open the My Account page.",
