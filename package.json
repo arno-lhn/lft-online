@@ -8,11 +8,13 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "test:search": "node --experimental-strip-types scripts/search/check-search.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
     "astro": "^7.2.4",
+    "fuse.js": "^7.5.0",
     "jspdf": "^4.2.1"
   }
 }
