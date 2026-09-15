@@ -49,7 +49,7 @@ Les pages suivent le routing fichier Astro et sont produites comme pages HTML st
 
 Les slugs sont localisés et les pages sont générées au build par `getStaticPaths()`. Les données métier résident sous `src/content/fiches/` et sont chargées par les mécanismes actuels de `src/lib/loadFiche.ts`. Les fiches simples et multi-services doivent rester conformes au modèle courant.
 
-Les pages d’exploration légitimes sont `/fr/explorer`, `/en/explore` et `/it/esplora`. L’ancienne route `/annuaire` n’est pas un contrat à conserver ; son retrait ou sa redirection est suivi dans le backlog.
+Les pages d’exploration légitimes sont `/fr/explorer`, `/en/explore` et `/it/esplora`. L’ancienne route `/annuaire` n’est pas un contrat à conserver.
 
 ## 5. Données pédagogiques
 

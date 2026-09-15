@@ -23,7 +23,7 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 ### Finaliser l’i18n et industrialiser les médias audio FR/EN/IT
 
 * **Type :** chantier éditorial et outillage — dépendance humaine.
-* **État :** contenus et médias partiellement complétés ; deux descriptions restent vides pour `fiche-035` en anglais et en italien, et la couverture audio est encore faible ; périmètre limité au français, à l’anglais et à l’italien.
+* **État :** contenus FR/EN/IT à relire et valider, et couverture audio encore faible ; périmètre limité au français, à l’anglais et à l’italien.
 * **Pourquoi :** mesurer la couverture réelle, compléter et faire valider les contenus, préparer pour les fiches des scripts audio pédagogiques d’environ 90 secondes maximum, puis produire les audios FR/EN/IT avec les moyens ElevenLabs disponibles.
 * **Définition de terminé :** couverture documentée, contenus relus, scripts et audios validés, MP3 générés ponctuellement puis stockés comme assets statiques, association fiche/langue/script/audio traçable.
 * **Dépendances / décisions :** production et validation éditoriales humaines ; aucune nouvelle langue ni génération en temps réel.
