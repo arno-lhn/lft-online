@@ -15,8 +15,6 @@ interface Props {
   robots?: string;
 }
 
-const SITE_URL = "https://formation-pour-tous.fr";
-
 const {
   title = "La Formation pour tous",
   lang = "fr",
@@ -25,6 +23,12 @@ const {
   alternatePaths = {},
   robots = "index, follow",
 } = Astro.props;
+
+if (!Astro.site) {
+  throw new Error(
+    "Le domaine public doit être défini dans astro.config.mjs.",
+  );
+}
 
 function cleanPath(path: string): string {
   const [withoutHash] = path.split("#");
@@ -44,7 +48,10 @@ function absoluteUrl(path: string): string {
 
   const cleaned = cleanPath(path);
 
-  return `${SITE_URL}${cleaned.startsWith("/") ? cleaned : `/${cleaned}`}`;
+  return new URL(
+    cleaned.startsWith("/") ? cleaned : `/${cleaned}`,
+    Astro.site,
+  ).href;
 }
 
 const canonicalUrl = canonicalPath
