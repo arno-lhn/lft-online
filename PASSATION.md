@@ -69,7 +69,7 @@ Toute évolution éditoriale doit traiter les trois langues lorsque son périmè
 
 Le site produit de vraies pages HTML statiques. Le layout de base gère les URL canonical, les variantes `hreflang` et `x-default`. Une page 404 statique existe et `public/.htaccess` porte des contrats Apache de redirection, résolution des routes statiques et gestion de la 404.
 
-Le sitemap Astro est actuellement absent. Sa définition, sa génération et son articulation éventuelle avec le blog séparé constituent un sujet ouvert du backlog.
+Le build génère automatiquement le sitemap des seules routes Astro indexables. Il reprend les URL canoniques FR/EN/IT, y compris les fiches produites par `getStaticPaths()`, sans intégrer le blog Jekyll séparé. Les relations linguistiques restent portées par les canonical et `hreflang` des pages HTML.
 
 L’hébergement actuel repose sur Apache/LWS. La procédure complète de déploiement n’est pas encore une source normative : sa formalisation et la vérification des intégrations externes sont suivies dans le backlog.
 
@@ -126,7 +126,7 @@ Un sujet ouvert doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prom
 1. `npm run check:types` : diagnostics Astro/TypeScript ;
 2. `npm run check:data` : corpus complet puis cas contrôlés du validateur ;
 3. `npm run build` : génération statique fraîche ;
-4. `npm run check:dist` : présence des routes attendues et de la 404, collisions dans les destinations attendues, langues HTML et chemins des index de recherche ;
+4. `npm run check:dist` : présence des routes attendues et de la 404, collisions dans les destinations attendues, langues HTML, chemins des index de recherche, sitemap Astro et cohérence des canonical et `hreflang` FR/EN/IT ;
 5. `npm run test:search` : calibration du moteur sur les index de ce build.
 
 Les sous-commandes restent utilisables seules pour une boucle rapide. `node scripts/check-data/check-fiche.mjs <fiche-id>` valide une fiche ; `npm run test:validator` vérifie le rejet de quelques cas invalides dans des copies temporaires. L'unicité des slugs par langue est un contrôle du corpus complet. Les champs nullable et optionnels le restent ; la validation structurelle ne certifie pas la qualité éditoriale ou la durée réelle des vidéos.

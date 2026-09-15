@@ -40,14 +40,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 
 ## Diagnostics et dettes Astro confirmées
 
-### Définir et générer le sitemap Astro
-
-* **Type :** diagnostic SEO/routing puis correction.
-* **État :** canonical et `hreflang` existent, mais aucun sitemap ni mécanisme de génération n’est présent.
-* **Pourquoi :** produire de manière reproductible les URL Astro pertinentes pour FR/EN/IT et contrôler leur validité.
-* **Définition de terminé :** périmètre validé, génération automatique reproductible, URL et variantes linguistiques vérifiées.
-* **Dépendances / décisions :** décider explicitement de l’articulation avec le blog séparé avant l’implémentation.
-
 ### Requalifier l’outil d’audit du corpus pédagogique
 
 * **Type :** diagnostic et outillage de données — à traiter avec le contrat des données pédagogiques.
