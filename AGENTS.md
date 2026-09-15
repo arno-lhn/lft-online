@@ -8,7 +8,9 @@
 4. Consulter `docs/BACKLOG.md` si le chantier concerne un sujet ouvert.
 5. Utiliser le protocole approprié :
    - nouveau besoin produit ou technique cohérent : `docs/prompts/START-FEATURE.md` ;
-   - dette, maintenance, qualité, documentation, diagnostic ou sujet déjà suivi : `docs/prompts/START-BACKLOG.md`.
+   - dette, maintenance, qualité, documentation, diagnostic ou sujet déjà suivi : `docs/prompts/START-BACKLOG.md` ;
+   - implémentation explicitement autorisée après cadrage validé : `docs/prompts/IMPLEMENT-FEATURE.md` ;
+   - revue d'un chantier implémenté : `docs/prompts/REVIEW-FEATURE.md`.
 
 Si le chantier touche l’UI, l’UX ou l’accessibilité cognitive, lire `docs/UI-CONTRACT.md`.
 

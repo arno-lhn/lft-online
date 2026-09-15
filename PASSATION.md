@@ -19,6 +19,8 @@ La porte d’entrée humaine est `README.md`. Pour les agents, `AGENTS.md` reste
 
 Les protocoles validés sont `docs/prompts/START-FEATURE.md` pour un nouveau besoin produit ou technique cohérent et `docs/prompts/START-BACKLOG.md` pour une dette, une maintenance, un diagnostic, un travail de qualité, de documentation ou un sujet déjà suivi. Ils cadrent et préparent le chantier sans autoriser automatiquement son exécution.
 
+Après validation humaine du cadrage et autorisation d'exécution, `docs/prompts/IMPLEMENT-FEATURE.md` guide l'implémentation d'une feature ou d'un chantier de fond. `docs/prompts/REVIEW-FEATURE.md` guide ensuite sa revue avant validation humaine finale.
+
 Le code, les configurations et les données actuels prévalent sur tout document daté ou contradictoire.
 
 ## 3. Architecture actuelle
@@ -111,7 +113,7 @@ Codex inspecte le dépôt réel, vérifie Git, confronte documentation et code, 
 
 ## 12. Cycle général d’un chantier
 
-Le cycle durable est : comprendre le besoin, lire la gouvernance et les sources spécialisées, vérifier Git, analyser le périmètre, identifier les décisions manquantes, cadrer, obtenir la validation humaine, développer dans le périmètre autorisé, valider, documenter si nécessaire, puis committer. Fusion, push et déploiement restent des étapes distinctes soumises à la décision et à la procédure appropriées.
+Le cycle durable est : cadrage avec `START-FEATURE` ou `START-BACKLOG`, validation humaine du cadrage, implémentation autorisée avec `IMPLEMENT-FEATURE`, contrôles ciblés et corrections dans le périmètre, `npm run check` lorsque applicable, revue avec `REVIEW-FEATURE`, puis validation humaine finale. La documentation est mise à jour si nécessaire. Commit, fusion, push et déploiement restent des étapes distinctes soumises à autorisation ; un résultat automatique vert ne les autorise pas.
 
 Une feature significative utilise `docs/prompts/START-FEATURE.md`. Ce protocole cadre le besoin et Git, identifie une branche adaptée et s’arrête avant développement tant que le cadrage n’est pas validé.
 
@@ -119,12 +121,21 @@ Un sujet ouvert doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prom
 
 ## 13. Validations de référence
 
-Les validations actuellement disponibles comprennent :
+`npm run check` est le point d'entrée de référence avant revue pour les changements de code, données, configuration et outillage de validation. Il exécute dans l'ordre, avec arrêt sur échec :
 
-- `npm run build` pour le build statique Astro ;
-- `node scripts/check-data/check-fiche.mjs <fiche-id>` pour le contrôle ciblé d’une fiche.
+1. `npm run check:types` : diagnostics Astro/TypeScript ;
+2. `npm run check:data` : corpus complet puis cas contrôlés du validateur ;
+3. `npm run build` : génération statique fraîche ;
+4. `npm run check:dist` : présence des routes attendues et de la 404, collisions dans les destinations attendues, langues HTML et chemins des index de recherche ;
+5. `npm run test:search` : calibration du moteur sur les index de ce build.
 
-Le contrat du validateur de fiches présente actuellement des incohérences suivies dans le backlog. Il n’existe pas encore de suite générale de tests automatisés ni de commande `npm test`. Le socle minimal utile doit être cadré avant tout choix d’outil.
+Les sous-commandes restent utilisables seules pour une boucle rapide. `node scripts/check-data/check-fiche.mjs <fiche-id>` valide une fiche ; `npm run test:validator` vérifie le rejet de quelques cas invalides dans des copies temporaires. L'unicité des slugs par langue est un contrôle du corpus complet. Les champs nullable et optionnels le restent ; la validation structurelle ne certifie pas la qualité éditoriale ou la durée réelle des vidéos.
+
+Les commandes `check:dist` et `test:search` exigent un build frais préalable ; seules, elles ne vérifient pas sa fraîcheur. `check:dist` ne couvre pas tous les liens internes, les liens externes, le SEO exhaustif ou le statut HTTP réel. Le build ne remplace pas le typage dédié et aucun de ces contrôles ne garantit le fonctionnement navigateur ou Apache/LWS.
+
+Une modification strictement documentaire sans effet sur le site peut se limiter à une revue du diff et des références, avec justification. Pour les autres changements, commencer par les contrôles ciblés : données pour le corpus, recherche pour le moteur ou les contenus indexés, typage pour le code. Avant restitution, exécuter le contrôle global sur l'état final. Compléter selon les risques par les observations humaines pertinentes : UI et accessibilité selon `docs/UI-CONTRACT.md`, qualité éditoriale, PDF/médias et intégrations réelles.
+
+Le socle utilise des scripts Node ciblés, sans framework général de tests ni CI. Une erreur préexistante ou hors périmètre doit être rapportée avant toute correction supplémentaire ; ne jamais modifier une attente métier pour faire passer un contrôle.
 
 ## 14. Reprendre une session
 
@@ -137,7 +148,7 @@ Après une interruption :
 5. vérifier la racine du dépôt, la branche, les révisions et le working tree ;
 6. identifier précisément le chantier et les décisions encore nécessaires avant toute modification.
 
-Utiliser ensuite le protocole approprié : nouvelle feature vers `docs/prompts/START-FEATURE.md`, travail de fond ou backlog vers `docs/prompts/START-BACKLOG.md`.
+Utiliser ensuite le protocole approprié : nouveau cadrage vers `START-FEATURE.md` ou `START-BACKLOG.md`, exécution déjà autorisée vers `IMPLEMENT-FEATURE.md`, revue vers `REVIEW-FEATURE.md`, sous `docs/prompts/`. Pour une reprise d'implémentation, conserver la branche du chantier et vérifier les modifications attendues selon le dernier rapport.
 
 ## 15. Mise à jour de ce document
 

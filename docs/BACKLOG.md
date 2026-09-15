@@ -63,11 +63,3 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 * **Pourquoi :** rendre vérifiables le déploiement Astro, l’intégration minimale du blog, l’endpoint contact, son contrat JSON et la responsabilité du service PHP externe.
 * **Définition de terminé :** procédure actuelle documentée et testée, responsabilités explicites, contrôles post-déploiement définis pour les routes, la 404 et les intégrations.
 * **Dépendances / décisions :** accès et validation humaine de l’hébergement et du service de contact.
-
-### Cadrer un socle minimal de validations automatisées Astro
-
-* **Type :** diagnostic qualité.
-* **État :** aucune suite de tests générale ni choix d’outil n’est arrêté ; le build et les scripts de données fournissent seulement des contrôles partiels.
-* **Pourquoi :** déterminer le minimum utile pour la génération des routes, les fiches, la 404, la structure, les interactions critiques, les contrôles accessibles automatisables et d’éventuelles fixtures invalides.
-* **Définition de terminé :** périmètre, valeur attendue, niveaux de test et critères de réussite définis avant tout choix d’outil ou d’intégration.
-* **Dépendances / décisions :** articuler le cadrage avec le contrat des données et le fonctionnement réel du déploiement.

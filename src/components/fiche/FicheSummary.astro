@@ -160,7 +160,7 @@ const ficheTexts = common.fiche;
 </section>
 
 <script>
-  document.querySelectorAll("[data-fiche-summary]").forEach((summary) => {
+  document.querySelectorAll<HTMLElement>("[data-fiche-summary]").forEach((summary) => {
     const audio = summary.querySelector<HTMLAudioElement>("#fiche-audio");
     const audioSource =
       audio?.querySelector<HTMLSourceElement>("source") ?? null;
