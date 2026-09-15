@@ -33,11 +33,13 @@ Le projet requiert Node.js 22.12 ou une version ultérieure.
 npm install
 npm run dev
 npm run build
+npm run check
 ```
 
 - `npm run dev` démarre le serveur local de développement ;
 - `npm run build` génère le site statique dans `dist/` ;
-- `npm run preview` permet de prévisualiser localement le build.
+- `npm run preview` permet de prévisualiser localement le build ;
+- `npm run check` est le contrôle global de référence avant revue pour les changements concernés.
 
 ## Documentation et gouvernance
 
@@ -50,7 +52,9 @@ Ordre de lecture recommandé :
 5. `docs/BACKLOG.md` — uniquement pour les sujets ouverts, dettes et travaux suivis ;
 6. protocole de démarrage approprié :
    - nouveau besoin produit ou technique cohérent : `docs/prompts/START-FEATURE.md` ;
-   - dette, maintenance, diagnostic, qualité, documentation ou sujet déjà suivi : `docs/prompts/START-BACKLOG.md`.
+   - dette, maintenance, diagnostic, qualité, documentation ou sujet déjà suivi : `docs/prompts/START-BACKLOG.md` ;
+7. après validation humaine du cadrage : `docs/prompts/IMPLEMENT-FEATURE.md` ;
+8. après implémentation : `docs/prompts/REVIEW-FEATURE.md`.
 
 `CLAUDE.md` est un routeur minimal vers cette gouvernance principale.
 
