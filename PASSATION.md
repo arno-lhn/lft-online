@@ -115,7 +115,7 @@ Codex inspecte le dépôt réel, vérifie Git, confronte documentation et code, 
 
 Le cycle durable est : cadrage avec `START-FEATURE` ou `START-BACKLOG`, validation humaine du cadrage, implémentation autorisée avec `IMPLEMENT-FEATURE`, contrôles ciblés et corrections dans le périmètre, `npm run check` lorsque applicable, revue avec `REVIEW-FEATURE`, puis validation humaine finale. La documentation est mise à jour si nécessaire. Commit, fusion, push et déploiement restent des étapes distinctes soumises à autorisation ; un résultat automatique vert ne les autorise pas.
 
-Une feature significative utilise `docs/prompts/START-FEATURE.md`. Ce protocole cadre le besoin et Git, identifie une branche adaptée et s’arrête avant développement tant que le cadrage n’est pas validé.
+Une feature significative utilise `docs/prompts/START-FEATURE.md`. Ce protocole cadre le besoin et Git, identifie une branche adaptée et s’arrête avant développement tant que le cadrage n’est pas validé. Ses comportements principaux doivent être associés avant développement à des preuves prévues, proportionnées au risque : automatisées lorsque le résultat est déterministe, humaines lorsque la qualité dépend réellement d’un jugement d’usage, visuel, éditorial, pédagogique ou d’accessibilité. Les tests et contrôles validés font partie du contrat de la feature et ne sont pas ajustés pour convenir à l’implémentation sans nouvel arbitrage humain.
 
 Un sujet ouvert doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prompts/START-BACKLOG.md`. Une entrée backlog n’autorise jamais son exécution, un sujet différé n’est jamais repris automatiquement et un diagnostic n’autorise pas sa correction.
 
