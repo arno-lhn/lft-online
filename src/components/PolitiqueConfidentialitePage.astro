@@ -1,5 +1,6 @@
 ---
 import SiteLayout from "../layouts/SiteLayout.astro";
+import SiteBreadcrumb from "./SiteBreadcrumb.astro";
 import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
 
@@ -27,6 +28,7 @@ const texts = getCommon(locale).privacyPolicyPage;
 >
   <main id="main-content" class="legal-page">
     <header class="legal-page__header">
+      <SiteBreadcrumb locale={locale} currentLabel={texts.title} canonicalPath={canonicalPath} />
       <h1>{texts.title}</h1>
       <p>{texts.updatedAt}</p>
     </header>
