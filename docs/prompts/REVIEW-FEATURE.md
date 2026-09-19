@@ -33,8 +33,13 @@ Reprendre la relation du rapport d'implémentation :
 **critère d'acceptation → contrôle ou observation → résultat → limite restante**.
 
 Pour chaque test ajouté ou modifié, examiner l'attente, son lien avec le besoin et
-sa capacité à détecter une régression réelle. Vérifier les cas négatifs utiles et
-l'absence d'assertions affaiblies simplement pour faire passer le contrôle.
+sa capacité à détecter une régression réelle. Pour une feature significative,
+confronter les preuves à la matrice validée au cadrage : vérifier que les comportements
+principaux sont effectivement couverts, que la nature automatisée ou humaine de la
+preuve reste justifiée et qu'aucun contrôle n'a été déplacé ou supprimé sans décision.
+Vérifier les cas négatifs utiles et l'absence d'assertions affaiblies simplement pour
+faire passer le contrôle. Un test vert qui ne distinguerait pas une implémentation
+incorrecte de l'état attendu ne constitue pas une preuve suffisante.
 
 Vérifier commandes, codes de sortie et état des fichiers auquel les résultats se
 rapportent. Consulter le résultat de `npm run check` lorsqu'il est applicable selon

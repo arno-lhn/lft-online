@@ -30,6 +30,11 @@ pendant l'exécution :
 
 Choisir les contrôles proportionnés au risque ; les commandes et leurs limites
 sont décrites dans `PASSATION.md`, section « Validations de référence ».
+Pour une feature significative, reprendre aussi la matrice de preuve validée au
+cadrage et matérialiser, avant ou au début de l'implémentation, les contrôles
+automatisables correspondant aux comportements principaux. Lorsque cela est
+pertinent, constater qu'ils échouent pour la bonne raison avant l'implémentation,
+puis les utiliser comme boucle de rétroaction jusqu'au résultat attendu.
 Un changement documentaire sans effet sur le site peut se limiter à une revue du
 diff et des références. Données, logique, UI et routes appellent leurs contrôles
 ciblés. Pour l'UI, appliquer `../UI-CONTRACT.md` sans en recopier les règles.
@@ -41,8 +46,11 @@ pour obtenir une boucle courte : changement, contrôle, diagnostic, correction,
 nouveau contrôle. Ajouter quelques cas utiles lorsque le risque le justifie,
 notamment des entrées invalides ; ne pas dupliquer l'implémentation dans les tests.
 
-Corriger les échecs imputables aux modifications autorisées. Ne pas modifier une
-attente métier, désactiver un contrôle ou affaiblir une assertion pour obtenir du vert.
+Corriger les échecs imputables aux modifications autorisées. L'implémentation ne
+redéfinit jamais le résultat attendu : ne pas modifier une attente métier, supprimer
+un test, désactiver un contrôle ou affaiblir une assertion pour obtenir du vert.
+Un contrôle qui matérialise une décision humaine ne peut être changé pour s'adapter
+au code sans nouvel arbitrage humain.
 Si une attente validée contredit le projet réel, arrêter et exposer la décision
 humaine nécessaire. Signaler séparément les problèmes préexistants ou hors périmètre
 et obtenir un arbitrage avant toute correction supplémentaire.
