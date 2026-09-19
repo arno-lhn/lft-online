@@ -8,7 +8,7 @@ Il route vers les sources pertinentes et résume seulement les invariants durabl
 
 ## 2. Hiérarchie documentaire
 
-La porte d’entrée humaine est `README.md`. Pour les agents, `AGENTS.md` reste le point d’entrée principal. Lire ensuite les sources dans cet ordre, puis compléter selon le chantier :
+La porte d’entrée humaine est `README.md`. Pour les agents, l’ordre de lecture est `AGENTS.md`, puis `PASSATION.md`, puis la documentation spécialisée pertinente. Les rôles des sources sont :
 
 1. `README.md` — présentation humaine concise du dépôt ;
 2. `AGENTS.md` — routage des agents et règles minimales propres à l’environnement ;
@@ -17,11 +17,11 @@ La porte d’entrée humaine est `README.md`. Pour les agents, `AGENTS.md` reste
 5. `docs/BACKLOG.md` — source unique des sujets ouverts et dettes suivies, à consulter lorsque le chantier le nécessite ;
 6. protocole opérationnel adapté au chantier.
 
-Les protocoles validés sont `docs/prompts/START-FEATURE.md` pour un nouveau besoin produit ou technique cohérent et `docs/prompts/START-BACKLOG.md` pour une dette, une maintenance, un diagnostic, un travail de qualité, de documentation ou un sujet déjà suivi. Ils cadrent et préparent le chantier sans autoriser automatiquement son exécution.
+Les protocoles validés sont `docs/prompts/START-FEATURE.md` pour un nouveau besoin produit ou technique cohérent et `docs/prompts/START-BACKLOG.md` pour une dette, une maintenance, un diagnostic, un audit, un travail de qualité, de documentation, de nettoyage borné ou un sujet déjà suivi. Un sujet explicitement demandé par l’humain peut utiliser `START-BACKLOG` sans inscription préalable au backlog. Ces protocoles cadrent et préparent le chantier sans autoriser automatiquement sa correction ; `START-BACKLOG` permet aussi l’investigation strictement read-only explicitement demandée, sans branche ni mutation de fichiers.
 
 Après validation humaine du cadrage et autorisation d'exécution, `docs/prompts/IMPLEMENT-FEATURE.md` guide l'implémentation d'une feature ou d'un chantier de fond. `docs/prompts/REVIEW-FEATURE.md` guide ensuite sa revue avant validation humaine finale.
 
-Le code, les configurations et les données actuels prévalent sur tout document daté ou contradictoire.
+Le code, les configurations et les données réelles décrivent l’état effectivement implémenté. La documentation explicitement normative décrit le contrat ou l’état attendu. Tout écart doit être signalé, sans modifier automatiquement le code pour suivre la documentation ni la documentation pour suivre le code. Un écart normatif nécessitant un choix doit être soumis à arbitrage humain.
 
 ## 3. Architecture actuelle
 
@@ -69,7 +69,7 @@ Toute évolution éditoriale doit traiter les trois langues lorsque son périmè
 
 Le site produit de vraies pages HTML statiques. Le layout de base gère les URL canonical, les variantes `hreflang` et `x-default`. Une page 404 statique existe et `public/.htaccess` porte des contrats Apache de redirection, résolution des routes statiques et gestion de la 404.
 
-Le build génère automatiquement le sitemap des seules routes Astro indexables. Il reprend les URL canoniques FR/EN/IT, y compris les fiches produites par `getStaticPaths()`, sans intégrer le blog Jekyll séparé. Les relations linguistiques restent portées par les canonical et `hreflang` des pages HTML.
+Le build génère automatiquement le sitemap avec `@astrojs/sitemap`, selon les filtres de `astro.config.mjs`. Il reprend les URL canoniques FR/EN/IT, y compris les fiches produites par `getStaticPaths()`, sans intégrer le blog Jekyll séparé. Les relations linguistiques restent portées par les canonical et `hreflang` des pages HTML.
 
 L’hébergement actuel repose sur Apache/LWS. La procédure complète de déploiement n’est pas encore une source normative : sa formalisation et la vérification des intégrations externes sont suivies dans le backlog.
 
@@ -87,7 +87,8 @@ Les validations humaines d’accessibilité et d’usage restent un chantier ouv
 
 ## 10. Principes Git
 
-- Repartir d’un `main` propre et synchronisé avec `origin/main`.
+- Pour un nouveau cadrage `START-FEATURE` ou `START-BACKLOG`, partir de `main`, avec working tree et index propres, synchronisé avec la référence locale `origin/main` ; sa fraîcheur distante n’est pas présumée.
+- Pour une reprise d’`IMPLEMENT-FEATURE` ou une `REVIEW-FEATURE`, conserver la branche du chantier et confronter les modifications attendues au rapport précédent ; leur présence n’impose ni retour sur `main` ni nettoyage du working tree.
 - Consacrer une branche à un chantier cohérent lorsqu’une branche dédiée est nécessaire.
 - Ne pas mélanger des sujets indépendants.
 - Signaler toute divergence ou tout working tree inattendu au lieu de merger, rebaser, stasher ou restaurer automatiquement pour les faire disparaître.
@@ -117,7 +118,7 @@ Le cycle durable est : cadrage avec `START-FEATURE` ou `START-BACKLOG`, validati
 
 Une feature significative utilise `docs/prompts/START-FEATURE.md`. Ce protocole cadre le besoin et Git, identifie une branche adaptée et s’arrête avant développement tant que le cadrage n’est pas validé. Ses comportements principaux doivent être associés avant développement à des preuves prévues, proportionnées au risque : automatisées lorsque le résultat est déterministe, humaines lorsque la qualité dépend réellement d’un jugement d’usage, visuel, éditorial, pédagogique ou d’accessibilité. Les tests et contrôles validés font partie du contrat de la feature et ne sont pas ajustés pour convenir à l’implémentation sans nouvel arbitrage humain.
 
-Un sujet ouvert doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prompts/START-BACKLOG.md`. Une entrée backlog n’autorise jamais son exécution, un sujet différé n’est jamais repris automatiquement et un diagnostic n’autorise pas sa correction.
+Un sujet déjà suivi doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prompts/START-BACKLOG.md`. Un diagnostic, audit, travail documentaire, de qualité ou de nettoyage explicitement demandé peut être cadré sans entrée préalable. Une investigation strictement read-only explicitement autorisée peut être exécutée dans ce protocole sans branche ; sa correction nécessite une autorisation distincte et, lorsqu’approprié, une branche dédiée. Une entrée backlog n’autorise jamais son exécution et un sujet différé n’est jamais repris automatiquement.
 
 ## 13. Validations de référence
 
@@ -126,7 +127,7 @@ Un sujet ouvert doit être lu dans `docs/BACKLOG.md` puis cadré avec `docs/prom
 1. `npm run check:types` : diagnostics Astro/TypeScript ;
 2. `npm run check:data` : corpus complet puis cas contrôlés du validateur ;
 3. `npm run build` : génération statique fraîche ;
-4. `npm run check:dist` : présence des routes attendues et de la 404, collisions dans les destinations attendues, langues HTML, chemins des index de recherche, sitemap Astro et cohérence des canonical et `hreflang` FR/EN/IT ;
+4. `npm run check:dist` : `node scripts/check-dist.mjs` vérifie les routes attendues et la 404, les collisions dans les destinations attendues, les langues HTML, les chemins des index de recherche, le sitemap Astro et les canonical et `hreflang` FR/EN/IT ; puis `npm run test:breadcrumb` (`node scripts/check-breadcrumb.mjs`) vérifie le fil d’Ariane visible et son `BreadcrumbList` sur les pages institutionnelles concernées, ainsi que leur absence sur les pages exclues ;
 5. `npm run test:search` : calibration du moteur sur les index de ce build.
 
 Les sous-commandes restent utilisables seules pour une boucle rapide. `node scripts/check-data/check-fiche.mjs <fiche-id>` valide une fiche ; `npm run test:validator` vérifie le rejet de quelques cas invalides dans des copies temporaires. L'unicité des slugs par langue est un contrôle du corpus complet. Les champs nullable et optionnels le restent ; la validation structurelle ne certifie pas la qualité éditoriale ou la durée réelle des vidéos.

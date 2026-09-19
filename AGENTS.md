@@ -16,7 +16,8 @@ Si le chantier touche l’UI, l’UX ou l’accessibilité cognitive, lire `docs
 
 ## Garde-fous
 
-- Partir d’un état Git propre et signaler toute divergence ou modification inattendue.
+- Pour un nouveau cadrage `START-FEATURE` ou `START-BACKLOG`, partir de `main` avec un working tree et un index propres, synchronisé avec la référence locale `origin/main` ; cette comparaison ne prouve pas la fraîcheur du distant.
+- Pour une reprise d’implémentation ou une revue, conserver la branche du chantier et vérifier les modifications attendues selon le protocole spécialisé. Signaler toute divergence ou modification inattendue.
 - Ne pas merger, rebaser, stasher ou restaurer automatiquement pour arranger un état Git.
 - Une entrée de backlog ne vaut jamais autorisation de modification.
 - Ne pas mélanger plusieurs sujets indépendants dans un même chantier.

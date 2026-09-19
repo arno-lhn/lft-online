@@ -43,7 +43,7 @@ npm run check
 
 ## Documentation et gouvernance
 
-Ordre de lecture recommandé :
+Porte d’entrée humaine : ce `README.md`. Les agents commencent par `AGENTS.md`, puis `PASSATION.md` et la documentation spécialisée pertinente. Le parcours documentaire est le suivant :
 
 1. `README.md` — présentation générale du projet ;
 2. `AGENTS.md` — point d’entrée des agents et règles minimales ;
@@ -60,7 +60,8 @@ Ordre de lecture recommandé :
 
 ## Démarrer un chantier
 
-- partir d’un `main` propre et synchronisé ;
+- pour un nouveau cadrage `START-FEATURE` ou `START-BACKLOG`, partir de `main`, avec working tree et index propres, synchronisé avec la référence locale `origin/main` (sans présumer de sa fraîcheur distante) ;
+- pour une reprise d’implémentation ou une revue, conserver la branche du chantier et vérifier les modifications attendues selon le protocole spécialisé ;
 - lire la gouvernance avant toute modification significative ;
 - conserver un seul sujet cohérent par chantier et par branche lorsque celle-ci est nécessaire ;
 - ne pas mélanger plusieurs sujets indépendants ;
