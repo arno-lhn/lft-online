@@ -162,6 +162,16 @@ Décrire des critères observables adaptés au chantier, par exemple :
 
 Éviter les critères non vérifiables comme « ça fonctionne ». Identifier les validations futures pertinentes parmi `npm run build`, les validateurs de données existants, les contrôles manuels, multilingues, UI, accessibilité, SEO et routing.
 
+Pour toute feature significative, établir avant développement une matrice de preuve proportionnée au risque :
+
+| Comportement attendu | Scénario / état d’entrée | Résultat attendu | Preuve prévue | Nature de la preuve |
+|---|---|---|---|---|
+| Résultat observable | Cas représentatif ou limite | État ou sortie vérifiable | Test, commande ou observation | Automatisée, semi-automatisée ou humaine |
+
+Chaque comportement principal doit avoir une preuve prévue ou une justification explicite si sa vérification automatisée n’est pas raisonnable. Privilégier l’automatisation pour les résultats déterministes ; réserver la validation humaine aux jugements d’usage, visuels, éditoriaux, pédagogiques ou d’accessibilité qui ne se réduisent pas honnêtement à un test automatique.
+
+Une feature significative n’est pas suffisamment cadrée si ses comportements principaux sont définis mais que leur vérification ne l’est pas.
+
 Ne pas exécuter une campagne complète de tests pendant `START-FEATURE` si elle n’est pas nécessaire au cadrage.
 
 ## 8. Évaluer le niveau de cadrage
@@ -265,15 +275,17 @@ S. décisions humaines manquantes
 
 T. critères et validations prévus
 
-U. niveau de cadrage
+U. matrice de preuve et répartition automatisée / humaine
 
-V. branche proposée
+V. niveau de cadrage
 
-W. branche créée ou non
+W. branche proposée
 
-X. état Git final
+X. branche créée ou non
 
-Y. confirmation qu’aucun développement n’a été effectué
+Y. état Git final
+
+Z. confirmation qu’aucun développement n’a été effectué
 
 ## 12. Verdict obligatoire
 
