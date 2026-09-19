@@ -2,6 +2,7 @@
 import { Image } from "astro:assets";
 
 import SiteLayout from "../layouts/SiteLayout.astro";
+import SiteBreadcrumb from "./SiteBreadcrumb.astro";
 import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
 
@@ -99,6 +100,7 @@ const documents = [
     <!-- Hero -->
     <section class="committee-hero">
       <div class="committee-hero__content">
+        <SiteBreadcrumb locale={locale} currentLabel={getCommon(locale).navigation.pedagogicalCommittee} canonicalPath={canonicalPath} />
         <h1>{texts.hero.title}</h1>
         <p>{texts.hero.subtitle}</p>
       </div>

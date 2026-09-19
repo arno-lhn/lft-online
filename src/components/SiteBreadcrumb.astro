@@ -1,0 +1,90 @@
+---
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+interface Props {
+  locale: Locale;
+  currentLabel: string;
+  canonicalPath: string;
+}
+
+const { locale, currentLabel, canonicalPath } = Astro.props;
+const common = getCommon(locale);
+const homePath = `/${locale}`;
+
+if (!Astro.site) {
+  throw new Error("Le domaine public doit être défini dans astro.config.mjs.");
+}
+
+// These same two items supply both the visible trail and its structured data.
+const items = [
+  { name: common.navigation.home, path: homePath },
+  { name: currentLabel, path: canonicalPath },
+];
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: items.map((item, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: item.name,
+    item: new URL(item.path, Astro.site).href,
+  })),
+};
+---
+
+<nav class="site-breadcrumb" aria-label={common.navigation.breadcrumb}>
+  <ol>
+    <li><a href={items[0].path}>{items[0].name}</a></li>
+    <li>
+      <span class="site-breadcrumb__separator" aria-hidden="true">›</span>
+      <span aria-current="page">{items[1].name}</span>
+    </li>
+  </ol>
+</nav>
+<script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData).replace(/</g, "\\u003c")} />
+
+<style>
+  .site-breadcrumb {
+    margin-bottom: var(--lft-space-6);
+    color: inherit;
+    font-family: var(--lft-font-sans);
+    font-size: var(--lft-font-size-ui);
+    font-weight: var(--lft-font-weight-regular);
+    line-height: var(--lft-line-height-body);
+  }
+
+  .site-breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--lft-space-2) var(--lft-space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .site-breadcrumb li {
+    display: flex;
+    align-items: baseline;
+    gap: var(--lft-space-3);
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .site-breadcrumb__separator {
+    flex-shrink: 0;
+  }
+
+  .site-breadcrumb a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: var(--lft-space-1);
+  }
+
+  .site-breadcrumb a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: var(--lft-focus-offset);
+  }
+</style>
