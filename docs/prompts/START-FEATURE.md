@@ -4,7 +4,7 @@
 
 Ce protocole sert exclusivement à vérifier, analyser et cadrer une nouvelle feature significative. Il peut préparer une branche dédiée lorsque toutes les conditions sont remplies, puis il s’arrête avant tout développement.
 
-Il ne remplace ni `AGENTS.md`, ni `PASSATION.md`, ni les sources spécialisées. Le dépôt réel reste la source de vérité.
+Il ne remplace ni `AGENTS.md`, ni `PASSATION.md`, ni les sources spécialisées. Distinguer l’état implémenté et le contrat normatif attendu selon `PASSATION.md` ; signaler leurs écarts sans alignement automatique.
 
 ## Nouvelle feature
 
@@ -24,7 +24,7 @@ Tous les champs ne sont pas obligatoires. Une information absente peut toutefois
 
 Utiliser `START-FEATURE` pour un nouveau besoin fonctionnel ou technique formant un chantier cohérent : nouvelle fonctionnalité, page, parcours, service, composant structurant, évolution importante du modèle ou nouvelle intégration produit.
 
-Une feature part d’un nouveau besoin. Utiliser `START-BACKLOG` pour une dette, une maintenance, un diagnostic, un travail de qualité, de sécurité, de documentation ou de nettoyage déjà suivi dans `docs/BACKLOG.md`.
+Une feature part d’un nouveau besoin. Utiliser `START-BACKLOG` pour une dette, une maintenance, un diagnostic, un audit, un travail de qualité, de sécurité, de documentation ou de nettoyage borné, déjà suivi ou explicitement demandé par l’humain sans inscription préalable dans `docs/BACKLOG.md`.
 
 Si un sujet du backlog devient une évolution produit importante, ne pas le requalifier seul. Signaler la requalification nécessaire et attendre la décision humaine avant d’utiliser ce protocole.
 
@@ -99,7 +99,7 @@ Examiner uniquement les zones réellement concernées.
 
 - title et métadonnées ;
 - canonical, `hreflang` et `x-default` ;
-- sitemap lorsqu’un mécanisme aura été défini.
+- sitemap généré par `@astrojs/sitemap`, configuré dans `astro.config.mjs` et vérifié par `npm run check:dist`.
 
 ### UI et accessibilité
 
