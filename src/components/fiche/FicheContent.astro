@@ -80,7 +80,8 @@ const alternatePaths = props.seoPaths;
 ---
 
 <AppLayout
-  title={`${content.titre} — La Formation pour tous`}
+  title={`${content.titre} — ${common.site.name}`}
+  description={displayedContent.description}
   lang={locale}
   canonicalPath={canonicalPath}
   alternatePaths={alternatePaths}

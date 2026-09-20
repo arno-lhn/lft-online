@@ -7,22 +7,28 @@ import type { Locale } from "../types/fiche";
 type AlternatePaths = Partial<Record<Locale, string>>;
 
 interface Props {
-  title?: string;
+  title: string;
   lang?: Locale;
-  description?: string;
+  description: string;
   canonicalPath?: string;
   alternatePaths?: AlternatePaths;
   robots?: string;
 }
 
 const {
-  title = "La Formation pour tous",
+  title,
   lang = "fr",
-  description = "Des ressources simples pour agir dans le numérique.",
+  description,
   canonicalPath,
   alternatePaths = {},
   robots = "index, follow",
 } = Astro.props;
+
+// Aucun repli vers une autre langue : un appel incomplet doit échouer au build.
+if (typeof title !== "string" || !title.trim()
+  || typeof description !== "string" || !description.trim()) {
+  throw new Error(`Métadonnées localisées title/description requises : ${Astro.url.pathname} (${lang})`);
+}
 
 if (!Astro.site) {
   throw new Error(
