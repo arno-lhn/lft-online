@@ -38,14 +38,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 
 ## SEO et routing
 
-### Retirer les pages de résultats du sitemap tout en conservant noindex
-
-* **Type :** SEO technique.
-* **État :** les pages `/fr/resultats`, `/en/results` et `/it/risultati` sont destinées à rester en `noindex`, mais elles sont actuellement présentes dans le sitemap.
-* **Pourquoi :** aligner le sitemap avec la politique d’indexation décidée.
-* **Définition de terminé :** pages de résultats toujours en `noindex`, absentes du sitemap, et contrôles automatisés alignés sur ce contrat.
-* **Dépendances / décisions :** décision humaine prise : ces pages ne doivent pas être indexées.
-
 ### Rendre la 404 multilingue et définir sa politique SEO
 
 * **Type :** routing, i18n et SEO.

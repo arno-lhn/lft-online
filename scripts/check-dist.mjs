@@ -9,6 +9,7 @@ const siteOrigin = "https://formation-pour-tous.fr";
 const seoByCanonical = new Map();
 const fichePaths = { fr: "fiche", en: "sheet", it: "scheda" };
 const resources = { fr: "ressources", en: "resources", it: "risorse" };
+const resultsRoutes = new Set(["/fr/resultats", "/en/results", "/it/risultati"]);
 const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
 
 function getAttribute(tag, name) {
@@ -84,6 +85,15 @@ try {
     if (!fs.existsSync(file)) { errors.push(`${route} : fichier absent ${path.relative(dist, file)}`); continue; }
     const html = fs.readFileSync(file, "utf8");
     if (!html.trim()) errors.push(`${route} : HTML vide`);
+    if (resultsRoutes.has(route)) {
+      const robots = [...html.matchAll(/<meta\b[^>]*>/gi)]
+        .map(([tag]) => tag)
+        .filter((tag) => getAttribute(tag, "name")?.toLowerCase() === "robots")
+        .map((tag) => getAttribute(tag, "content")?.toLowerCase().split(/[\s,]+/) ?? []);
+      if (robots.length !== 1 || !robots[0].includes("noindex") || robots[0].includes("index")) {
+        errors.push(`${route} : une directive robots noindex sans index attendue`);
+      }
+    }
     if (locale && !new RegExp(`<html\\b[^>]*\\blang=["']${locale}["']`, "i").test(html)) {
       errors.push(`${route} : langue HTML attendue ${locale}`);
     }
@@ -108,12 +118,15 @@ try {
     }
     seoByCanonical.set(expectedCanonical, { route, locale, alternates });
   }
-  const sitemapExpected = new Set(
+  const canonicalExpected = new Set(
     [...expected.values()]
       .filter(({ route }) => route !== "/" && route !== "/404")
       .map(({ route }) => `${siteOrigin}${route}`),
   );
-  for (const canonical of sitemapExpected) {
+  const sitemapExpected = new Set(
+    [...canonicalExpected].filter((canonical) => !resultsRoutes.has(new URL(canonical).pathname)),
+  );
+  for (const canonical of canonicalExpected) {
     const seo = seoByCanonical.get(canonical);
     if (!seo) continue;
     if (seo.locale) {
@@ -218,7 +231,8 @@ try {
   const staticLocalizedCount = [...expected.values()].filter(({ source, locale }) => locale && source.startsWith("src/pages/")).length;
   const ficheLocalizedCount = [...expected.values()].filter(({ source, locale }) => locale && !source.startsWith("src/pages/")).length;
   const languageGroups = new Set([...seoByCanonical.values()].map(({ alternates }) => alternates.get("fr")).filter(Boolean));
-  console.log(`Sitemap : ${actualSitemapUrls.size} URL canoniques vérifiées (${staticLocalizedCount} statiques, ${ficheLocalizedCount} fiches, ${languageGroups.size} triplets FR/EN/IT).`);
+  console.log(`SEO HTML : ${staticLocalizedCount} pages statiques, ${ficheLocalizedCount} fiches, ${languageGroups.size} triplets FR/EN/IT vérifiés.`);
+  console.log(`Sitemap : ${actualSitemapUrls.size} URL canoniques vérifiées ; 3 pages résultats noindex exclues.`);
   console.log("Limites : ni HTTP/Apache, ni liens externes, ni audit SEO ou navigateur. Build frais requis.");
 } catch (error) {
   console.error(`Artefacts : ÉCHEC\n${error.message}`);
