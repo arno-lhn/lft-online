@@ -14,7 +14,8 @@
     "astro": "astro",
     "check:data": "node scripts/check-data/check-fiche.mjs --all && npm run test:validator",
     "test:validator": "node scripts/check-data/check-validator.mjs",
-    "check:dist": "node scripts/check-dist.mjs && npm run test:breadcrumb",
+    "check:dist": "node scripts/check-dist.mjs && npm run check:fonts && npm run test:breadcrumb",
+    "check:fonts": "node scripts/check-fonts.mjs",
     "test:breadcrumb": "node scripts/check-breadcrumb.mjs",
     "check": "npm run check:types && npm run check:data && npm run build && npm run check:dist && npm run test:search"
   },

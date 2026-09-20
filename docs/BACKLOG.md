@@ -48,14 +48,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 
 ## UI et ressources front
 
-### Charger réellement Inter et Playfair Display
-
-* **Type :** UI, performance et intégration front.
-* **État :** le contrat UI prescrit Inter pour l’interface et Playfair Display pour les titres, mais le dépôt ne garantit pas actuellement leur chargement.
-* **Pourquoi :** rendre le rendu typographique conforme au contrat sans dépendre des polices éventuellement installées chez l’utilisateur.
-* **Définition de terminé :** Inter et Playfair Display effectivement chargées selon une méthode compatible avec la performance, l’hébergement et la politique de confidentialité, avec repli système explicite.
-* **Dépendances / décisions :** décision humaine prise de charger réellement les deux polices ; méthode de chargement à cadrer.
-
 ### Nettoyer le code, les clés i18n et les assets potentiellement morts
 
 * **Type :** maintenance et nettoyage borné.
