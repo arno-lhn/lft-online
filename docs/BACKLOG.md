@@ -28,14 +28,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 * **Définition de terminé :** couverture documentée, contenus relus, scripts et audios validés, MP3 générés ponctuellement puis stockés comme assets statiques, association fiche/langue/script/audio traçable, aucune référence locale cassée et contrôle adapté des assets.
 * **Dépendances / décisions :** production et validation éditoriales humaines ; aucune nouvelle langue ni génération en temps réel ; politique de repli linguistique à cadrer dans ce chantier.
 
-### Garantir les métadonnées SEO dans la langue de chaque page
-
-* **Type :** SEO et internationalisation.
-* **État :** certaines fiches EN/IT peuvent hériter de métadonnées génériques françaises ; le contrat attendu est désormais que chaque page porte des métadonnées dans sa propre langue.
-* **Pourquoi :** éviter des pages anglaises ou italiennes avec `title` ou `description` françaises et rendre cette règle durable pour toute future langue.
-* **Définition de terminé :** métadonnées `title` et `description` cohérentes avec la langue de chaque page concernée, y compris les fiches simples et multi-services, avec contrôles ciblés sur le HTML généré.
-* **Dépendances / décisions :** choix éditoriaux de formulation et stratégie des descriptions SEO par type de page.
-
 ## SEO et routing
 
 ### Rendre la 404 multilingue et définir sa politique SEO

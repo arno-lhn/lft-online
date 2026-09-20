@@ -8,9 +8,9 @@ import type { Locale } from "../types/fiche";
 type AlternatePaths = Partial<Record<Locale, string>>;
 
 interface Props {
-  title?: string;
+  title: string;
   lang?: Locale;
-  description?: string;
+  description: string;
   canonicalPath?: string;
   alternatePaths?: AlternatePaths;
   robots?: string;
@@ -18,9 +18,9 @@ interface Props {
 }
 
 const {
-  title = "La Formation pour tous",
+  title,
   lang = "fr",
-  description = "Des ressources simples pour agir dans le numérique.",
+  description,
   canonicalPath,
   alternatePaths = {},
   robots = "index, follow",
