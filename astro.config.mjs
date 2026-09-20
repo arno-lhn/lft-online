@@ -9,8 +9,10 @@ export default defineConfig({
     sitemap({
       filter(page) {
         const { pathname } = new URL(page);
+        const resultsPath = pathname.replace(/\/+$/, "");
 
-        return pathname !== "/" && pathname !== "/404";
+        return pathname !== "/" && pathname !== "/404"
+          && !["/fr/resultats", "/en/results", "/it/risultati"].includes(resultsPath);
       },
       serialize(item) {
         const url = new URL(item.url);
