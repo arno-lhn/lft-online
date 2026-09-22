@@ -97,7 +97,21 @@ try {
     if (locale && !new RegExp(`<html\\b[^>]*\\blang=["']${locale}["']`, "i").test(html)) {
       errors.push(`${route} : langue HTML attendue ${locale}`);
     }
-    if (route === "/" || route === "/404") continue;
+    if (route === "/404") {
+      const robots = [...html.matchAll(/<meta\b[^>]*>/gi)]
+        .map(([tag]) => tag)
+        .filter((tag) => getAttribute(tag, "name")?.toLowerCase() === "robots")
+        .map((tag) => getAttribute(tag, "content")?.toLowerCase().split(/[\s,]+/) ?? []);
+      if (robots.length !== 1 || !robots[0].includes("noindex") || !robots[0].includes("follow") || robots[0].some((token) => token === "index")) {
+        errors.push(`${route} : directive robots noindex, follow attendue`);
+      }
+      if (getLinks(html, "canonical").length !== 0) errors.push(`${route} : canonical interdit`);
+      if (getLinks(html, "alternate").length !== 0) errors.push(`${route} : hreflang interdit`);
+      if (!/<html\b[^>]*\blang=["']fr["']/i.test(html)) errors.push(`${route} : fallback français attendu`);
+      if (!html.includes('href="/fr"')) errors.push(`${route} : lien retour français attendu dans le fallback`);
+      continue;
+    }
+    if (route === "/") continue;
     const canonicalLinks = getLinks(html, "canonical");
     const expectedCanonical = `${siteOrigin}${route}`;
     if (canonicalLinks.length !== 1) {
