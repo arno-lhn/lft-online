@@ -30,14 +30,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 
 ## SEO et routing
 
-### Rendre la 404 multilingue et définir sa politique SEO
-
-* **Type :** routing, i18n et SEO.
-* **État :** la 404 actuelle est uniquement française et sa politique `robots`, canonical et `hreflang` n’est pas explicitement définie.
-* **Pourquoi :** présenter une erreur cohérente avec la langue de navigation et adopter une politique compatible avec les moteurs de recherche et les outils de type Search Console.
-* **Définition de terminé :** 404 multilingue FR/EN/IT, comportement SEO explicitement défini et cohérent, statut HTTP réel vérifié sur l’environnement cible.
-* **Dépendances / décisions :** principe multilingue validé ; choix technique final sur `noindex`, canonical et `hreflang` à cadrer selon les bonnes pratiques et le comportement d’Apache/LWS.
-
 ## UI et ressources front
 
 ### Nettoyer le code, les clés i18n et les assets potentiellement morts
@@ -73,5 +65,5 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 * **Type :** documentation, exploitation et conformité éditoriale.
 * **État :** le build Astro, Apache/LWS, `.htaccess`, la 404, les routes statiques, le blog séparé et le formulaire de contact ont des contrats réels mais pas de procédure normative actuelle et complète. Les textes légaux mentionnent encore des intégrations qui ne correspondent pas entièrement à la cible actuelle.
 * **Pourquoi :** rendre vérifiables le déploiement Astro, l’intégration minimale du blog, l’endpoint contact, son contrat JSON et la responsabilité du service PHP externe, puis aligner les textes publics sur les services réellement conservés.
-* **Définition de terminé :** procédure actuelle documentée et testée, responsabilités explicites, contrôles post-déploiement définis pour les routes, la 404 et les intégrations ; Tally retiré des textes ; Google Analytics et newsletter conservés ; mécanisme de consentement Analytics documenté et cohérent avec l’absence de cookies applicatifs annoncée.
+* **Définition de terminé :** procédure actuelle documentée et testée, responsabilités explicites, contrôles post-déploiement définis pour les routes, la 404 et les intégrations ; vérifier après déploiement qu’une URL inexistante renvoie bien un statut HTTP 404 réel via Apache/LWS ; Tally retiré des textes ; Google Analytics et newsletter conservés ; mécanisme de consentement Analytics documenté et cohérent avec l’absence de cookies applicatifs annoncée.
 * **Dépendances / décisions :** accès et validation humaine de l’hébergement et du service de contact ; validation du responsable éditorial / traitements avant publication des textes légaux ; réintégration effective de Google Analytics, de la newsletter et du consentement à vérifier.
