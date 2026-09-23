@@ -5,7 +5,9 @@
 Ce protocole sert aux features comme aux chantiers de fond déjà cadrés avec
 `START-FEATURE.md` ou `START-BACKLOG.md`. Il ne vaut pas autorisation à lui seul.
 Identifier le rapport de cadrage, sa validation humaine et l'autorisation explicite
-d'implémentation. Si l'un manque, rapporter le blocage avant modification.
+d'exécution. Si l'un manque, rapporter le blocage avant modification. Cette
+autorisation couvre les transitions techniques bornées jusqu'à REVIEW puis
+CLOSE-WORK ; elle n'autorise ni opération Git sensible ni déploiement.
 Lire les sources selon `AGENTS.md`, puis seulement les documents spécialisés utiles.
 
 ## 1. Vérifier le point de reprise
@@ -78,8 +80,11 @@ restantes. Distinguer problèmes introduits et préexistants. Vérifier l'état 
 et lister exactement les fichiers non commités.
 
 Mettre à jour la documentation uniquement si nécessaire et autorisé, sans créer
-d'historique dans la passation ou de second backlog. Orienter ensuite vers
-`REVIEW-FEATURE.md`.
+d'historique dans la passation ou de second backlog. Enchaîner ensuite vers
+`REVIEW-FEATURE.md` sans demander une nouvelle autorisation procédurale. Si REVIEW
+renvoie un défaut clairement corrigeable dans le périmètre, revenir ici, corriger,
+relancer les preuves périmées puis refaire REVIEW. Après REVIEW réussie, enchaîner
+vers `CLOSE-WORK.md`, sauf validation humaine requise non encore réalisée.
 
 S'arrêter avant toute opération Git sensible non explicitement autorisée. Commit,
 merge, push et déploiement restent des décisions distinctes ; `npm run check`

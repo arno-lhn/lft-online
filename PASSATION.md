@@ -19,7 +19,7 @@ La porte d’entrée humaine est `README.md`. Pour les agents, l’ordre de lect
 
 Les protocoles validés sont `docs/prompts/START-FEATURE.md` pour un nouveau besoin produit ou technique cohérent et `docs/prompts/START-BACKLOG.md` pour une dette, une maintenance, un diagnostic, un audit, un travail de qualité, de documentation, de nettoyage borné ou un sujet déjà suivi. Un sujet explicitement demandé par l’humain peut utiliser `START-BACKLOG` sans inscription préalable au backlog. Ces protocoles cadrent et préparent le chantier sans autoriser automatiquement sa correction ; `START-BACKLOG` permet aussi l’investigation strictement read-only explicitement demandée, sans branche ni mutation de fichiers.
 
-Après validation humaine du cadrage et autorisation d'exécution, `docs/prompts/IMPLEMENT-FEATURE.md` guide l'implémentation d'une feature ou d'un chantier de fond. `docs/prompts/REVIEW-FEATURE.md` guide ensuite sa revue avant validation humaine finale.
+Après validation humaine du cadrage et autorisation d'exécution, `docs/prompts/IMPLEMENT-FEATURE.md` guide l'exécution. `docs/prompts/REVIEW-FEATURE.md` contrôle ensuite le résultat ; les corrections bornées peuvent renvoyer automatiquement vers IMPLEMENT puis REVIEW. Après revue réussie et validation humaine applicable, `docs/prompts/CLOSE-WORK.md` clôture le chantier techniquement et documentairement avant toute opération Git sensible.
 
 Le code, les configurations et les données réelles décrivent l’état effectivement implémenté. La documentation explicitement normative décrit le contrat ou l’état attendu. Tout écart doit être signalé, sans modifier automatiquement le code pour suivre la documentation ni la documentation pour suivre le code. Un écart normatif nécessitant un choix doit être soumis à arbitrage humain.
 
@@ -116,7 +116,7 @@ Codex inspecte le dépôt réel, vérifie Git, confronte documentation et code, 
 
 ## 12. Cycle général d’un chantier
 
-Le cycle durable est : cadrage avec `START-FEATURE` ou `START-BACKLOG`, validation humaine du cadrage, implémentation autorisée avec `IMPLEMENT-FEATURE`, contrôles ciblés et corrections dans le périmètre, `npm run check` lorsque applicable, revue avec `REVIEW-FEATURE`, puis validation humaine finale. La documentation est mise à jour si nécessaire. Commit, fusion, push et déploiement restent des étapes distinctes soumises à autorisation ; un résultat automatique vert ne les autorise pas.
+Le cycle durable est : cadrage avec `START-FEATURE` ou `START-BACKLOG`, validation humaine du cadrage, autorisation d'exécution, IMPLEMENT, contrôles et corrections bornées, REVIEW, éventuelle boucle IMPLEMENT/REVIEW, validation humaine uniquement lorsqu'une preuve humaine est requise, puis CLOSE-WORK. CLOSE-WORK vérifie le backlog, PASSATION et les documents normatifs concernés. Commit, fusion, push et déploiement restent des étapes distinctes soumises à autorisation ; un résultat automatique vert ou une clôture documentaire propre ne les autorise pas.
 
 Une feature significative utilise `docs/prompts/START-FEATURE.md`. Ce protocole cadre le besoin et Git, identifie une branche adaptée et s’arrête avant développement tant que le cadrage n’est pas validé. Ses comportements principaux doivent être associés avant développement à des preuves prévues, proportionnées au risque : automatisées lorsque le résultat est déterministe, humaines lorsque la qualité dépend réellement d’un jugement d’usage, visuel, éditorial, pédagogique ou d’accessibilité. Les tests et contrôles validés font partie du contrat de la feature et ne sont pas ajustés pour convenir à l’implémentation sans nouvel arbitrage humain.
 
@@ -151,7 +151,7 @@ Après une interruption :
 5. vérifier la racine du dépôt, la branche, les révisions et le working tree ;
 6. identifier précisément le chantier et les décisions encore nécessaires avant toute modification.
 
-Utiliser ensuite le protocole approprié : nouveau cadrage vers `START-FEATURE.md` ou `START-BACKLOG.md`, exécution déjà autorisée vers `IMPLEMENT-FEATURE.md`, revue vers `REVIEW-FEATURE.md`, sous `docs/prompts/`. Pour une reprise d'implémentation, conserver la branche du chantier et vérifier les modifications attendues selon le dernier rapport.
+Utiliser ensuite le protocole approprié : nouveau cadrage vers `START-FEATURE.md` ou `START-BACKLOG.md`, exécution déjà autorisée vers `IMPLEMENT-FEATURE.md`, revue vers `REVIEW-FEATURE.md`, puis clôture vers `CLOSE-WORK.md`, sous `docs/prompts/`. Pour une reprise d'implémentation, conserver la branche du chantier et vérifier les modifications attendues selon le dernier rapport.
 
 ## 15. Mise à jour de ce document
 

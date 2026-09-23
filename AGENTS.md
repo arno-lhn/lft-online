@@ -11,6 +11,7 @@
    - dette, maintenance, qualité, documentation, diagnostic ou sujet déjà suivi : `docs/prompts/START-BACKLOG.md` ;
    - implémentation explicitement autorisée après cadrage validé : `docs/prompts/IMPLEMENT-FEATURE.md` ;
    - revue d'un chantier implémenté : `docs/prompts/REVIEW-FEATURE.md`.
+   - clôture technique et documentaire : `docs/prompts/CLOSE-WORK.md`.
 
 Si le chantier touche l’UI, l’UX ou l’accessibilité cognitive, lire `docs/UI-CONTRACT.md`.
 
@@ -20,6 +21,9 @@ Si le chantier touche l’UI, l’UX ou l’accessibilité cognitive, lire `docs
 - Pour une reprise d’implémentation ou une revue, conserver la branche du chantier et vérifier les modifications attendues selon le protocole spécialisé. Signaler toute divergence ou modification inattendue.
 - Ne pas merger, rebaser, stasher ou restaurer automatiquement pour arranger un état Git.
 - Une entrée de backlog ne vaut jamais autorisation de modification.
+- Après validation humaine du cadrage et autorisation d’exécution, les transitions
+  IMPLEMENT → REVIEW → CLOSE-WORK sont automatiques tant qu’aucun arbitrage ou
+  jugement humain requis n’apparaît.
 - Ne pas mélanger plusieurs sujets indépendants dans un même chantier.
 - Ne pas prendre automatiquement une décision produit, métier, UX ou d’architecture structurante.
 - En cas d’ambiguïté, rapporter la décision nécessaire et arrêter si elle est bloquante.

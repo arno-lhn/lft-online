@@ -4,7 +4,7 @@
 
 Ce protocole sert exclusivement à vérifier, analyser et cadrer une nouvelle feature significative. Il peut préparer une branche dédiée lorsque toutes les conditions sont remplies, puis il s’arrête avant tout développement.
 
-Il ne remplace ni `AGENTS.md`, ni `PASSATION.md`, ni les sources spécialisées. Distinguer l’état implémenté et le contrat normatif attendu selon `PASSATION.md` ; signaler leurs écarts sans alignement automatique.
+Il ne remplace ni `AGENTS.md`, ni `PASSATION.md`, ni les sources spécialisées. Distinguer l’état implémenté et le contrat normatif attendu selon `PASSATION.md` ; signaler leurs écarts sans alignement automatique. Après validation humaine du cadrage et autorisation d’exécution, le cycle se poursuit avec IMPLEMENT, REVIEW puis CLOSE-WORK sans confirmation procédurale intermédiaire.
 
 ## Nouvelle feature
 

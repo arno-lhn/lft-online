@@ -4,7 +4,7 @@
 
 Ce protocole sert à vérifier, qualifier et cadrer un travail de fond déjà suivi dans `docs/BACKLOG.md` ou explicitement demandé par l’humain. Une inscription préalable au backlog n’est pas obligatoire dans ce second cas. Il permet aussi d’exécuter un diagnostic ou audit strictement read-only explicitement autorisé, sans branche ni mutation de fichiers. Il peut préparer une branche dédiée pour une correction autorisée, mais s’arrête avant cette correction.
 
-Il ne remplace ni `AGENTS.md`, ni `PASSATION.md`, ni le backlog, ni les sources spécialisées. Distinguer l’état implémenté et le contrat normatif attendu selon `PASSATION.md` ; signaler leurs écarts sans alignement automatique.
+Il ne remplace ni `AGENTS.md`, ni `PASSATION.md`, ni le backlog, ni les sources spécialisées. Distinguer l’état implémenté et le contrat normatif attendu selon `PASSATION.md` ; signaler leurs écarts sans alignement automatique. Après validation humaine du cadrage et autorisation d’exécution, le cycle se poursuit avec IMPLEMENT, REVIEW puis CLOSE-WORK sans nouvelle autorisation procédurale.
 
 ## Sujet backlog
 
@@ -238,7 +238,7 @@ Après le cadrage et la création éventuelle de la branche, ne jamais :
 - committer la correction ;
 - fusionner, rebaser, pousser ou déployer.
 
-`START-BACKLOG` prépare les corrections et permet uniquement l’investigation read-only explicitement autorisée dans son cadre. Toute correction relève ensuite de `IMPLEMENT-FEATURE`, après validation du cadrage et autorisation humaine distincte ; le diagnostic ne fournit jamais cette autorisation à lui seul.
+`START-BACKLOG` prépare les corrections et permet uniquement l’investigation read-only explicitement autorisée dans son cadre. Toute correction relève ensuite de `IMPLEMENT-FEATURE`, après validation du cadrage et autorisation humaine distincte ; le diagnostic ne fournit jamais cette autorisation à lui seul. Cette autorisation ouvre ensuite le cycle technique jusqu’à REVIEW puis CLOSE-WORK, sous réserve des arrêts humains prévus.
 
 ## 15. Rapport obligatoire
 
