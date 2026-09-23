@@ -1,26 +1,82 @@
 ---
 import AppLayout from "../layouts/AppLayout.astro";
+import { getCommon } from "../i18n/common";
+import type { Locale } from "../types/fiche";
+
+const locales = {
+  fr: getCommon("fr"),
+  en: getCommon("en"),
+  it: getCommon("it"),
+} satisfies Record<Locale, ReturnType<typeof getCommon>>;
+
+const french = locales.fr;
 ---
 
 <AppLayout
-  title="Page introuvable — La Formation pour tous"
+  title={`${french.errors.notFound} — ${french.site.name}`}
   lang="fr"
-  description="La page demandée est introuvable."
+  description={french.errors.notFoundDescription}
+  robots="noindex, follow"
 >
   <main id="main-content" class="not-found">
     <div class="lft-container lft-container--narrow">
-      <h1>Page introuvable</h1>
+      <h1 id="not-found-title">{french.errors.notFound}</h1>
 
-      <p>
-        La page que vous cherchez n’existe pas ou n’est plus disponible.
-      </p>
+      <p id="not-found-description">{french.errors.notFoundDescription}</p>
 
-      <a href="/fr">
-        Retour à l’accueil
-      </a>
+      <a id="not-found-home" href="/fr">{french.errors.backToHome}</a>
     </div>
   </main>
 </AppLayout>
+
+<script define:vars={{ locales }}>
+  const supportedLocales = new Set(["fr", "en", "it"]);
+  const firstSegment = window.location.pathname.split("/")[1];
+  const locale = supportedLocales.has(firstSegment) ? firstSegment : "fr";
+  const texts = locales[locale];
+  const resourcesPaths = {
+    fr: "/fr/ressources",
+    en: "/en/resources",
+    it: "/it/risorse",
+  };
+
+  document.documentElement.lang = locale;
+  document.title = `${texts.errors.notFound} — ${texts.site.name}`;
+  document.querySelector('meta[name="description"]')?.setAttribute(
+    "content",
+    texts.errors.notFoundDescription,
+  );
+  document.getElementById("not-found-title").textContent = texts.errors.notFound;
+  document.getElementById("not-found-description").textContent =
+    texts.errors.notFoundDescription;
+  const homeLink = document.getElementById("not-found-home");
+  homeLink.textContent = texts.errors.backToHome;
+  homeLink.setAttribute("href", `/${locale}`);
+
+  const navbarBack = document.querySelector(".app-navbar__back");
+  navbarBack?.querySelector("span")?.replaceChildren(texts.appHeader.back);
+  navbarBack?.setAttribute("aria-label", texts.appHeader.back);
+
+  const navbarHome = document.querySelector(".app-navbar__home");
+  navbarHome?.setAttribute("href", resourcesPaths[locale]);
+  navbarHome?.setAttribute("aria-label", texts.appHeader.home);
+  navbarHome?.setAttribute("title", texts.appHeader.home);
+
+  const decreaseButton = document.querySelector("[data-font-decrease]");
+  decreaseButton?.setAttribute("aria-label", texts.appHeader.decreaseText);
+
+  const increaseButton = document.querySelector("[data-font-increase]");
+  increaseButton?.setAttribute("aria-label", texts.appHeader.increaseText);
+
+  const languageSelect = document.querySelector("[data-language-select]");
+  languageSelect?.setAttribute("aria-label", texts.appHeader.changeLanguage);
+  languageSelect?.closest(".app-navbar__language")
+    ?.querySelector(".sr-only")
+    ?.replaceChildren(texts.appHeader.changeLanguage);
+  languageSelect?.querySelectorAll("option").forEach((option) => {
+    option.selected = option.value === `/${locale}`;
+  });
+</script>
 
 <style>
   .not-found {
