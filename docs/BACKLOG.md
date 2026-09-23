@@ -28,8 +28,6 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 * **Définition de terminé :** couverture documentée, contenus relus, scripts et audios validés, MP3 générés ponctuellement puis stockés comme assets statiques, association fiche/langue/script/audio traçable, aucune référence locale cassée et contrôle adapté des assets.
 * **Dépendances / décisions :** production et validation éditoriales humaines ; aucune nouvelle langue ni génération en temps réel ; politique de repli linguistique à cadrer dans ce chantier.
 
-## SEO et routing
-
 ## UI et ressources front
 
 ### Nettoyer le code, les clés i18n et les assets potentiellement morts

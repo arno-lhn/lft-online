@@ -3,8 +3,9 @@
 ## Objet
 
 Évaluer une feature ou un chantier de fond implémenté à partir d'un cadrage validé.
-La revue ne constitue ni une autorisation générale de correction ni une validation
-humaine finale. Lire les sources routées par `AGENTS.md`, le cadrage validé et le
+REVIEW est une phase indépendante de contrôle dans le cycle autorisé ; elle ne
+constitue pas une confirmation procédurale à redemander. Lire les sources routées
+par `AGENTS.md`, le cadrage validé et le
 rapport d'implémentation. Ne pas recommencer le cadrage sans contradiction démontrée.
 
 ## 1. Délimiter la revue
@@ -55,9 +56,12 @@ raisonnement vérifiable, conséquence et priorité. Distinguer problème introd
 problème préexistant et incertitude nécessitant une observation supplémentaire.
 Éviter les corrections de préférence personnelle sans impact démontré.
 
-Une correction hors périmètre doit être soumise à arbitrage humain. La revue ne
-permet pas de corriger automatiquement tous les constats ; une mission distincte
-ou une autorisation explicite est nécessaire avant modification.
+Une correction hors périmètre doit être soumise à arbitrage humain. Pour un défaut
+clairement imputable au chantier, borné et sans décision structurante, REVIEW renvoie
+automatiquement vers IMPLEMENT ; les preuves périmées sont relancées et REVIEW est
+rejouée. Une validation humaine requise reste un point d’arrêt réel, pas une
+confirmation procédurale. Après REVIEW réussie et validation humaine applicable,
+enchaîner vers `CLOSE-WORK.md`.
 
 ## 5. Restitution
 
@@ -67,5 +71,6 @@ les validations humaines encore nécessaires. Si aucun défaut n'est identifié,
 l'indiquer sans revendiquer l'absence de tout risque.
 
 Conclure sur la possibilité de passer à la validation humaine ou sur les décisions
-et corrections nécessaires. S'arrêter avant merge, push ou déploiement, sauf
-autorisation humaine distincte ; ne pas committer sans autorisation explicite.
+et corrections nécessaires. S’arrêter avant `CLOSE-WORK` si une validation humaine
+requise n’est pas réalisée. Après clôture documentaire, s’arrêter avant merge, push
+ou déploiement ; ne pas committer sans autorisation explicite.
