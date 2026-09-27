@@ -25,5 +25,8 @@
       "compte Google = compte qui permet d’utiliser Gmail et d’autres services Google"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://accounts.google.com/signup" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-016-gmail.mp3"
+  }
 }

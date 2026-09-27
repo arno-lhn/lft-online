@@ -41,5 +41,8 @@
       "mot de passe = suite de caractères pour sécuriser l’accès au compte."
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://www.caf.fr/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-005.mp3"
+  }
 }

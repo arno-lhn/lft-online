@@ -25,5 +25,8 @@
       "boîte de réception = page où s’affichent les nouveaux messages"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://mail.yahoo.com/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-017-yahoo.mp3"
+  }
 }

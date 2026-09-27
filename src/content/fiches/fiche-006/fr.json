@@ -32,5 +32,8 @@
       "mot de passe = code secret pour protéger l’accès au compte."
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://www.caf.fr/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-006.mp3"
+  }
 }

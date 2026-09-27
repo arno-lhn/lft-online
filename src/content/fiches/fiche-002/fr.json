@@ -32,6 +32,7 @@
       "spam = dossier où certains mails peuvent être rangés automatiquement."
     ]
   },
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://assure.ameli.fr/" },
   "audio": {
     "resume": "/audio/fiches/fr/fiche-002.mp3"
   }

@@ -25,5 +25,8 @@
       "mot de passe = code secret pour accéder à sa boîte mail"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://outlook.live.com/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-017-outlook.mp3"
+  }
 }

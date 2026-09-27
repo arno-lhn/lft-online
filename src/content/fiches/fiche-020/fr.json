@@ -39,5 +39,7 @@
       "installer = télécharger puis ajouter l’application sur le téléphone"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-020.mp3"
+  }
 }

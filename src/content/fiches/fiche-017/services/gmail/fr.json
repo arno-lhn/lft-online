@@ -25,5 +25,8 @@
       "boîte de réception = endroit où arrivent les nouveaux messages"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://mail.google.com/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-017-gmail.mp3"
+  }
 }

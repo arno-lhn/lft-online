@@ -4,6 +4,7 @@ import type { FicheSynthetique, Locale } from "../../types/fiche";
 
 interface Props {
   ficheSynthetique: FicheSynthetique;
+  officialLink?: { label: string; url: string };
   audioResume?: string;
   audioFallbackFr?: string;
   locale: Locale;
@@ -16,6 +17,7 @@ interface Props {
 
 const {
   ficheSynthetique,
+  officialLink,
   audioResume,
   audioFallbackFr,
   locale,
@@ -120,6 +122,16 @@ const ficheTexts = common.fiche;
     <section>
       <h3>{summaryTexts.keyPoints}</h3>
 
+      {officialLink && (
+        <p class="fiche__official-link">
+          <span aria-hidden="true">→ </span>
+          <span>{officialLink.label}: </span>
+          <a href={officialLink.url} target="_blank" rel="noopener noreferrer">
+            {officialLink.url} <span aria-hidden="true">↗</span>
+          </a>
+        </p>
+      )}
+
       <ul data-summary-list="essentiel">
         {ficheSynthetique.essentiel.map((item) => (
           <li>{item}</li>
@@ -194,12 +206,13 @@ const ficheTexts = common.fiche;
     const pdfMemoTitle = summary.dataset.pdfMemoTitle ?? "";
     const pdfServiceTemplate = summary.dataset.pdfServiceTemplate ?? "{{service}}";
     const pdfVideoByTemplate = summary.dataset.pdfVideoByTemplate ?? "{{author}}";
-    const summaryLabels = {
+      const summaryLabels = {
       essentiel: summary.dataset.summaryKeyPoints ?? "",
       aPrevoir: summary.dataset.summaryPrepare ?? "",
       pointsVigilance: summary.dataset.summaryWatchOut ?? "",
       comprendre: summary.dataset.summaryUnderstand ?? "",
-    };
+      };
+      const keyPointsList = summary.querySelector('[data-summary-list="essentiel"]');
 
     const speechLanguage = {
       fr: "fr-FR",
@@ -567,6 +580,7 @@ const ficheTexts = common.fiche;
 
       const {
         ficheSynthetique: nextSummary,
+        officialLink: nextOfficialLink,
         audioResume,
         audioFallbackFr,
         locale: nextLocale,
@@ -597,6 +611,25 @@ const ficheTexts = common.fiche;
             return listItem;
           }),
         );
+      }
+
+      summary.querySelector(".fiche__official-link")?.remove();
+      if (
+        keyPointsList instanceof HTMLUListElement &&
+        nextOfficialLink &&
+        typeof nextOfficialLink.label === "string" &&
+        typeof nextOfficialLink.url === "string"
+      ) {
+        const linkParagraph = document.createElement("p");
+        linkParagraph.className = "fiche__official-link";
+        linkParagraph.append(`${"→ "}${nextOfficialLink.label}: `);
+        const link = document.createElement("a");
+        link.href = nextOfficialLink.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = `${nextOfficialLink.url} ↗`;
+        linkParagraph.append(link);
+        keyPointsList.before(linkParagraph);
       }
 
       ficheSynthetique = nextSummary;
@@ -710,6 +743,24 @@ const ficheTexts = common.fiche;
 
   .fiche__summary-content li {
     line-height: var(--lft-line-height-body);
+  }
+
+  .fiche__official-link {
+    margin: 0 0 var(--lft-space-3);
+    overflow-wrap: anywhere;
+    line-height: var(--lft-line-height-body);
+  }
+
+  .fiche__official-link a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 0.1em;
+    text-underline-offset: 0.15em;
+  }
+
+  .fiche__official-link a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
   }
 
   .sr-only {

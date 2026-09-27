@@ -37,5 +37,8 @@
       "mot de passe = code secret pour accéder au compte"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://www.impots.gouv.fr/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-007.mp3"
+  }
 }

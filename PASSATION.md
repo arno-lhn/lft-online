@@ -59,6 +59,8 @@ Le champ canonique de présentation d’une fiche ou d’un service est `descrip
 
 Toute source vidéo doit renseigner `dureeSecondes` avec sa durée réelle, exprimée en secondes sous la forme d’un nombre strictement positif. Une durée inconnue doit rester signalée comme donnée manquante plutôt que recevoir une valeur estimée.
 
+Lorsqu’une fiche demande d’accéder à un site, un service ou une plateforme en ligne et qu’un point d’entrée officiel, stable et pertinent existe, le contenu pédagogique localisé doit fournir ce lien officiel sous une forme directement exploitable et cliquable. Cette règle s’applique aux langues présentes et futures. Elle ne requiert pas de lien pour une simple mention de marque et ne doit jamais conduire à inventer une URL, utiliser un résultat de recherche, un site tiers ou un raccourcisseur. Lorsque le point d’entrée dépend d’un territoire ou d’un organisme local et qu’aucune URL générique fiable n’existe, le cas doit être signalé plutôt que rempli artificiellement.
+
 ## 6. Internationalisation et médias
 
 Les langues prises en charge sont le français, l’anglais et l’italien. Les textes communs se trouvent dans les catalogues i18n et les contenus pédagogiques dans les données localisées des fiches.

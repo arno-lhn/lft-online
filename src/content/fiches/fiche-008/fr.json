@@ -32,5 +32,8 @@
       "comptes à l’étranger = comptes bancaires hors de France"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://www.impots.gouv.fr/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-008.mp3"
+  }
 }

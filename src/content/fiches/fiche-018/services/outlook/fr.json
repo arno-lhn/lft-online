@@ -25,5 +25,7 @@
       "icône agrafe = bouton pour joindre un fichier."
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-018-outlook.mp3"
+  }
 }

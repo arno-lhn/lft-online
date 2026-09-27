@@ -25,5 +25,7 @@
       "application bancaire = application mobile pour consulter et gérer ses comptes"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-031-credit-agricole.mp3"
+  }
 }

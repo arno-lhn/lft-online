@@ -33,6 +33,7 @@
       "Identifiant = ce qui permet de se connecter"
     ]
   },
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://assure.ameli.fr/" },
   "audio": {
     "resume": "/audio/fiches/fr/fiche-001.mp3"
   }

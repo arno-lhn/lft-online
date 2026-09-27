@@ -31,7 +31,5 @@
       "33700 = numero ufficiale per segnalare gli SMS sospetti"
     ]
   },
-  "audio": {
-    "resume": "/audio/fiches/it/test_it.mp3"
-  }
+  "audio": {}
 }

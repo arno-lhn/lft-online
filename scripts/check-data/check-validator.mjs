@@ -33,6 +33,10 @@ try {
   }
   mutate(simple, "meta.json", (v) => ({ ...v, actif: "true" }), '"actif" doit être un booléen');
   mutate(simple, "fr.json", (v) => { delete v.slug; return v; }, '"slug"');
+  mutate(simple, "fr.json", (v) => ({ ...v, officialLink: { label: "", url: "https://example.com" } }), '"label"');
+  mutate(simple, "fr.json", (v) => ({ ...v, officialLink: { label: "Site", url: "http://example.com" } }), 'URL HTTPS');
+  mutate(simple, "fr.json", (v) => ({ ...v, officialLink: { label: "Site", url: "not-a-url" } }), 'URL HTTPS');
+  mutate(simple, "fr.json", (v) => ({ ...v, audio: { resume: "/audio/fiches/fr/missing.mp3" } }), "fichier audio absent");
   mutate(simple, "meta.json", (v) => ({ ...v, actions: [42] }), 'chaque élément de "actions"');
   mutate(multi, "meta.json", (v) => ({ ...v, serviceDefaut: "non-declare" }), "n’est pas présent");
   mutate(multi, "meta.json", (v) => ({ ...v, services: [...v.services, v.services[0]] }), "doublons");

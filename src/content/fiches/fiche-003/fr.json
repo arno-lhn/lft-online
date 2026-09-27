@@ -32,5 +32,7 @@
       "compte Ameli = espace en ligne pour gérer ses démarches avec l’assurance maladie."
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-003.mp3"
+  }
 }

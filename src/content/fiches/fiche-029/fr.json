@@ -32,5 +32,7 @@
       "référence de commande = code pour retrouver votre billet."
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-029.mp3"
+  }
 }

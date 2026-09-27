@@ -26,6 +26,7 @@
       "test robot = vérification de sécurité pour s'assurer que vous êtes un humain"
     ]
   },
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://signup.live.com/" },
   "audio": {
     "resume": "/audio/fiches/fr/fiche-016-outlook.mp3"
   }

@@ -32,5 +32,7 @@
       "lien suspect = adresse web qui n’a pas l’air normale."
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-012.mp3"
+  }
 }

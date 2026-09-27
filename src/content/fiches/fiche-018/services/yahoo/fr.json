@@ -25,5 +25,7 @@
       "destinataire = personne qui reçoit l’email."
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-018-yahoo.mp3"
+  }
 }

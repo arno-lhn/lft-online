@@ -154,6 +154,7 @@ const alternatePaths = props.seoPaths;
 
         <FicheSummary
         ficheSynthetique={displayedContent.ficheSynthetique}
+        officialLink={displayedContent.officialLink}
         audioResume={displayedContent.audio.resume}
         audioFallbackFr={displayedAudioFallbackFr}
         locale={locale}
@@ -224,6 +225,7 @@ const alternatePaths = props.seoPaths;
           new CustomEvent("fiche-summary:update", {
             detail: {
               ficheSynthetique: service.content.ficheSynthetique,
+              officialLink: service.content.officialLink,
               audioResume: service.content.audio.resume,
               audioFallbackFr: service.audioFallbackFr,
               locale,

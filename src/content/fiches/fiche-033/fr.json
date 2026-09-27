@@ -32,5 +32,7 @@
       "compte utilisateur = espace personnel avec vos réservations"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-033.mp3"
+  }
 }

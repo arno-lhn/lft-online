@@ -8,6 +8,20 @@ import {
   elevenLabsProfiles,
 } from "./config.mjs";
 
+export function loadLocalEnvironment(baseDirectory = process.cwd()) {
+  const envPath = path.join(baseDirectory, ".env.local");
+
+  if (typeof process.loadEnvFile === "function") {
+    try {
+      process.loadEnvFile(envPath);
+    } catch (error) {
+      if (error?.code !== "ENOENT") {
+        throw error;
+      }
+    }
+  }
+}
+
 function fail(message) {
   console.error(`Erreur : ${message}`);
   process.exitCode = 1;
@@ -174,6 +188,35 @@ async function requestSpeech({ apiKey, text, profile }) {
   return audio;
 }
 
+export async function generateFicheAudio({ ficheId, locale, serviceId, baseDirectory = process.cwd() }) {
+  const {
+    scriptPath,
+    contentPath,
+    outputDirectory,
+    outputPath,
+    publicAudioPath,
+  } = await resolveGenerationContext({ ficheId, locale, serviceId, baseDirectory });
+  const text = await readAudioScript(scriptPath);
+  const content = await readFicheContent(contentPath);
+  const apiKey = process.env.ELEVENLABS_API_KEY;
+
+  if (typeof apiKey !== "string" || apiKey.trim() === "") {
+    throw new Error("variable d’environnement ELEVENLABS_API_KEY absente ou vide");
+  }
+
+  const profile = elevenLabsProfiles[locale];
+  if (!profile) {
+    throw new Error(`aucune voix ElevenLabs configurée pour la langue ${locale}`);
+  }
+
+  const audio = await requestSpeech({ apiKey, text, profile });
+  await fs.mkdir(outputDirectory, { recursive: true });
+  await fs.writeFile(outputPath, audio);
+  content.audio.resume = publicAudioPath;
+  await fs.writeFile(contentPath, `${JSON.stringify(content, null, 2)}\n`, "utf8");
+  return { outputPath, contentPath, publicAudioPath };
+}
+
 async function main() {
   const [ficheId, locale, serviceId] = process.argv.slice(2);
 
@@ -194,39 +237,11 @@ async function main() {
   }
 
   try {
-    const {
-      scriptPath,
-      contentPath,
-      outputDirectory,
-      outputPath,
-      publicAudioPath,
-    } = await resolveGenerationContext({ ficheId, locale, serviceId });
-    const text = await readAudioScript(scriptPath);
-    const content = await readFicheContent(contentPath);
-    const apiKey = process.env.ELEVENLABS_API_KEY;
-
-    if (typeof apiKey !== "string" || apiKey.trim() === "") {
-      throw new Error("variable d’environnement ELEVENLABS_API_KEY absente ou vide");
-    }
-
-    const profile = elevenLabsProfiles[locale];
-
-    if (!profile) {
-      throw new Error(`aucune voix ElevenLabs configurée pour la langue ${locale}`);
-    }
-
     const targetLabel = serviceId ? `${ficheId} / ${serviceId}` : ficheId;
     console.log(`Génération ElevenLabs : ${targetLabel} (${locale})`);
-    const audio = await requestSpeech({ apiKey, text, profile });
-
-    await fs.mkdir(outputDirectory, { recursive: true });
-    await fs.writeFile(outputPath, audio);
-
-    content.audio.resume = publicAudioPath;
-    await fs.writeFile(contentPath, `${JSON.stringify(content, null, 2)}\n`, "utf8");
-
-    console.log(`MP3 enregistré : ${outputPath}`);
-    console.log(`Référence mise à jour : ${contentPath}`);
+    const result = await generateFicheAudio({ ficheId, locale, serviceId });
+    console.log(`MP3 enregistré : ${result.outputPath}`);
+    console.log(`Référence mise à jour : ${result.contentPath}`);
   } catch (error) {
     fail(error instanceof Error ? error.message : "échec inattendu");
   }
@@ -237,5 +252,6 @@ const entryUrl = process.argv[1]
   : null;
 
 if (import.meta.url === entryUrl) {
+  loadLocalEnvironment();
   await main();
 }

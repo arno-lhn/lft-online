@@ -23,10 +23,10 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 ### Finaliser l’i18n et industrialiser les médias audio FR/EN/IT
 
 * **Type :** chantier éditorial et outillage — dépendance humaine.
-* **État :** contenus FR/EN/IT à relire et valider, couverture audio encore faible ; certaines références MP3 sont absentes et le contrôle courant ne vérifie pas l’existence physique des médias référencés.
-* **Pourquoi :** mesurer la couverture réelle, compléter et faire valider les contenus, préparer pour les fiches des scripts audio pédagogiques d’environ 90 secondes maximum, puis produire les audios FR/EN/IT avec les moyens ElevenLabs disponibles. Le chantier doit aussi fiabiliser les références locales et définir un contrôle d’existence des assets audio.
-* **Définition de terminé :** couverture documentée, contenus relus, scripts et audios validés, MP3 générés ponctuellement puis stockés comme assets statiques, association fiche/langue/script/audio traçable, aucune référence locale cassée et contrôle adapté des assets.
-* **Dépendances / décisions :** production et validation éditoriales humaines ; aucune nouvelle langue ni génération en temps réel ; politique de repli linguistique à cadrer dans ce chantier.
+* **État :** lot FR terminé techniquement : scripts FR conservés, couverture audio FR complète et contrôle d’existence physique des assets actif. Les lots EN et IT restent à produire dans des cycles distincts.
+* **Pourquoi :** finaliser séparément la couverture audio des trois langues à partir des fiches localisées correspondantes, avec des MP3 statiques, des références traçables et un contrôle d’existence des assets audio.
+* **Définition de terminé :** pour chaque lot linguistique, couverture documentée, contenus relus, scripts et audios validés, MP3 générés ponctuellement puis stockés comme assets statiques, association fiche/langue/script/audio traçable, aucune référence locale cassée et contrôle adapté des assets.
+* **Dépendances / décisions :** lots EN et IT à lancer par décisions humaines distinctes ; production et validation éditoriales humaines ; aucune génération en temps réel ; politique de repli linguistique définie pour les lots concernés.
 
 ## UI et ressources front
 

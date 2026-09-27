@@ -32,5 +32,7 @@
       "code PUK = code qui permet de débloquer une carte SIM verrouillée"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-035.mp3"
+  }
 }

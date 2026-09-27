@@ -25,5 +25,7 @@
       "application bancaire = programme sur le smartphone pour gérer ses comptes"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-031-credit-mutuel.mp3"
+  }
 }

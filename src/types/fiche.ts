@@ -49,6 +49,11 @@ export interface FicheAudio {
   resume?: string;
 }
 
+export interface FicheOfficialLink {
+  label: string;
+  url: string;
+}
+
 export interface FicheLocale {
   slug: string;
   titre: string;
@@ -58,6 +63,8 @@ export interface FicheLocale {
   searchIntentions?: string[];
 
   ficheSynthetique: FicheSynthetique;
+
+  officialLink?: FicheOfficialLink;
 
   audio: FicheAudio;
 }
@@ -74,5 +81,6 @@ export interface FicheServiceLocale {
   nom: string;
   description: string;
   ficheSynthetique: FicheSynthetique;
+  officialLink?: FicheOfficialLink;
   audio: FicheAudio;
 }

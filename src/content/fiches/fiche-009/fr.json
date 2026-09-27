@@ -32,5 +32,8 @@
       "FranceConnect+ = version plus sécurisée pour des démarches sensibles"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://www.franceconnect.gouv.fr/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-009.mp3"
+  }
 }

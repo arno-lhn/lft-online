@@ -38,5 +38,7 @@
       "identifiants = nom d’utilisateur et mot de passe d’un compte"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-014.mp3"
+  }
 }

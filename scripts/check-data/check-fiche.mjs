@@ -130,6 +130,44 @@ export function validateFiche(ficheId, corpusDirectory = path.resolve("src/conte
       addError(
         `${filename} : "audio.resume" doit être une chaîne non vide s’il est renseigné`,
       );
+    } else if (
+      typeof content.audio.resume === "string" &&
+      content.audio.resume.startsWith("/")
+    ) {
+      const publicDirectory = path.resolve("public");
+      const assetPath = path.resolve(
+        publicDirectory,
+        `.${content.audio.resume}`,
+      );
+
+      if (
+        !assetPath.startsWith(`${publicDirectory}${path.sep}`) ||
+        !fs.existsSync(assetPath)
+      ) {
+        addError(
+          `${filename} : fichier audio absent pour "audio.resume" (${content.audio.resume})`,
+        );
+      }
+    }
+  }
+
+  function validateOfficialLink(content, filename) {
+    if (content.officialLink === undefined) return;
+    if (!isObject(content.officialLink)) {
+      addError(`${filename} : "officialLink" doit être un objet`);
+      return;
+    }
+    requireString(content.officialLink, "label", `${filename} / officialLink`);
+    requireString(content.officialLink, "url", `${filename} / officialLink`);
+    if (typeof content.officialLink.url === "string" && content.officialLink.url.trim() !== "") {
+      try {
+        const url = new URL(content.officialLink.url);
+        if (url.protocol !== "https:" || url.username || url.password) {
+          addError(`${filename} : "officialLink.url" doit être une URL HTTPS valide`);
+        }
+      } catch {
+        addError(`${filename} : "officialLink.url" doit être une URL HTTPS valide`);
+      }
     }
   }
 
@@ -159,6 +197,7 @@ export function validateFiche(ficheId, corpusDirectory = path.resolve("src/conte
       requireArray(content, "tags", filename);
       validateOptionalStringArray(content, "searchIntentions", filename);
       validateSummary(content, filename);
+      validateOfficialLink(content, filename);
       validateAudio(content, filename);
     }
   }
@@ -242,6 +281,7 @@ export function validateFiche(ficheId, corpusDirectory = path.resolve("src/conte
         requireString(content, "nom", contentLabel);
         requireString(content, "description", contentLabel);
         validateSummary(content, contentLabel);
+        validateOfficialLink(content, contentLabel);
         validateAudio(content, contentLabel);
       }
     }

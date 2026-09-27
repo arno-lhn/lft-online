@@ -32,5 +32,7 @@
       "téléverser = envoyer un document depuis son ordinateur vers le site"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-010.mp3"
+  }
 }

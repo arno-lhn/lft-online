@@ -32,5 +32,7 @@
       "mot de passe Wi-Fi = code secret qui permet d’utiliser le réseau"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-021.mp3"
+  }
 }

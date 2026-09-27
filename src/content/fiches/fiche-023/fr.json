@@ -32,5 +32,7 @@
       "gestes = mouvements du doigt pour se déplacer et valider"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-023.mp3"
+  }
 }

@@ -25,5 +25,7 @@
       "destinataire = personne qui reçoit le mail."
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-018-gmail.mp3"
+  }
 }

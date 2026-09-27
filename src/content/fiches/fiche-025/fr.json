@@ -32,5 +32,7 @@
       "accès rapide = raccourci vers un dossier souvent utilisé"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-025.mp3"
+  }
 }

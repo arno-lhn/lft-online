@@ -32,5 +32,7 @@
       "PDF = format de fichier qui garde la mise en page du document"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-022.mp3"
+  }
 }

@@ -32,5 +32,8 @@
       "code de confirmation = code reçu pour vérifier votre identité."
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://www.monespacesante.fr/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-004.mp3"
+  }
 }

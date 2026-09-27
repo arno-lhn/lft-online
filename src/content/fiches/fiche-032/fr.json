@@ -39,5 +39,8 @@
       "confirmation = message qui prouve que le rendez-vous est bien réservé"
     ]
   },
-  "audio": {}
+  "officialLink": { "label": "Accéder au site officiel", "url": "https://www.doctolib.fr/" },
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-032.mp3"
+  }
 }

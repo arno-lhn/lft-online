@@ -32,5 +32,7 @@
       "position actuelle = lieu où vous êtes selon la localisation de l’appareil"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-030.mp3"
+  }
 }

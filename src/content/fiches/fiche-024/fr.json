@@ -32,5 +32,7 @@
       "extension de fichier = fin du nom du fichier qui indique son type (ex : .pdf)"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-024.mp3"
+  }
 }

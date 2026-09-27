@@ -32,5 +32,7 @@
       "groupe WhatsApp = discussion avec plusieurs personnes en même temps"
     ]
   },
-  "audio": {}
+  "audio": {
+    "resume": "/audio/fiches/fr/fiche-034.mp3"
+  }
 }
