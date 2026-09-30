@@ -1,0 +1,63 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import BlogCard from './BlogCard.astro';
+import { getCommon } from '../../i18n/common';
+import { blogPaths, categoryIds, categoryPath, pagePath, type BlogArticle, type BlogLocale, type Category } from '../../lib/blog-model';
+import '../../styles/blog.css';
+interface Props {
+  lang: BlogLocale;
+  page: number;
+  count: number;
+  hero?: BlogArticle;
+  cards: BlogArticle[];
+  category?: Category;
+}
+const { lang, page, count, hero, cards, category } = Astro.props;
+const common = getCommon(lang);
+const t = common.blog;
+const base = category ? categoryPath(lang, category) : blogPaths[lang];
+const pageLabel = t.page.replace('{{number}}', String(page));
+const title = `${category ? `${t.categories[category]} — ` : ''}${t.title}${page > 1 ? ` — ${pageLabel}` : ''}`;
+const description = category ? `${t.categories[category]} — ${t.description}` : t.description;
+const resources = { fr: '/fr/ressources', en: '/en/resources', it: '/it/risorse' };
+const CorpusHeading = hero ? 'h2' : 'h1';
+---
+<SiteLayout lang={lang} title={title} description={description} canonicalPath={pagePath(base, page)}
+  localizedPaths={blogPaths} alternatePaths={!category && page === 1 ? blogPaths : {}} preserveLanguageContext={false}>
+  <main id="main-content" class="blog-index">
+    {hero && <BlogCard article={hero} hero />}
+    <section class="lft-container blog-corpus" aria-labelledby="blog-articles-title">
+    <div class="blog-toolbar">
+      <CorpusHeading id="blog-articles-title">{t.articles}</CorpusHeading>
+      <div class="blog-categories">
+        <label class="sr-only" for="blog-category">{t.categoryLabel}</label>
+        <select id="blog-category" onchange="window.location.href = this.value">
+          <option value={blogPaths[lang]} selected={!category}>{t.allCategories}</option>
+          {categoryIds.map(id => <option value={categoryPath(lang, id)} selected={category === id}>{t.categories[id]}</option>)}
+        </select>
+        <noscript>
+          <details><summary>{t.categoryLabel}</summary><ul>
+            <li><a href={blogPaths[lang]}>{t.allCategories}</a></li>
+            {categoryIds.map(id => <li><a href={categoryPath(lang, id)}>{t.categories[id]}</a></li>)}
+          </ul></details>
+        </noscript>
+      </div>
+    </div>
+    {!cards.length && <div class="lft-stack" data-blog-empty>
+      <p>{category ? t.emptyCategory : t.empty}</p>
+      <a class={hero ? undefined : "blog-primary"} href={resources[lang]}>{common.homepage.hero.cta}</a>
+    </div>}
+    {!!cards.length && <div class="blog-grid">{cards.map(article => <BlogCard article={article} headingLevel={hero ? 3 : 2} />)}</div>}
+    {count > 1 && <nav class="blog-pagination" aria-label={t.pagination}>
+      <ul>
+        {page > 1 && <li><a rel="prev" href={pagePath(base, page - 1)} aria-label={t.previous}>{t.previousCompact}</a></li>}
+        {Array.from({ length: count }, (_, index) => index + 1).map(number => <li>
+          {number === page ? <span aria-current="page" aria-label={t.page.replace('{{number}}', String(number))}>{number}</span>
+            : <a href={pagePath(base, number)} aria-label={t.page.replace('{{number}}', String(number))}>{number}</a>}
+        </li>)}
+        {page < count && <li><a rel="next" href={pagePath(base, page + 1)} aria-label={t.next}>{t.nextCompact}</a></li>}
+      </ul>
+    </nav>}
+    </section>
+  </main>
+</SiteLayout>

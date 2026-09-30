@@ -2,6 +2,7 @@
 import BaseLayout from "./BaseLayout.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
+import SiteSupport from "../components/SiteSupport.astro";
 
 import type { Locale } from "../types/fiche";
 
@@ -13,6 +14,8 @@ interface Props {
   description: string;
   canonicalPath?: string;
   alternatePaths?: AlternatePaths;
+  localizedPaths?: AlternatePaths;
+  preserveLanguageContext?: boolean;
   robots?: string;
 }
 
@@ -22,6 +25,8 @@ const {
   description,
   canonicalPath,
   alternatePaths = {},
+  localizedPaths = alternatePaths,
+  preserveLanguageContext = true,
   robots = "index, follow",
 } = Astro.props;
 ---
@@ -36,10 +41,12 @@ const {
 >
   <SiteHeader
     lang={lang}
-    localizedPaths={alternatePaths}
+    localizedPaths={localizedPaths}
+    preserveLanguageContext={preserveLanguageContext}
   />
 
   <slot />
+  <SiteSupport lang={lang} />
   <SiteFooter lang={lang} />
 
 </BaseLayout>

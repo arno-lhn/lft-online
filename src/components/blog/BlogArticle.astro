@@ -1,0 +1,85 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import SiteBreadcrumb from '../SiteBreadcrumb.astro';
+import { getCommon } from '../../i18n/common';
+import { articlePath, blogPaths, readingMinutes } from '../../lib/blog-model';
+import '../../styles/blog.css';
+interface Props { article: CollectionEntry<'blog'>; other?: CollectionEntry<'blog'>; older: boolean }
+const { article, other } = Astro.props;
+const { data } = article;
+const lang = data.lang;
+const common = getCommon(lang);
+const t = common.blog;
+const canonicalPath = articlePath(article);
+const canonical = new URL(canonicalPath, Astro.site).href;
+const rendered = article.rendered;
+if (!rendered) throw new Error(`Markdown non rendu : ${article.id}`);
+const html = rendered.html;
+// Split only a complete leading paragraph; never split a nested list/blockquote.
+const introduction = /^\s*<p>[\s\S]*?<\/p>/.exec(html)?.[0] ?? '';
+const body = html.slice(introduction.length);
+// Keep Astro's native renderer for local Markdown images and asset resolution.
+const { Content: Introduction } = await render({ ...article, rendered: { ...rendered, html: introduction } });
+const { Content: Body } = await render({ ...article, rendered: { ...rendered, html: body } });
+const formattedDate = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(data.date));
+---
+<SiteLayout lang={lang} title={`${data.title} — ${common.site.name}`} description={data.description}
+  canonicalPath={canonicalPath} localizedPaths={blogPaths} preserveLanguageContext={false}>
+  <main id="main-content" class="lft-container blog-main blog-reading">
+    <article class="blog-article">
+      <header class="lft-stack">
+        <SiteBreadcrumb locale={lang} currentLabel={data.title} canonicalPath={canonicalPath}
+          ancestors={[{ name: common.navigation.blog, path: blogPaths[lang] }]} />
+        <h1 class="lft-heading-editorial">{data.title}</h1>
+        <p class="blog-meta"><time datetime={data.date}>{formattedDate}</time> · {t.minutes.replace('{{count}}', String(readingMinutes(article.body ?? '')))}</p>
+        <p>{data.description}</p>
+      </header>
+      {introduction && <div class="blog-prose" data-blog-introduction><Introduction /></div>}
+      <aside class="blog-key-points lft-stack" aria-labelledby="blog-key-points-title">
+        <h2 id="blog-key-points-title">{t.keyPoints}</h2>
+        <ul>{data.keyPoints.map(point => <li>{point}</li>)}</ul>
+      </aside>
+      <div class="blog-prose" data-blog-body><Body /></div>
+      <section class="blog-rebound lft-stack" aria-labelledby="blog-rebound-title">
+        <h2 id="blog-rebound-title">{t.rebound}</h2>
+        <div class="blog-article-actions">
+          <a class="blog-article-action" data-blog-other href={other ? articlePath(other) : blogPaths[lang]}>{t.another}</a>
+          <div class="blog-share">
+            <button class="blog-article-action" type="button" data-blog-copy data-url={canonical}
+              data-success={t.copied} data-error={t.copyError} data-label={t.share} aria-label={t.share}>
+              <span class="blog-share-label" aria-hidden="true">{t.share}</span>
+              <span class="blog-share-confirmation" aria-hidden="true">{t.copied.replace(/\.$/, '')}</span>
+            </button>
+            <p id="blog-copy-status" role="status" aria-atomic="true" data-blog-copy-status></p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+</SiteLayout>
+<script>
+  const copy = document.querySelector<HTMLButtonElement>('[data-blog-copy]');
+  const status = document.querySelector<HTMLElement>('[data-blog-copy-status]');
+  if (copy && status) {
+    let resetTimer: ReturnType<typeof setTimeout> | undefined;
+    const resetLabel = () => {
+      delete copy.dataset.copied;
+      copy.setAttribute('aria-label', copy.dataset.label ?? '');
+    };
+    copy.addEventListener('click', async () => {
+      clearTimeout(resetTimer);
+      resetLabel();
+      status.textContent = '';
+      try {
+        await navigator.clipboard.writeText(copy.dataset.url ?? '');
+        copy.dataset.copied = 'true';
+        copy.setAttribute('aria-label', (copy.dataset.success ?? '').replace(/\.$/, ''));
+        status.textContent = copy.dataset.success ?? '';
+        resetTimer = setTimeout(resetLabel, 3000);
+      } catch {
+        status.textContent = copy.dataset.error ?? '';
+      }
+    });
+  }
+</script>

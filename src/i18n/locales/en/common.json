@@ -1,4 +1,47 @@
 {
+  "siteSupport": {
+    "supportTitle": "Discover and support our approach",
+    "supportAction": "Support our work",
+    "sharedContent": "Content shared, never claimed as our own",
+    "governance": "Educational governance"
+  },
+  "blog": {
+    "articles": "Something to read",
+    "categoryLabel": "Choose a category",
+    "allCategories": "Browse article categories",
+    "readFull": "Read the full article",
+    "previousCompact": "Previous",
+    "nextCompact": "Next",
+    "title": "The La Formation pour Tous blog",
+    "description": "Ideas, practical tips and initiatives to make digital life accessible to everyone.",
+    "latest": "Latest article",
+    "read": "Read the article",
+    "minutes": "{{count}} min read",
+    "categoriesTitle": "Browse by category",
+    "all": "All articles",
+    "empty": "There are no articles in English yet. You can already explore our free learning resources.",
+    "emptyCategory": "There are no articles in this category yet.",
+    "page": "Page {{number}}",
+    "pagination": "Blog pages",
+    "previous": "Previous page",
+    "next": "Next page",
+    "keyPoints": "Key takeaways",
+    "rebound": "Explore further",
+    "older": "Read the previous article",
+    "another": "Read another article",
+    "share": "Share this article",
+    "shareUrl": "Article address to share",
+    "copy": "Copy the article link",
+    "copied": "Link copied, ready to share.",
+    "copyError": "Copying failed. You can copy this page’s address from your browser’s address bar.",
+    "categories": {
+      "formation": "Learning", "securite": "Security", "cyberforma": "Cyberforma",
+      "ess": "Social and solidarity economy", "ia": "Artificial intelligence",
+      "inclusion-numerique": "Digital inclusion", "accessibilite-numerique": "Digital accessibility",
+      "demarches-administratives": "Administrative procedures", "gouvernance-pedagogique": "Educational governance",
+      "harcelement-prevention": "Harassment prevention", "tips-astuces": "Practical tips", "reflexion": "Reflections"
+    }
+  },
   "site": {
     "name": "La Formation pour tous",
     "baseline": "Free access to clear, reliable learning resources"
@@ -9,10 +52,8 @@
     "committee": "Committee",
     "pedagogicalCommittee": "Educational Committee",
     "blog": "Blog",
-    "blogNewWindow": "Blog (new window)",
     "contact": "Contact",
     "donation": "Donate",
-    "donationNewWindow": "Donate (new window)",
     "back": "Back",
     "home": "Home",
     "menu": "Menu",
@@ -227,7 +268,6 @@
   "footer": {
     "navigation": {
       "blog": "Blog",
-      "blogNewWindow": "Blog (new window)",
       "pressKit": "Press kit",
       "pressKitDownload": "Download the press kit (ZIP archive)"
     },

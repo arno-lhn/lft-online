@@ -6,9 +6,10 @@ interface Props {
   locale: Locale;
   currentLabel: string;
   canonicalPath: string;
+  ancestors?: { name: string; path: string }[];
 }
 
-const { locale, currentLabel, canonicalPath } = Astro.props;
+const { locale, currentLabel, canonicalPath, ancestors = [] } = Astro.props;
 const common = getCommon(locale);
 const homePath = `/${locale}`;
 
@@ -16,9 +17,10 @@ if (!Astro.site) {
   throw new Error("Le domaine public doit être défini dans astro.config.mjs.");
 }
 
-// These same two items supply both the visible trail and its structured data.
+// The same items supply both the visible trail and its structured data.
 const items = [
   { name: common.navigation.home, path: homePath },
+  ...ancestors,
   { name: currentLabel, path: canonicalPath },
 ];
 const structuredData = {
@@ -35,11 +37,14 @@ const structuredData = {
 
 <nav class="site-breadcrumb" aria-label={common.navigation.breadcrumb}>
   <ol>
-    <li><a href={items[0].path}>{items[0].name}</a></li>
-    <li>
-      <span class="site-breadcrumb__separator" aria-hidden="true">›</span>
-      <span aria-current="page">{items[1].name}</span>
-    </li>
+    {items.map((item, index) => (
+      <li>
+        {index > 0 && <span class="site-breadcrumb__separator" aria-hidden="true">›</span>}
+        {index === items.length - 1
+          ? <span aria-current="page">{item.name}</span>
+          : <a href={item.path}>{item.name}</a>}
+      </li>
+    ))}
   </ol>
 </nav>
 <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData).replace(/</g, "\\u003c")} />

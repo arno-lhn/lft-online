@@ -5,6 +5,7 @@ import { defineConfig } from 'astro/config';
 // https://astro.build/config
 export default defineConfig({
   site: "https://formation-pour-tous.fr",
+  prerenderConflictBehavior: 'error',
   integrations: [
     sitemap({
       filter(page) {
@@ -17,7 +18,9 @@ export default defineConfig({
       serialize(item) {
         const url = new URL(item.url);
 
-        if (url.pathname !== "/") {
+        if (/^\/(fr|en|it)\/blog(?:\/|$)/.test(url.pathname)) {
+          url.pathname = url.pathname.replace(/\/+$/, "") + "/";
+        } else if (url.pathname !== "/") {
           url.pathname = url.pathname.replace(/\/+$/, "");
         }
 

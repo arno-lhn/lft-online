@@ -18,9 +18,8 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [redirect=301,L]
 #
 # Principes publics :
 # - Site Astro : URLs sans slash final, ex. /fr/fiche/creer-un-compte-ameli
-# - Blog Jekyll : URLs avec slash final, ex. /fr/blog/article/
-# - Le blog est servi physiquement depuis /blog/{lang}/blog/, mais ce chemin
-#   technique ne doit jamais etre expose aux visiteurs.
+# - Blog Astro natif : URLs avec slash final, ex. /fr/blog/article/
+# - Les anciens chemins physiques Jekyll restent rediriges vers les URLs publiques.
 ###############################################################################
 
 RewriteEngine On
@@ -43,7 +42,7 @@ RewriteRule ^ https://formation-pour-tous.fr/fr/lft-lab [R=301,L]
 
 
 ###############################################################################
-# 3. Normalisation du blog Jekyll
+# 3. Normalisation des URLs historiques du blog
 ###############################################################################
 
 # Ne jamais exposer la structure physique du blog.
@@ -54,8 +53,12 @@ RewriteCond %{THE_REQUEST} \s/+blog/(fr|en|it)/blog/ [NC]
 RewriteRule ^blog/(fr|en|it)/blog/(.+?)/?$ /$1/blog/$2/ [R=301,L]
 
 # Blog public : slash final obligatoire.
-RewriteRule ^(fr|en|it)/blog/index\.html$ /$1/blog/ [R=301,L]
+# THE_REQUEST distingue une URL demandee par le navigateur d'une resolution
+# interne vers index.html ; sans cela les pages Astro boucleraient en 301.
+RewriteCond %{THE_REQUEST} \s/+(fr|en|it)/blog/(?:[^?\s]*\/)?index\.html[?\s] [NC]
+RewriteRule ^(fr|en|it)/blog/(.*)index\.html$ /$1/blog/$2 [R=301,L]
 RewriteRule ^(fr|en|it)/blog$ /$1/blog/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+(fr|en|it)/blog/[^?\s]*[^/?\s][?\s] [NC]
 RewriteRule ^(fr|en|it)/blog/(.+[^/])$ /$1/blog/$2/ [R=301,L]
 
 
@@ -113,11 +116,10 @@ RewriteRule ^fiche/(.*)$ /fr/fiche/$1 [R=301,L]
 
 
 ###############################################################################
-# 7. Reecriture interne du blog
+# 7. Blog natif Astro
 ###############################################################################
 
-RewriteRule ^(fr|en|it)/blog/?$ /blog/$1/blog/ [L]
-RewriteRule ^(fr|en|it)/blog/(.+)/$ /blog/$1/blog/$2/ [L]
+# Les pages du blog sont resolues comme les autres pages statiques ci-dessous.
 
 
 ###############################################################################

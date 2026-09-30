@@ -37,7 +37,7 @@ LFT Online repose actuellement sur :
 - génération de PDF côté navigateur avec `jspdf` ;
 - aucun backend applicatif intégré à ce dépôt.
 
-Le formulaire de contact appelle un endpoint externe et configurable. Le blog est un projet séparé : ce dépôt peut porter des liens ou des contrats d’intégration, mais il n’en gère pas le moteur de contenu.
+Le formulaire de contact appelle un endpoint externe et configurable. Le blog est natif Astro dans ce dépôt : la collection Markdown/frontmatter sous `src/content/blog/` est validée par le modèle partagé `src/lib/blog-model.ts`. Ses routes FR/EN/IT sont générées dans le build principal et utilisent le shell institutionnel. Le contrat éditorial, les routes et les preuves sont décrits dans `docs/BLOG.md`.
 
 ## 4. Routes et fiches pédagogiques
 
@@ -73,11 +73,17 @@ Le site produit de vraies pages HTML statiques. Le layout de base gère les URL 
 
 Les layouts exigent un `title` et une `description` explicites, sans repli français. Chaque page localisée les fournit depuis ses données dans la langue de la page. Les fiches utilisent leur titre localisé et la description affichée au premier rendu : celle de la fiche simple ou du service par défaut pour une multi-services, comme dans le catalogue. Le nom du site provient du catalogue de la même langue. Toute future langue doit fournir ces sources ; leur qualité linguistique reste à valider humainement.
 
-Le build génère automatiquement le sitemap avec `@astrojs/sitemap`, selon les filtres de `astro.config.mjs`. Il reprend les URL canoniques FR/EN/IT, y compris les fiches produites par `getStaticPaths()`, sans intégrer le blog Jekyll séparé. Les relations linguistiques restent portées par les canonical et `hreflang` des pages HTML.
+Le build génère automatiquement le sitemap avec `@astrojs/sitemap`, selon les filtres de `astro.config.mjs`. Il reprend les URL canoniques FR/EN/IT, y compris les fiches et les routes du blog natif produites par `getStaticPaths()` (articles, index, catégories et pagination, états vides inclus). Le blog conserve un slash final ; seuls ses trois index principaux annoncent des équivalences `hreflang`. Les relations linguistiques restent portées par les canonical et `hreflang` des pages HTML.
 
 L’hébergement actuel repose sur Apache/LWS. La procédure complète de déploiement n’est pas encore une source normative : sa formalisation et la vérification des intégrations externes sont suivies dans le backlog.
 
 ## 8. UI et accessibilité
+
+Le shell institutionnel suit l'ordre `SiteHeader` → contenu → `SiteSupport` →
+`SiteFooter`. `SiteLayout` injecte automatiquement la section « Découvrir et
+soutenir notre démarche » sur toutes ses pages, blog compris. Cette section et
+ses trois actions localisées appartiennent au shell, sans insertion dans les
+templates de pages. Elle est absente de `AppLayout` et du shell applicatif.
 
 `docs/UI-CONTRACT.md` est la source normative spécialisée pour l’UI, l’UX, la cohérence visuelle, l’accessibilité cognitive et leurs validations. Toute évolution concernée doit le lire et le respecter sans recopier ses règles ici.
 
@@ -129,10 +135,12 @@ Un sujet déjà suivi doit être lu dans `docs/BACKLOG.md` puis cadré avec `doc
 `npm run check` est le point d'entrée de référence avant revue pour les changements de code, données, configuration et outillage de validation. Il exécute dans l'ordre, avec arrêt sur échec :
 
 1. `npm run check:types` : diagnostics Astro/TypeScript ;
-2. `npm run check:data` : corpus complet puis cas contrôlés du validateur ;
+2. `npm run check:data` : corpus pédagogique complet puis cas contrôlés du validateur, ainsi que `npm run test:blog` pour le schéma, le modèle et le corpus Markdown réel ;
 3. `npm run build` : génération statique fraîche ;
-4. `npm run check:dist` : `node scripts/check-dist.mjs` vérifie les routes attendues et la 404, les collisions dans les destinations attendues, les langues HTML, les chemins des index de recherche, le sitemap Astro et les canonical et `hreflang` FR/EN/IT ; `npm run check:metadata` compare les titres et descriptions du HTML aux sources localisées (pages statiques, fiches simples et multi-services, hors racine et 404), découvre les langues depuis les catalogues et rejette les pages sans contrat de contrôle ; `npm run check:fonts` vérifie les références HTML/CSS aux variantes WOFF2 locales d’Inter et Playfair Display, les graisses, les usages CSS et les fallbacks ; puis `npm run test:breadcrumb` (`node scripts/check-breadcrumb.mjs`) vérifie le fil d’Ariane visible et son `BreadcrumbList` sur les pages institutionnelles concernées, ainsi que leur absence sur les pages exclues ;
+4. `npm run check:dist` : `node scripts/check-dist.mjs` vérifie les routes attendues et la 404, les collisions dans les destinations attendues, les langues HTML, les chemins des index de recherche, le sitemap Astro et les canonical et `hreflang` FR/EN/IT ; `npm run check:metadata` compare les titres et descriptions du HTML aux sources localisées (pages statiques, fiches simples et multi-services, hors racine et 404), découvre les langues depuis les catalogues et rejette les pages sans contrat de contrôle ; `npm run check:fonts` vérifie les références HTML/CSS aux variantes WOFF2 locales d’Inter et Playfair Display, les graisses, les usages CSS et les fallbacks ; puis `npm run test:breadcrumb` (`node scripts/check-breadcrumb.mjs`) vérifie le fil d’Ariane visible et son `BreadcrumbList` sur les pages institutionnelles concernées, ainsi que leur absence sur les pages exclues ; `npm run check:site-shell` contrôle la séparation des shells, la section de soutien et les menus institutionnels ; `npm run check:blog` contrôle les routes et le HTML du blog ;
 5. `npm run test:search` : calibration du moteur sur les index de ce build.
+
+`npm run test:blog:fixtures` complète ces preuves avec un corpus isolé et des builds négatifs ; ses usages et limites sont décrits dans `docs/BLOG.md`.
 
 Les sous-commandes restent utilisables seules pour une boucle rapide. `node scripts/check-data/check-fiche.mjs <fiche-id>` valide une fiche ; `npm run test:validator` vérifie le rejet de quelques cas invalides dans des copies temporaires. L'unicité des slugs par langue est un contrôle du corpus complet. Les champs nullable et optionnels le restent ; la validation structurelle ne certifie pas la qualité éditoriale ou la durée réelle des vidéos.
 
@@ -153,7 +161,7 @@ Après une interruption :
 5. vérifier la racine du dépôt, la branche, les révisions et le working tree ;
 6. identifier précisément le chantier et les décisions encore nécessaires avant toute modification.
 
-Utiliser ensuite le protocole approprié : nouveau cadrage vers `START-FEATURE.md` ou `START-BACKLOG.md`, exécution déjà autorisée vers `IMPLEMENT-FEATURE.md`, revue vers `REVIEW-FEATURE.md`, puis clôture vers `CLOSE-WORK.md`, sous `docs/prompts/`. Pour une reprise d'implémentation, conserver la branche du chantier et vérifier les modifications attendues selon le dernier rapport.
+Utiliser ensuite le protocole approprié : nouveau cadrage vers `docs/prompts/START-FEATURE.md` ou `docs/prompts/START-BACKLOG.md`, exécution déjà autorisée vers `docs/prompts/IMPLEMENT-FEATURE.md`, revue vers `docs/prompts/REVIEW-FEATURE.md`, puis clôture vers `docs/prompts/CLOSE-WORK.md`, sous `docs/prompts/`. Pour une reprise d'implémentation, conserver la branche du chantier et vérifier les modifications attendues selon le dernier rapport.
 
 ## 15. Mise à jour de ce document
 
