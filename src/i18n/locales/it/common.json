@@ -1,4 +1,47 @@
 {
+  "siteSupport": {
+    "supportTitle": "Scopri e sostieni il nostro approccio",
+    "supportAction": "Sostieni la nostra azione",
+    "sharedContent": "Contenuti condivisi, mai fatti propri",
+    "governance": "Governance didattica"
+  },
+  "blog": {
+    "articles": "Un po’ di lettura",
+    "categoryLabel": "Scegli una categoria",
+    "allCategories": "Esplora le categorie degli articoli",
+    "readFull": "Leggi l’articolo completo",
+    "previousCompact": "Precedente",
+    "nextCompact": "Successivo",
+    "title": "Il blog di La Formation pour Tous",
+    "description": "Riflessioni, consigli e iniziative per un mondo digitale accessibile a tutti.",
+    "latest": "Ultimo articolo",
+    "read": "Leggi l’articolo",
+    "minutes": "{{count}} min di lettura",
+    "categoriesTitle": "Esplora per categoria",
+    "all": "Tutti gli articoli",
+    "empty": "Non sono ancora disponibili articoli in italiano. Puoi già consultare le nostre risorse didattiche gratuite.",
+    "emptyCategory": "Non ci sono ancora articoli in questa categoria.",
+    "page": "Pagina {{number}}",
+    "pagination": "Pagine del blog",
+    "previous": "Pagina precedente",
+    "next": "Pagina successiva",
+    "keyPoints": "Da ricordare",
+    "rebound": "Per approfondire",
+    "older": "Leggi l’articolo precedente",
+    "another": "Leggi un altro articolo",
+    "share": "Condividi questo articolo",
+    "shareUrl": "Indirizzo dell’articolo da condividere",
+    "copy": "Copia il link dell’articolo",
+    "copied": "Link copiato, pronto per la condivisione.",
+    "copyError": "Copia non riuscita. Puoi copiare l’indirizzo di questa pagina dalla barra degli indirizzi del browser.",
+    "categories": {
+      "formation": "Formazione", "securite": "Sicurezza", "cyberforma": "Cyberforma",
+      "ess": "Economia sociale e solidale", "ia": "Intelligenza artificiale",
+      "inclusion-numerique": "Inclusione digitale", "accessibilite-numerique": "Accessibilità digitale",
+      "demarches-administratives": "Pratiche amministrative", "gouvernance-pedagogique": "Governance didattica",
+      "harcelement-prevention": "Prevenzione delle molestie", "tips-astuces": "Consigli pratici", "reflexion": "Riflessioni"
+    }
+  },
   "site": {
     "name": "La Formation pour tous",
     "baseline": "Accedi gratuitamente a risorse formative chiare e affidabili"
@@ -9,10 +52,8 @@
     "committee": "Comitato",
     "pedagogicalCommittee": "Comitato pedagogico",
     "blog": "Blog",
-    "blogNewWindow": "Blog (nuova finestra)",
     "contact": "Contatto",
     "donation": "Fare una donazione",
-    "donationNewWindow": "Fare una donazione (nuova finestra)",
     "back": "Indietro",
     "home": "Home",
     "menu": "Menu",
@@ -227,7 +268,6 @@
   "footer": {
     "navigation": {
       "blog": "Blog",
-      "blogNewWindow": "Blog (nuova finestra)",
       "pressKit": "Kit stampa",
       "pressKitDownload": "Scaricare il kit stampa (archivio ZIP)"
     },

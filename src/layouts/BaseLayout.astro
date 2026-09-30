@@ -40,6 +40,11 @@ function cleanPath(path: string): string {
   const [withoutHash] = path.split("#");
   const [withoutQuery] = withoutHash.split("?");
 
+  // Public blog URLs retain the historical trailing slash.
+  if (/^\/(fr|en|it)\/blog(?:\/|$)/.test(withoutQuery)) {
+    return withoutQuery.replace(/\/+$/, "") + "/";
+  }
+
   if (withoutQuery.length > 1 && withoutQuery.endsWith("/")) {
     return withoutQuery.slice(0, -1);
   }

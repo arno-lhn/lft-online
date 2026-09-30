@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
+import { blogExpectations } from './blog/expected.mjs';
 
 // Attentes issues des sources localisées, indépendantes du rendu des layouts.
 // Ce contrôle ne certifie pas la qualité linguistique des textes sources.
@@ -89,6 +90,9 @@ try {
           ? description.replace("{{count}}", String(activeCount)) : description);
       }
     }
+  }
+  for (const spec of blogExpectations()) {
+    add(spec.route.replace(/\/$/, ''), spec.lang, `blog-${spec.kind}`, spec.title, spec.description);
   }
   // Une nouvelle langue/route produite ne doit pas échapper silencieusement au contrôle.
   const htmlFiles = walk("dist").filter((file) => file.endsWith(".html"));

@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { blogExpectations } from './blog/expected.mjs';
 
 // Contrôle des fichiers locaux uniquement, à lancer après un build frais.
 const dist = path.resolve("dist");
@@ -63,6 +64,7 @@ function scanPages(directory, prefix = "") {
 
 try {
   scanPages("src/pages");
+  for (const spec of blogExpectations()) addRoute(spec.route, 'blog', spec.lang);
   if (![...expected.values()].some(({ route }) => route === "/404")) errors.push("Source 404 absente");
   const essential = ["/fr", "/en", "/it", "/fr/ressources", "/en/resources", "/it/risorse",
     "/fr/explorer", "/en/explore", "/it/esplora", "/fr/resultats", "/en/results", "/it/risultati"];
@@ -85,6 +87,15 @@ try {
     if (!fs.existsSync(file)) { errors.push(`${route} : fichier absent ${path.relative(dist, file)}`); continue; }
     const html = fs.readFileSync(file, "utf8");
     if (!html.trim()) errors.push(`${route} : HTML vide`);
+    if (locale && html.includes('class="site-header"')) {
+      const blogLinks = [...html.matchAll(/<a\b[^>]*>/g)].map(m => m[0])
+        .filter(tag => getAttribute(tag, 'href') === `/${locale}/blog/`);
+      if (blogLinks.length < 3 || blogLinks.some(tag => getAttribute(tag, 'target') === '_blank'
+        || /noopener|noreferrer/.test(getAttribute(tag, 'rel') ?? ''))) {
+        errors.push(`${route} : liens Blog internes attendus dans le shell institutionnel`);
+      }
+      if ([...html.matchAll(/<a\b[^>]*>/g)].some(([tag]) => getAttribute(tag, 'href') === `https://formation-pour-tous.fr/${locale}/blog/`)) errors.push(`${route} : ancien lien Blog externe`);
+    }
     if (resultsRoutes.has(route)) {
       const robots = [...html.matchAll(/<meta\b[^>]*>/gi)]
         .map(([tag]) => tag)
@@ -144,6 +155,10 @@ try {
     const seo = seoByCanonical.get(canonical);
     if (!seo) continue;
     if (seo.locale) {
+      if (/^\/(fr|en|it)\/blog\/.+/.test(seo.route)) {
+        if (seo.alternates.size) errors.push(`${seo.route} : hreflang interdit hors index principal du blog`);
+        continue;
+      }
       for (const lang of [...Object.keys(fichePaths), "x-default"]) {
         if (!seo.alternates.has(lang)) errors.push(`${seo.route} : hreflang absent ${lang}`);
       }
@@ -211,9 +226,11 @@ try {
       continue;
     }
     if (url.protocol !== "https:" || url.origin !== siteOrigin) errors.push(`Sitemap : domaine ou protocole invalide ${value}`);
-    if (url.pathname === "/" || url.pathname.endsWith("/")) errors.push(`Sitemap : slash final ou racine interdite ${value}`);
+    const isBlog = /^\/(fr|en|it)\/blog(?:\/|$)/.test(url.pathname);
+    if (url.pathname === "/" || (!isBlog && url.pathname.endsWith("/"))) errors.push(`Sitemap : slash final ou racine interdite ${value}`);
+    if (isBlog && !url.pathname.endsWith('/')) errors.push(`Sitemap : slash final du blog absent ${value}`);
     if (url.pathname === "/404" || url.pathname === "/404.html") errors.push(`Sitemap : 404 interdite ${value}`);
-    if (/\/(?:fr|en|it)\/blog(?:\/|$)|^\/blog(?:\/|$)/.test(url.pathname)) errors.push(`Sitemap : blog hors périmètre ${value}`);
+    if (/^\/blog(?:\/|$)/.test(url.pathname)) errors.push(`Sitemap : ancien chemin physique blog interdit ${value}`);
     const seo = seoByCanonical.get(value);
     if (!seo) errors.push(`Sitemap : canonical HTML correspondant absent ${value}`);
   }
@@ -243,9 +260,10 @@ try {
   if (errors.length) throw new Error(errors.join("\n"));
   console.log(`Artefacts : ${expected.size} routes présentes, langues HTML et destinations des index FR/EN/IT vérifiées.`);
   const staticLocalizedCount = [...expected.values()].filter(({ source, locale }) => locale && source.startsWith("src/pages/")).length;
-  const ficheLocalizedCount = [...expected.values()].filter(({ source, locale }) => locale && !source.startsWith("src/pages/")).length;
+  const ficheLocalizedCount = [...expected.values()].filter(({ source, locale }) => locale && source !== 'blog' && !source.startsWith("src/pages/")).length;
+  const blogCount = [...expected.values()].filter(({ source }) => source === 'blog').length;
   const languageGroups = new Set([...seoByCanonical.values()].map(({ alternates }) => alternates.get("fr")).filter(Boolean));
-  console.log(`SEO HTML : ${staticLocalizedCount} pages statiques, ${ficheLocalizedCount} fiches, ${languageGroups.size} triplets FR/EN/IT vérifiés.`);
+  console.log(`SEO HTML : ${staticLocalizedCount} pages statiques, ${ficheLocalizedCount} fiches, ${blogCount} pages blog, ${languageGroups.size} triplets FR/EN/IT vérifiés.`);
   console.log(`Sitemap : ${actualSitemapUrls.size} URL canoniques vérifiées ; 3 pages résultats noindex exclues.`);
   console.log("Limites : ni HTTP/Apache, ni liens externes, ni audit SEO ou navigateur. Build frais requis.");
 } catch (error) {

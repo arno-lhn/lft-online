@@ -10,11 +10,13 @@ type LocalizedPaths = Partial<Record<Locale, string>>;
 interface Props {
   lang?: Locale;
   localizedPaths?: LocalizedPaths;
+  preserveLanguageContext?: boolean;
 }
 
 const {
   lang = "fr",
   localizedPaths = {},
+  preserveLanguageContext = true,
 } = Astro.props;
 
 const common = getCommon(lang);
@@ -53,7 +55,7 @@ const languagePaths: Record<Locale, string> = {
   it: localizedPaths.it ?? routes.home.it,
 };
 
-const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
+const blogUrl = `/${lang}/blog/`;
 ---
 
 <header class="site-header">
@@ -100,14 +102,6 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
           {common.navigation.about}
         </a>
 
-        <a
-          href={blogUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {common.navigation.blog}
-        </a>
-
         <a href={routes.committee[lang]}>
           {common.navigation.pedagogicalCommittee}
         </a>
@@ -120,12 +114,10 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
           {common.navigation.contact}
         </a>
 
-        <a
-          href="https://www.helloasso.com/associations/la-formation-pour-tous/formulaires/1"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {common.navigation.donation}
+        <span class="site-header__separator" aria-hidden="true"></span>
+
+        <a href={blogUrl}>
+          {common.navigation.blog}
         </a>
       </nav>
 
@@ -141,7 +133,9 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
 
         <select
           aria-label={common.appHeader.changeLanguage}
-          onchange="window.location.href = this.value + window.location.search + window.location.hash"
+          onchange={preserveLanguageContext
+            ? "window.location.href = this.value + window.location.search + window.location.hash"
+            : "window.location.href = this.value"}
         >
           <option
             value={languagePaths.fr}
@@ -212,14 +206,6 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
         {common.navigation.about}
       </a>
 
-      <a
-        href={blogUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {common.navigation.blog}
-      </a>
-
       <a href={routes.committee[lang]}>
         {common.navigation.pedagogicalCommittee}
       </a>
@@ -232,12 +218,8 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
         {common.navigation.contact}
       </a>
 
-      <a
-        href="https://www.helloasso.com/associations/la-formation-pour-tous/formulaires/1"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {common.navigation.donation}
+      <a class="site-header__drawer-blog" href={blogUrl}>
+        {common.navigation.blog}
       </a>
     </nav>
 
@@ -537,7 +519,7 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
   display: none;
 }
 
-@media (max-width: 47.99rem) {
+@media (max-width: 63.99rem) {
   .site-header__actions {
     display: none;
   }
@@ -645,6 +627,12 @@ const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
     font-size: 1.05rem;
     font-weight: var(--lft-font-weight-semibold);
     text-decoration: none;
+  }
+
+  .site-header__drawer-nav .site-header__drawer-blog {
+    margin-top: var(--lft-space-3);
+    padding-top: var(--lft-space-5);
+    border-top: 1px solid var(--lft-color-border);
   }
 
   .site-header__drawer-languages {

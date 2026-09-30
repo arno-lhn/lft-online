@@ -41,6 +41,8 @@ Maintenir une distinction claire entre le site institutionnel et l’application
 Univers Site :
 - utiliser `SiteLayout` ;
 - utiliser `SiteHeader` ;
+- hériter de `SiteSupport` via `SiteLayout`, après le contenu et avant le footer,
+  avec exactement une section « Découvrir et soutenir notre démarche » par page ;
 - utiliser `SiteFooter`.
 
 Univers Application :
@@ -50,6 +52,7 @@ Univers Application :
 ### INTERDIT
 
 - afficher la navigation institutionnelle dans l’univers Application ;
+- afficher `SiteSupport` dans l’univers Application ;
 - afficher la navigation applicative dans les pages institutionnelles ;
 - fusionner les deux systèmes de navigation pour des raisons esthétiques.
 
@@ -472,18 +475,21 @@ Sans nécessité fonctionnelle :
 
 ### OBJECTIF
 
-Séparer clairement navigation, outil de langue et action de soutien.
+Séparer clairement navigation institutionnelle, accès éditorial et outil de langue.
 
 ### OBLIGATOIRE
 
 La navigation desktop doit distinguer visuellement :
-1. les liens institutionnels ;
-2. le changement de langue ;
-3. l’action de soutien/don.
+1. À propos, Comité pédagogique, LFT Lab, Contact, dans cet ordre ;
+2. Blog ;
+3. le changement de langue.
+
+Deux séparateurs visuels identiques et masqués aux technologies d'assistance
+séparent Contact de Blog, puis Blog du contrôle de langue.
 
 ### INTERDIT
 
-- traiter le don comme un lien totalement identique aux liens de navigation ;
+- afficher une entrée de don dans le header (les actions de soutien et du footer restent distinctes) ;
 - mélanger le sélecteur de langue à la liste des rubriques.
 
 ---
@@ -497,6 +503,10 @@ Proposer une navigation simple sur écran étroit.
 ### OBLIGATOIRE
 
 Le menu mobile peut utiliser un panneau latéral.
+
+Il conserve l'ordre À propos, Comité pédagogique, LFT Lab, Contact, Blog, puis
+langues, sans entrée de don. Les groupes sont séparés de façon adaptée à une
+colonne, sans imposer les séparateurs verticaux desktop.
 
 Le panneau doit :
 - s’ouvrir depuis un bouton clairement identifié ;

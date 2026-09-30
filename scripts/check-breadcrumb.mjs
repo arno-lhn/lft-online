@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import { blogExpectations } from './blog/expected.mjs';
+import { validateBlogBreadcrumb } from './blog/check-html.mjs';
 
 // Run after a fresh build. Expectations come from the approved product scope,
 // independently of the component and its integration points.
@@ -95,10 +97,12 @@ function* htmlFiles(dir) {
 }
 
 let checked = 0;
+const blogSpecs = new Map(blogExpectations().map(spec => [spec.route.replace(/\/$/, ''), spec]));
 const seen = new Set();
 for (const file of htmlFiles("dist")) {
   const route = "/" + path.relative("dist", file).replaceAll(path.sep, "/").replace(/(?:^|\/)index\.html$/, "").replace(/\.html$/, "");
-  validate(fs.readFileSync(file, "utf8"), route, expected.get(route));
+  if (blogSpecs.has(route)) validateBlogBreadcrumb(fs.readFileSync(file, "utf8"), blogSpecs.get(route));
+  else validate(fs.readFileSync(file, "utf8"), route, expected.get(route));
   seen.add(route);
   checked++;
 }
@@ -124,4 +128,4 @@ for (const [name, broken] of mutations) {
 }
 assert.throws(() => validate(good, "/fr/ressources", undefined), /interdit/);
 assert.throws(() => validate(good.replace(nav, ""), "/fr/ressources", undefined), /BreadcrumbList interdit/);
-console.log(`Breadcrumb : ${expected.size} pages institutionnelles, ${checked - expected.size} pages exclues ; 9 mutations rejetées.`);
+console.log(`Breadcrumb : ${expected.size} pages institutionnelles, ${blogSpecs.size} pages blog, ${checked - expected.size - blogSpecs.size} pages exclues ; 9 mutations rejetées.`);

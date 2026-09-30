@@ -1,4 +1,47 @@
 {
+  "siteSupport": {
+    "supportTitle": "Découvrir et soutenir notre démarche",
+    "supportAction": "Soutenir notre action",
+    "sharedContent": "Des contenus partagés, jamais réappropriés",
+    "governance": "Gouvernance pédagogique"
+  },
+  "blog": {
+    "articles": "Un peu de lecture",
+    "categoryLabel": "Choisir une catégorie",
+    "allCategories": "Parcourir les catégories d’articles",
+    "readFull": "Lire l’article en entier",
+    "previousCompact": "Précédent",
+    "nextCompact": "Suivant",
+    "title": "Le blog de La Formation pour Tous",
+    "description": "Réflexions, conseils et initiatives pour un numérique accessible à tous.",
+    "latest": "Dernier article",
+    "read": "Lire l’article",
+    "minutes": "{{count}} min de lecture",
+    "categoriesTitle": "Parcourir par catégorie",
+    "all": "Tous les articles",
+    "empty": "Aucun article n’est encore disponible en français. Vous pouvez dès maintenant consulter nos ressources gratuites.",
+    "emptyCategory": "Aucun article dans cette catégorie pour le moment.",
+    "page": "Page {{number}}",
+    "pagination": "Pages du blog",
+    "previous": "Page précédente",
+    "next": "Page suivante",
+    "keyPoints": "Ce qu’il faut retenir",
+    "rebound": "Pour aller plus loin",
+    "older": "Lire l’article précédent",
+    "another": "Lire un autre article",
+    "share": "Partager cet article",
+    "shareUrl": "Adresse de l’article à partager",
+    "copy": "Copier le lien de l’article",
+    "copied": "Lien copié, prêt pour le partage.",
+    "copyError": "La copie a échoué. Vous pouvez copier l’adresse de cette page dans la barre d’adresse du navigateur.",
+    "categories": {
+      "formation": "Formation", "securite": "Sécurité", "cyberforma": "Cyberforma",
+      "ess": "Économie sociale et solidaire", "ia": "Intelligence artificielle",
+      "inclusion-numerique": "Inclusion numérique", "accessibilite-numerique": "Accessibilité numérique",
+      "demarches-administratives": "Démarches administratives", "gouvernance-pedagogique": "Gouvernance pédagogique",
+      "harcelement-prevention": "Prévention du harcèlement", "tips-astuces": "Conseils et astuces", "reflexion": "Réflexion"
+    }
+  },
   "site": {
     "name": "La Formation pour tous",
     "baseline": "Accédez gratuitement à des ressources pédagogiques de qualité"
@@ -9,10 +52,8 @@
     "committee": "Comité",
     "pedagogicalCommittee": "Comité pédagogique",
     "blog": "Blog",
-    "blogNewWindow": "Blog (nouvelle fenêtre)",
     "contact": "Contact",
     "donation": "Faire un don",
-    "donationNewWindow": "Faire un don (nouvelle fenêtre)",
     "back": "Retour",
     "home": "Accueil",
     "menu": "Menu",
@@ -227,7 +268,6 @@
   "footer": {
     "navigation": {
       "blog": "Blog",
-      "blogNewWindow": "Blog (nouvelle fenêtre)",
       "pressKit": "Kit presse",
       "pressKitDownload": "Télécharger le kit presse (archive ZIP)"
     },

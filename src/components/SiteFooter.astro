@@ -64,7 +64,7 @@ const routes = {
   },
 } satisfies Record<string, Record<Locale, string>>;
 
-const blogUrl = `https://formation-pour-tous.fr/${lang}/blog/`;
+const blogUrl = `/${lang}/blog/`;
 
 const socialLinks = [
   {
@@ -131,8 +131,6 @@ const currentYear = new Date().getFullYear();
 
         <a
           href={blogUrl}
-          target="_blank"
-          rel="noopener noreferrer"
         >
           {common.footer.navigation.blog}
         </a>

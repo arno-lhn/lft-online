@@ -1,0 +1,25 @@
+---
+import { getCommon } from '../../i18n/common';
+import { articlePath, readingMinutes, type BlogArticle } from '../../lib/blog-model';
+interface Props { article: BlogArticle; hero?: boolean; headingLevel?: 2 | 3 }
+const { article, hero = false, headingLevel = 2 } = Astro.props;
+const t = getCommon(article.data.lang).blog;
+const formattedDate = new Intl.DateTimeFormat(article.data.lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.data.date));
+const Heading = headingLevel === 3 ? 'h3' : 'h2';
+const headingId = `blog-card-${article.data.slug}`;
+---
+<article class={hero ? 'blog-hero' : 'blog-card'} data-blog-card={article.data.slug} data-blog-hero={hero ? 'true' : undefined}>
+  {hero ? <div class="lft-container">
+    <div class="blog-hero__content">
+      <p class="blog-eyebrow">{t.latest}</p>
+      <p class="blog-meta"><time datetime={article.data.date}>{formattedDate}</time> · {t.minutes.replace('{{count}}', String(readingMinutes(article.body ?? '')))}</p>
+      <h1 class="lft-heading-editorial">{article.data.title}</h1>
+      <p>{article.data.description}</p>
+      <a class="blog-primary" href={articlePath(article)}>{t.readFull} <span aria-hidden="true">→</span></a>
+    </div>
+  </div> : <a class="blog-card__link" href={articlePath(article)} aria-labelledby={headingId}>
+    <Heading id={headingId} class="blog-card__title">{article.data.title} <span aria-hidden="true">→</span></Heading>
+    <p>{article.data.description}</p>
+    <p class="blog-meta"><time datetime={article.data.date}>{formattedDate}</time> · {t.minutes.replace('{{count}}', String(readingMinutes(article.body ?? '')))}</p>
+  </a>}
+</article>

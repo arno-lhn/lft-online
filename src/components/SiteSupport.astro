@@ -1,0 +1,33 @@
+---
+import { getCommon } from '../i18n/common';
+import type { Locale } from '../types/fiche';
+import '../styles/site-support.css';
+interface Props { lang: Locale }
+const { lang } = Astro.props;
+const common = getCommon(lang);
+const t = common.siteSupport;
+const legal = { fr: '/fr/mentions-legales', en: '/en/legal-notice', it: '/it/note-legali' };
+const committee = { fr: '/fr/comite-pedagogique', en: '/en/committee', it: '/it/comitato-pedagogico' };
+---
+<section class="site-support" aria-labelledby="site-support-title">
+  <div class="lft-container lft-stack">
+    <h2 id="site-support-title">{t.supportTitle}</h2>
+    <div class="site-support__cards">
+      <section class="site-support__card" aria-labelledby="site-support-donate">
+        <h3 id="site-support-donate">{t.supportAction}</h3>
+        <p>{common.homepage.mission.description1}</p>
+        <a href="https://www.helloasso.com/associations/la-formation-pour-tous/formulaires/1">{common.navigation.donation} <span aria-hidden="true">→</span></a>
+      </section>
+      <section class="site-support__card" aria-labelledby="site-support-shared">
+        <h3 id="site-support-shared">{t.sharedContent}</h3>
+        <p>{common.legalNoticePage.sections.externalContent.p3}</p>
+        <a href={legal[lang]}>{common.legalNoticePage.pageTitle} <span aria-hidden="true">→</span></a>
+      </section>
+      <section class="site-support__card" aria-labelledby="site-support-governance">
+        <h3 id="site-support-governance">{t.governance}</h3>
+        <p>{common.comite.intro.lead}</p>
+        <a href={committee[lang]}>{common.homepage.committee.cta} <span aria-hidden="true">→</span></a>
+      </section>
+    </div>
+  </div>
+</section>

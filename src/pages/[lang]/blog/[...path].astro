@@ -1,0 +1,30 @@
+---
+import BlogIndex from '../../../components/blog/BlogIndex.astro';
+import BlogArticle from '../../../components/blog/BlogArticle.astro';
+import { getBlogArticles } from '../../../lib/blog';
+import { blogLocales, categoryIds, paginate } from '../../../lib/blog-model';
+import type { InferGetStaticPropsType } from 'astro';
+
+export async function getStaticPaths() {
+  const articles = await getBlogArticles();
+  return blogLocales.flatMap(lang => {
+    const local = articles.filter(article => article.data.lang === lang);
+    const indexes = paginate(local).map(slice => ({
+      params: { lang, path: slice.page === 1 ? undefined : `page/${slice.page}` },
+      props: { kind: 'index' as const, lang, ...slice, category: undefined },
+    }));
+    const categories = categoryIds.flatMap(category => paginate(local.filter(article => article.data.categories.includes(category)), local[0]).map(slice => ({
+      params: { lang, path: `category/${category}${slice.page === 1 ? '' : `/page/${slice.page}`}` },
+      props: { kind: 'index' as const, lang, ...slice, category },
+    })));
+    const detail = local.map((article, index) => ({
+      params: { lang, path: article.data.slug },
+      props: { kind: 'article' as const, article, other: local[index + 1] ?? local[index - 1], older: !!local[index + 1] },
+    }));
+    return [...indexes, ...categories, ...detail];
+  });
+}
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const props = Astro.props;
+---
+{props.kind === 'index' ? <BlogIndex {...props} /> : <BlogArticle {...props} />}

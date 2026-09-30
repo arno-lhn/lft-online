@@ -1,5 +1,6 @@
 # build output
 dist/
+.blog-test/
 
 # config 
 .env.local

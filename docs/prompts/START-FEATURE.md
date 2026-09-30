@@ -124,7 +124,6 @@ Le projet n’utilise actuellement aucun framework UI additionnel. Ne jamais en 
 ### Intégrations externes
 
 - endpoint contact ;
-- blog séparé ;
 - service média ou autre service externe réellement concerné ;
 - contraintes d’hébergement et de déploiement.
 
