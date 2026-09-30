@@ -6,6 +6,10 @@ sections de cycle ci-dessous sont historiques : leurs attentes initiales,
 échecs intermédiaires et validations alors en attente ne décrivent pas l'état
 final. Le contrat durable à jour est dans [BLOG.md](BLOG.md).
 
+Les anciennes commandes de recette sur fixtures ci-dessous sont archivées et
+ne doivent plus être utilisées. L'infrastructure interne actuelle est pilotée
+uniquement par `npm run test:blog:fixtures` ; elle n'est pas un workflow éditorial.
+
 ## START-FEATURE (2026-09-27)
 
 - A–D. Dépôt `D:/dev_lab/07_lft/lft-online`, branche initiale `feature/blog` ; HEAD,
@@ -879,3 +883,52 @@ src/styles/site-support.css
 
 Clôture achevée. Les opérations Git sensibles restent soumises à une autorisation
 distincte ; aucune n'est exécutée par cette clôture.
+
+
+## Nettoyage borné de l'infrastructure interne de tests — 30 septembre 2026
+
+Autorisation explicite de l'utilisateur sur feature/blog. Point de reprise propre :
+5cf6aba (feat: integrate native multilingual blog), index vide ; ce commit humain
+contient le chantier précédemment clôturé. Aucun changement Git sensible effectué.
+
+Le banc conserve toutes les assertions, les deux builds négatifs et les cas
+synthétiques nécessaires (pagination, hero, catégories vides, SEO, JSON-LD,
+rebond, partage et mutations HTML). Le runner copie les sources dans un répertoire
+mkdtemp sous .blog-test en excluant src/content/blog, puis y génère uniquement
+son corpus synthétique. Il importe la configuration Astro normale et ne surcharge
+que les emplacements root/public/build/cache ; il supprime son projet temporaire
+en finally avec vérification du chemin. Le build de test et ses journaux restent
+isolés sous .blog-test, ignoré par Git. Ce répertoire n'est jamais éditorial.
+
+Les branches conditionnelles LFT_BLOG_FIXTURES ont été retirées du loader et de
+la configuration de production. L'ancien flag n'a plus d'effet. blog:fixtures et
+l'exécution directe du générateur ont été retirés : le runner prépare déjà ses
+données. BLOG.md décrit exclusivement le corpus réel, sa maintenance et les
+contrôles durables, avec une mention concise des tests internes. Pas de document
+technique supplémentaire : les commentaires du runner suffisent.
+
+Références restantes : scripts de tests internes, commande npm de non-régression,
+entrée gitignore, mention concise dans BLOG.md et traces explicitement historiques
+ici. Aucun chemin synthétique ni flag dans le code de production. Le modèle,
+les 19 Markdown réels, catégories, pages, UI, shell, sitemap normal et .htaccess
+ne sont pas modifiés. Aucune dépendance ajoutée.
+
+Preuves finales : npm run test:blog, code 0 (31 frontmatters invalides rejetés,
+19 articles éditoriaux) ; npm run test:blog:fixtures, code 0 (87 routes, builds
+invalides et mutations conservés) ; npm run check, code 0 avec l'ancien flag
+volontairement présent dans le processus pour prouver son innocuité. Aucun
+recette-* dans le HTML normal, aucun workspace temporaire résiduel ; corpus
+réel et composants sans diff. git diff --check : code 0. Journaux internes :
+.blog-test/isolation-fixtures.log et .blog-test/isolation-check.log.
+
+REVIEW : aucune attente affaiblie ; seules la préparation et l'isolation du
+banc changent. Import de la configuration réelle et copie des composants évitent
+une implémentation parallèle ; aucun effet sur les contrats publics. Deux erreurs
+d'adaptation initiales de la configuration temporaire (chemin Windows puis types
+de chemins attendus par Astro) corrigées avant le succès complet des tests.
+Aucun arbitrage humain restant, aucune nouvelle recette UI nécessaire pour ce
+nettoyage sans modification de rendu. Sept fichiers modifiés : astro.config.mjs,
+src/content.config.ts, package.json, scripts/blog/check-fixtures.mjs,
+scripts/blog/prepare-fixtures.mjs, docs/BLOG.md, docs/BLOG-CYCLE.md. Index vide,
+feature/blog conservée ; aucun commit, push, merge, rebase, reset, stash,
+suppression de branche ou déploiement.

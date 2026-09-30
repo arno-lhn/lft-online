@@ -6,10 +6,6 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   site: "https://formation-pour-tous.fr",
   prerenderConflictBehavior: 'error',
-  ...(process.env.LFT_BLOG_FIXTURES === '1' ? {
-    outDir: './.blog-test/dist',
-    cacheDir: './.blog-test/cache',
-  } : {}),
   integrations: [
     sitemap({
       filter(page) {

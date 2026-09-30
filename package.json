@@ -15,7 +15,6 @@
     "check:data": "node scripts/check-data/check-fiche.mjs --all && npm run test:validator && npm run test:blog",
     "test:blog": "node --experimental-strip-types scripts/blog/check-model.mjs && node --experimental-strip-types scripts/blog/check-source.mjs",
     "test:blog:fixtures": "node --experimental-strip-types scripts/blog/check-fixtures.mjs",
-    "blog:fixtures": "node scripts/blog/prepare-fixtures.mjs",
     "check:site-shell": "node scripts/check-site-shell.mjs",
     "check:blog": "node --experimental-strip-types scripts/blog/check-dist.mjs",
     "test:validator": "node scripts/check-data/check-validator.mjs",

@@ -130,53 +130,23 @@ d'index.html et de slash distinguent requêtes externes et résolutions internes
 Leur validation HTTP sur Apache/LWS reste suivie dans [BACKLOG.md](BACKLOG.md),
 chantier de déploiement ; Astro dev ne simule pas Apache.
 
-## Contrôles et fixtures
+## Maintenance et validations
+
+Le seul corpus éditorial est `src/content/blog/`. Pour ajouter ou corriger un
+article, modifier son Markdown et ses images, puis lancer `npm run test:blog`
+et `npm run check`. Prévisualiser le site normal avec `npm run dev`, vérifier
+l'article, sa catégorie et son index linguistique. Une suppression doit aussi
+prendre en compte les liens qui pointent vers l'article.
 
 - `npm run test:blog` : modèle, cas négatifs, corpus réel et YAML.
-- `npm run test:blog:fixtures` : builds invalides attendus, puis contrôle de
-  26 articles FR, 14 EN, 1 IT, avec image Markdown locale et partage.
 - `npm run check:blog` : HTML du build normal, après build frais.
 - `npm run check:site-shell` : séparation des shells, soutien et navigation.
 - `npm run check` : typage, données, build frais, HTML/SEO/sitemap et recherche.
+- `npm run test:blog:fixtures` : tests internes isolés de non-régression du moteur
+  Blog ; prépare automatiquement ses données synthétiques, sans modifier le corpus réel.
 
-Les fixtures générées par `scripts/blog/prepare-fixtures.mjs` restent dans
-`.blog-test/`, ignoré par Git. Le build normal utilise exclusivement le corpus
-réel `src/content/blog/`, enrichi par les auteurs. Aucun faux article de test
-ne doit y être ajouté. La migration du corpus historique n'est pas réalisée
-par le moteur et n'est pas nécessaire à son fonctionnement.
-
-Ne pas lancer simultanément builds et serveur dev partageant ce dépôt.
-Pour une recette reproductible sur fixtures, après arrêt du serveur courant :
-
-```powershell
-npm run blog:fixtures
-$env:LFT_BLOG_FIXTURES = '1'
-npm run astro -- dev --background
-```
-
-Revenir au corpus réel après recette :
-
-```powershell
-npm run astro -- dev stop
-Remove-Item Env:LFT_BLOG_FIXTURES -ErrorAction SilentlyContinue
-npm run check
-```
-
-Le flag dirige build/cache vers `.blog-test/dist` et `.blog-test/cache` ; il ne
-doit pas être activé pour publication. Le corpus réel peut contenir des articles
-dans les trois langues : désactiver ce flag ne garantit pas un index vide.
-Les cas de corpus vide restent couverts par les contrôles du modèle et du HTML.
-
-## Recette de référence
-
-Sur fixtures, vérifier les index FR/EN/IT : hero plus neuf cartes au maximum ;
-FR pages 2/3 : neuf puis huit cartes, sans hero. Filtrer Formation, Réflexion,
-puis Sécurité : hero stable en page 1, grille/pagination recalculées, état vide
-pour Sécurité. Ouvrir `/fr/blog/recette-26/` : synthèse, image, rebond vers
-`recette-25`, copie de l'URL canonique sans déplacement. Changer de langue depuis
-un article, une catégorie et une page paginée : index de la langue cible.
-
-Compléter par desktop/mobile, clavier, focus, zoom 200 % et technologies
-d'assistance, selon [UI-CONTRACT.md](UI-CONTRACT.md). Les tests automatiques ne
-remplacent pas ces jugements. La validation du chantier et son historique sont
-consignés dans [BLOG-CYCLE.md](BLOG-CYCLE.md), pas dans ce contrat durable.
+Les tests internes ne constituent ni une source éditoriale ni un mode de
+publication. Ne pas lancer simultanément le build normal et son serveur dev.
+Compléter les contrôles automatiques par une vérification desktop/mobile,
+clavier et zoom selon [UI-CONTRACT.md](UI-CONTRACT.md). L'historique du chantier
+reste dans [BLOG-CYCLE.md](BLOG-CYCLE.md).

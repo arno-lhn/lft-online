@@ -2,21 +2,43 @@ import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import ts from 'typescript';
 import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { prepareFixtures } from './prepare-fixtures.mjs';
 import { checkBlogDist, validateBlogHtml } from './check-html.mjs';
 
-prepareFixtures();
+// Internal regression harness only. Copy production sources without editorial
+// blog content; use the unchanged loader against synthetic Markdown in that copy.
+// No environment switch can redirect the normal production build.
+const repository = process.cwd();
+const testRoot = path.resolve('.blog-test');
+fs.mkdirSync(testRoot, { recursive: true });
+const workspace = fs.mkdtempSync(path.join(testRoot, 'workspace-'));
+const fixtureContent = path.join(workspace, 'src/content/blog');
+try {
+  fs.cpSync('src', path.join(workspace, 'src'), { recursive: true,
+    filter: source => path.resolve(source) !== path.resolve('src/content/blog') });
+  fs.copyFileSync('tsconfig.json', path.join(workspace, 'tsconfig.json'));
+  fs.writeFileSync(path.join(workspace, 'astro.config.mjs'),
+    'import base from ' + JSON.stringify(pathToFileURL(path.resolve('astro.config.mjs')).href) + ';\n' +
+    'export default { ...base, ...' + JSON.stringify({
+      root: workspace,
+      publicDir: path.resolve('public'),
+      outDir: path.join(testRoot, 'dist'),
+      cacheDir: path.join(workspace, 'cache'),
+    }) + ' };\n');
+prepareFixtures(fixtureContent);
 const build = (log) => {
-  const result = spawnSync(process.execPath, ['node_modules/astro/bin/astro.mjs', 'build'], {
-    env: { ...process.env, LFT_BLOG_FIXTURES: '1' }, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024,
+  const result = spawnSync(process.execPath, ['node_modules/astro/bin/astro.mjs', 'build', '--config', path.relative(repository, path.join(workspace, 'astro.config.mjs')).split(path.sep).join('/')], {
+    encoding: 'utf8', maxBuffer: 16 * 1024 * 1024,
   });
   fs.writeFileSync(`.blog-test/${log}.log`, (result.stdout ?? '') + (result.stderr ?? ''));
   if (result.error) throw result.error;
   return result;
 };
-const invalid = '.blog-test/content/fr/invalid.md';
-const sample = fs.readFileSync('.blog-test/content/fr/01.md', 'utf8');
+const invalid = path.join(fixtureContent, 'fr/invalid.md');
+const sample = fs.readFileSync(path.join(fixtureContent, 'fr/01.md'), 'utf8');
 try {
   fs.writeFileSync(invalid, sample.replace('2026-09-01', '2026-02-30'));
   const date = build('invalid-date');
@@ -33,7 +55,7 @@ try {
 }
 const result = build('build');
 assert.equal(result.status, 0, result.stdout + result.stderr);
-const expected = checkBlogDist('.blog-test/dist', '.blog-test/content');
+const expected = checkBlogDist('.blog-test/dist', fixtureContent);
 const spec = expected.find(s => s.route === '/fr/blog/');
 const html = fs.readFileSync('.blog-test/dist/fr/blog/index.html', 'utf8');
 const heroMarkup = page => /<article\b[^>]*data-blog-hero="true"[^>]*>[\s\S]*?<\/article>/.exec(page)?.[0];
@@ -115,3 +137,10 @@ for (const outcome of ['success', 'denied', 'unavailable']) {
   assert.equal(copy.label, copy.dataset.label, 'Libellé initial rétabli');
 }
 console.log('Partage : copie canonique répétée, refus et API indisponible vérifiés.');
+
+} finally {
+  // Only the mkdtemp workspace owned by this run is removed, never the repository.
+  assert.equal(path.dirname(path.resolve(workspace)), testRoot);
+  assert.ok(path.basename(workspace).startsWith('workspace-'));
+  fs.rmSync(workspace, { recursive: true, force: true });
+}
