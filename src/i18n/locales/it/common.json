@@ -3,7 +3,13 @@
     "supportTitle": "Scopri e sostieni il nostro approccio",
     "supportAction": "Sostieni la nostra azione",
     "sharedContent": "Contenuti condivisi, mai fatti propri",
-    "governance": "Governance didattica"
+    "governance": "Governance didattica",
+    "resourceDescription": "Selezioniamo risorse semplici, concrete e facili da capire per aiutare ciascuno a diventare più autonomo con gli strumenti digitali.",
+    "committeeAction": "Scoprire il Comitato pedagogico",
+    "ess": {
+      "description": "La Formation pour tous rientra nell’ambito dell’economia sociale e solidale (ESS), ai sensi della legge francese del 31 luglio 2014 sull’economia sociale e solidale.",
+      "logoAlt": "Logo dell’economia sociale e solidale"
+    }
   },
   "blog": {
     "articles": "Un po’ di lettura",
@@ -12,7 +18,7 @@
     "readFull": "Leggi l’articolo completo",
     "previousCompact": "Precedente",
     "nextCompact": "Successivo",
-    "title": "Il blog di La Formation pour Tous",
+    "title": "Il blog di La Formation pour tous",
     "description": "Riflessioni, consigli e iniziative per un mondo digitale accessibile a tutti.",
     "latest": "Ultimo articolo",
     "read": "Leggi l’articolo",
@@ -87,61 +93,76 @@
   },
   "homepage": {
     "hero": {
-      "title": "Risorse semplici per usare i servizi digitali.",
-      "subtitle": "Trova cosa devi fare. Segui i passaggi uno alla volta.",
-      "cta": "Accedi alle Risorse gratuite",
-      "note": "Accesso diretto. Nessun account richiesto."
+      "title": "Risorse semplici per muoversi nel digitale",
+      "subtitle": "Trova cosa devi fare. Procedi passo dopo passo.",
+      "cta": "Accedi alle risorse gratuite",
+      "note": "Accesso diretto · Nessun account richiesto"
     },
-    "human": {
-      "title": "Dietro ogni difficoltà digitale c’è una persona.",
-      "subtitle": "La Formation Pour Tous esiste per rendere il digitale più semplice, più accessibile e più umano.",
-      "profiles": [
-        "Una nonna che vuole restare autonoma.",
-        "Una persona che aiuta un familiare e vuole accompagnarlo.",
-        "Una persona con disabilità davanti a interfacce complesse.",
-        "Un adulto che non ha mai avuto davvero l’occasione di imparare."
-      ]
-    },
-    "howItWorks": {
-      "title": "Come funziona",
-      "stepsLabel": "Passaggi",
-      "steps": {
-        "step1": {
-          "title": "Scegli un bisogno",
-          "description": "Vai direttamente a un’azione o lasciati guidare."
+    "approach": {
+      "title": "Un approccio aperto",
+      "introduction": "Le risorse di La Formation pour tous sono pensate per essere consultate, utilizzate e condivise liberamente.",
+      "principles": {
+        "access": {
+          "title": "Accesso libero",
+          "description": "Le risorse sono disponibili gratuitamente, senza creare un account."
         },
-        "step2": {
-          "title": "Segui una guida semplice",
-          "description": "Passaggi chiari, senza gergo tecnico."
+        "accessibility": {
+          "title": "Accessibilità",
+          "description": "Cerchiamo di ridurre gli ostacoli alla comprensione, all’utilizzo e all’accesso ai contenuti."
         },
-        "step3": {
-          "title": "Lo fai passo dopo passo",
-          "description": "Avanzi senza perderti."
+        "field": {
+          "title": "Bisogni concreti",
+          "description": "Il nostro lavoro parte da bisogni e situazioni concrete."
+        },
+        "pedagogy": {
+          "title": "Pedagogia",
+          "description": "I contenuti vengono selezionati, strutturati e presentati per facilitarne la comprensione e la trasmissione."
+        },
+        "experimentation": {
+          "title": "Sperimentazione",
+          "description": "Testiamo nuovi approcci quando le soluzioni esistenti non bastano."
+        },
+        "sharing": {
+          "title": "Condivisione",
+          "description": "Documentiamo il nostro lavoro affinché possa essere compreso, riutilizzato e migliorato."
         }
       }
     },
-    "mission": {
-      "title": "Pensato per essere utile, progettato per essere accessibile.",
-      "description1": "Selezioniamo risorse semplici, concrete e facili da capire per aiutare ciascuno a diventare più autonomo con gli strumenti digitali.",
-      "description2": "Il nostro approccio si basa su una convinzione forte: l’accesso agli usi digitali essenziali non dovrebbe mai dipendere dall’età, dalla disabilità o dal livello di familiarità con il digitale.",
-      "items": [
-        "Ridurre l’isolamento davanti al digitale.",
-        "Rendere le procedure digitali accessibili a tutti.",
-        "Aiutare ciascuno a passare all’azione, semplicemente."
+    "field": {
+      "title": "Contenuti pensati con e per chi opera sul campo",
+      "paragraphs": [
+        "La Formation pour tous non si basa soltanto su una selezione di risorse.",
+        "Il nostro approccio si avvale di professionisti, di chi opera sul campo e di un comitato pedagogico che contribuiscono a esaminare criticamente i contenuti, gli usi e gli strumenti proposti.",
+        "Questo confronto tra pedagogia e situazioni reali ci permette di far evolvere continuamente il progetto."
       ],
-      "cta": "Scoprire di più sulla nostra missione"
+      "cta": "Scopri il comitato pedagogico"
     },
-    "committee": {
-      "label": "Il comitato",
-      "title": "Contenuti validati sul campo",
-      "text1": "Le risorse sono selezionate, testate e organizzate con attori del territorio.",
-      "text2": "L’obiettivo è proporre contenuti utili, comprensibili e davvero applicabili.",
-      "cta": "Scoprire il Comitato pedagogico",
-      "quote": "Non si può formare una persona che non si sente sicura."
+    "entryPoints": {
+      "title": "Diversi modi per avvicinarsi a La Formation pour tous",
+      "items": {
+        "use": {
+          "title": "Utilizzare",
+          "description": "Accedi direttamente a risorse e guide pratiche per rispondere a un bisogno digitale concreto.",
+          "cta": "Esplora le risorse"
+        },
+        "understand": {
+          "title": "Comprendere",
+          "description": "Scopri i nostri articoli, le nostre riflessioni e i temi che esploriamo sulle pratiche digitali, la pedagogia e l’accessibilità.",
+          "cta": "Leggi il blog"
+        },
+        "experiment": {
+          "title": "Sperimentare",
+          "description": "Scopri i progetti di LFT-Lab e gli strumenti che progettiamo e testiamo con chi opera sul campo.",
+          "cta": "Scopri LFT-Lab"
+        }
+      }
     },
-    "finalCta": {
-      "ariaLabel": "Citazione finale",
-      "quote": "Ogni persona merita un accesso semplice, chiaro e umano al sapere digitale — senza gergo, senza ostacoli, senza esclusione."
+    "contact": {
+      "text": "Vuoi capire meglio il progetto, proporre una collaborazione o semplicemente farci una domanda?",
+      "cta": "Contattaci"
+    },
+    "seo": {
+      "description": "La Formation pour tous propone risorse digitali gratuite e accessibili, un approccio pedagogico basato sui bisogni concreti e sperimentazioni condivise."
     }
   },
   "profiles": {
@@ -464,14 +485,14 @@
       "members": [
         {
           "name": "Arnaud",
-          "title": "Fondatore — La Formation Pour Tous",
+          "title": "Fondatore — La Formation pour tous",
           "photoAlt": "Arnaud",
           "bio": "Con oltre 15 anni di esperienza nell’informatica (sviluppo, gestione di progetti, qualità) e una cultura digitale costruita in più di 20 anni, il suo lavoro consiste nel trasformare questa esperienza in strumenti pedagogici concreti, centrati sugli usi reali.",
           "conviction": "Il divario digitale non è un problema tecnico: è un problema di appropriazione."
         },
         {
           "name": "Alexandre",
-          "title": "Co-fondatore — La Formation Pour Tous",
+          "title": "Co-fondatore — La Formation pour tous",
           "photoAlt": "Alexandre",
           "bio": "Auditor Qualiopi, con oltre 20 anni di esperienza nella vendita, nel management e nella formazione professionale. Il suo percorso sul campo e le sue missioni di audit gli permettono di identificare in profondità gli scarti tra gli strumenti digitali e il loro uso reale.",
           "conviction": "Le difficoltà d’uso vanno ben oltre i pubblici inizialmente individuati."
@@ -760,7 +781,7 @@
       },
       "publicationDirector": {
         "title": "2. Direttore della pubblicazione",
-        "p1": "Il direttore della pubblicazione è Alexandre BASTIDE, rappresentante legale dell’associazione La Formation Pour Tous."
+        "p1": "Il direttore della pubblicazione è Alexandre BASTIDE, rappresentante legale dell’associazione La Formation pour tous."
       },
       "hosting": {
         "title": "3. Hosting",
@@ -791,7 +812,7 @@
           "sono integrati tramite gli strumenti ufficiali di diffusione;",
           "conservano l’identità e la visibilità dei loro creatori."
         ],
-        "p3": "La Formation Pour Tous non rivendica alcun diritto di proprietà su questi contenuti."
+        "p3": "La Formation pour tous non rivendica alcun diritto di proprietà su questi contenuti."
       },
       "liability": {
         "title": "6. Responsabilità",
@@ -850,12 +871,12 @@
   "privacyPolicyPage": {
     "pageTitle": "Informativa sulla privacy",
     "title": "Informativa sulla privacy",
-    "updatedAt": "La Formation Pour Tous — Ultimo aggiornamento: 16/02/2026",
+    "updatedAt": "La Formation pour tous — Ultimo aggiornamento: 16/02/2026",
     "sections": {
       "controller": {
         "title": "1. Titolare del trattamento",
         "organization": {
-          "name": "La Formation Pour Tous",
+          "name": "La Formation pour tous",
           "legalForm": "Association loi 1901",
           "addressLine1": "30 BOULEVARD DE SEBASTOPOL",
           "addressLine2": "75004 PARIS",
@@ -1395,7 +1416,7 @@
     "pageTitle": "LFT-Lab",
     "hero": {
       "title": "LFT-Lab",
-      "subtitle": "Il laboratorio di innovazione sociale di La Formation Pour Tous, nonché il suo spazio di sperimentazione.",
+      "subtitle": "Il laboratorio di innovazione sociale di La Formation pour tous, nonché il suo spazio di sperimentazione.",
       "supportAria": "Con il supporto tecnologico di ElevenLabs"
     },
     "introduction": {

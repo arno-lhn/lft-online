@@ -2,216 +2,125 @@
 import SiteLayout from "../layouts/SiteLayout.astro";
 import { getCommon } from "../i18n/common";
 import type { Locale } from "../types/fiche";
-
 interface Props {
   locale: Locale;
   canonicalPath: string;
   alternatePaths: Record<Locale, string>;
 }
-
-const {
-  locale,
-  canonicalPath,
-  alternatePaths,
-} = Astro.props as Props;
-
-const common = getCommon(locale);
-const texts = common.homepage;
-
-const resourcesPaths: Record<Locale, string> = {
-  fr: "/fr/ressources",
-  en: "/en/resources",
-  it: "/it/risorse",
-};
+const { locale, canonicalPath, alternatePaths } = Astro.props;
+const texts = getCommon(locale).homepage;
+const resources = { fr: "/fr/ressources", en: "/en/resources", it: "/it/risorse" };
+const committee = { fr: "/fr/comite-pedagogique", en: "/en/committee", it: "/it/comitato-pedagogico" };
+const contact = { fr: "/fr/contact", en: "/en/contact", it: "/it/contatto" };
+const principles = ["access", "accessibility", "field", "pedagogy", "experimentation", "sharing"] as const;
+const entries = ["use", "understand", "experiment"] as const;
+const entryPaths = { use: resources[locale], understand: `/${locale}/blog/`, experiment: `/${locale}/lft-lab` };
 ---
-
-<SiteLayout
-  lang={locale}
-  title={texts.hero.title}
-  description={texts.hero.subtitle}
-  canonicalPath={canonicalPath}
-  alternatePaths={alternatePaths}
->
-  <main id="main-content">
-    <section
-      class="home-hero"
-      aria-labelledby="homepage-hero-title"
-    >
-      <div class="home-hero__background" aria-hidden="true"></div>
-
-      <div class="home-hero__container">
-        <div class="home-hero__content">
-
-          <div class="home-hero__heading">
-            <span
-              class="home-hero__marker"
-              aria-hidden="true"
-            ></span>
-
-            <h1 id="homepage-hero-title">
-              {texts.hero.title}
-            </h1>
+<SiteLayout lang={locale} title={texts.hero.title} description={texts.seo.description}
+  canonicalPath={canonicalPath} alternatePaths={alternatePaths}>
+  <main id="main-content" class="homepage">
+    <section class="home-hero" aria-labelledby="homepage-hero-title" data-home-section="hero">
+      <div class="lft-container home-hero__content">
+        <h1 id="homepage-hero-title">{texts.hero.title}</h1>
+        <p class="home-hero__subtitle">{texts.hero.subtitle}</p>
+        <a class="home-hero__cta" href={resources[locale]}>{texts.hero.cta}</a>
+        <p class="home-hero__note">{texts.hero.note}</p>
+      </div>
+    </section>
+    <section class="home-section home-approach" aria-labelledby="homepage-approach-title" data-home-section="approach">
+      <div class="lft-container">
+        <div class="home-section__intro">
+          <h2 id="homepage-approach-title">{texts.approach.title}</h2>
+          <p>{texts.approach.introduction}</p>
+        </div>
+        <ul class="home-principles">
+          {principles.map((key, index) => <li data-home-principle={key}>
+            <span class="home-principle-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <h3>{texts.approach.principles[key].title}</h3>
+            <p>{texts.approach.principles[key].description}</p>
+          </li>)}
+        </ul>
+      </div>
+    </section>
+    <section class="home-section home-field" aria-labelledby="homepage-field-title" data-home-section="field">
+      <div class="lft-container">
+        <div class="home-field__layout">
+          <h2 id="homepage-field-title">{texts.field.title}</h2>
+          <div class="home-reading">
+          {texts.field.paragraphs.map(paragraph => <p>{paragraph}</p>)}
+          <a class="home-link" href={committee[locale]}><span class="home-link__label">{texts.field.cta}</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7" /></svg></a>
           </div>
-
-          <p class="home-hero__subtitle">
-            {texts.hero.subtitle}
-          </p>
-
-          <div class="home-hero__actions">
-            <a
-              class="home-hero__cta"
-              href={resourcesPaths[locale]}
-            >
-              <span>{texts.hero.cta}</span>
-
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                width="22"
-                height="22"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m13 6 6 6-6 6" />
-              </svg>
-            </a>
-
-            <p class="home-hero__note">
-              {texts.hero.note}
-            </p>
-          </div>
-
         </div>
       </div>
     </section>
+    <section class="home-section home-entries" aria-labelledby="homepage-entries-title" data-home-section="entries">
+      <div class="lft-container">
+        <div class="home-section__intro"><h2 id="homepage-entries-title">{texts.entryPoints.title}</h2></div>
+        <ul class="home-entry-list">
+          {entries.map(key => <li class="home-entry" data-home-entry={key}>
+            <h3>{texts.entryPoints.items[key].title}</h3>
+            <p>{texts.entryPoints.items[key].description}</p>
+            <a class="home-link" href={entryPaths[key]}><span class="home-link__label">{texts.entryPoints.items[key].cta}</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7" /></svg></a>
+          </li>)}
+        </ul>
+      </div>
+    </section>
+    <div class="home-section home-contact" data-home-section="contact">
+      <div class="lft-container"><div class="home-contact__layout">
+        <p>{texts.contact.text}</p>
+        <a class="home-link" href={contact[locale]}><span class="home-link__label">{texts.contact.cta}</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7" /></svg></a>
+      </div></div>
+    </div>
   </main>
 </SiteLayout>
-
 <style>
-  .home-hero {
-    position: relative;
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    padding:
-      clamp(4rem, 10vw, 7rem)
-      var(--lft-page-padding-mobile);
-  }
-
-  .home-hero__background {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-  }
-
-  .home-hero__container {
-    width: 100%;
-    max-width: 72rem;
-    margin-inline: auto;
-  }
-
-  .home-hero__content {
-    max-width: 48rem;
-    margin-inline: auto;
-    text-align: center;
-  }
-
-  .home-hero__heading {
-    position: relative;
-    display: inline-block;
-    margin-bottom: var(--lft-space-8);
-    padding-left: var(--lft-space-5);
-    text-align: left;
-  }
-
-  .home-hero__marker {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    width: 0.25rem;
-    border-radius: 999px;
-    background: var(--lft-color-heading);
-  }
-
-  .home-hero h1 {
-    margin: 0;
-    color: var(--lft-color-heading);
-    font-family: var(--lft-font-display);
-    font-size: clamp(2rem, 5vw, 3.25rem);
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-  }
-
-  .home-hero__subtitle {
-    max-width: 42rem;
-    margin:
-      0
-      auto
-      var(--lft-space-10);
-    color: var(--lft-color-text-muted);
-    font-size: clamp(1.125rem, 3vw, 1.3rem);
-    font-weight: 500;
-    line-height: 1.7;
-  }
-
-  .home-hero__actions {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--lft-space-5);
-  }
-
-  .home-hero__cta {
-    min-height: var(--lft-control-min-height);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: var(--lft-space-3);
-    max-width: 100%;
-    padding: 1rem 2rem;
-    border-radius: var(--lft-radius-lg);
-    background: var(--lft-color-heading);
-    color: var(--lft-color-surface);
-    font-size: clamp(1rem, 3vw, 1.2rem);
-    font-weight: 600;
-    line-height: 1.4;
-    text-align: center;
-    text-decoration: none;
-  }
-
-  .home-hero__cta:focus-visible {
-    outline: 3px solid currentColor;
-    outline-offset: 4px;
-  }
-
-  .home-hero__note {
-    margin: 0;
-    color: var(--lft-color-text-muted);
-    font-size: 0.875rem;
-    line-height: 1.6;
-  }
-
+  .home-hero { padding-block: clamp(4rem, 8vw, 7rem); }
+  .home-hero__content { max-width: 48rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--lft-space-5); }
+  .homepage h1, .homepage h2 { font-family: var(--lft-font-display); }
+  .homepage h1 { font-size: clamp(2rem, 5vw, 3.25rem); }
+  .home-hero__subtitle { font-size: var(--lft-font-size-body-large); }
+  .home-hero__cta { display: inline-flex; align-items: center; justify-content: center; min-height: var(--lft-control-min-height); max-width: 100%; margin-top: var(--lft-space-3); padding: var(--lft-space-4) var(--lft-space-6); border-radius: var(--lft-radius-md); background: var(--lft-color-heading); color: var(--lft-color-surface); text-decoration: none; font-size: var(--lft-font-size-body); font-weight: var(--lft-font-weight-semibold); text-align: center; }
+  .home-hero__cta:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  .home-hero__note { font-size: var(--lft-font-size-ui); color: var(--lft-color-text); }
+  .home-section { padding-block: var(--lft-space-10); }
+  .home-section h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
+  .home-approach { background: var(--lft-color-surface); }
+  .home-section__intro, .home-reading { max-width: var(--lft-reading-width); display: flex; flex-direction: column; align-items: flex-start; gap: var(--lft-space-5); }
+  .home-section__intro { margin-bottom: var(--lft-space-8); }
+  .home-approach .home-section__intro { max-width: none; }
+  .home-approach .home-section__intro p { max-width: 52ch; }
+  .home-principles, .home-entry-list { list-style: none; padding: 0; display: grid; gap: var(--lft-space-7); }
+  .home-principles li { border-top: 1px solid var(--lft-color-border); padding-top: var(--lft-space-5); display: flex; flex-direction: column; align-items: flex-start; gap: var(--lft-space-3); }
+  .home-principle-number { color: var(--lft-color-text-muted); font-size: var(--lft-font-size-ui); font-variant-numeric: tabular-nums; }
+  .home-principles h3 { font-size: var(--lft-font-size-h3); }
+  .home-field__layout { display: grid; gap: var(--lft-space-7); }
+  .home-field h2 { max-width: 18ch; }
+  .home-field .home-reading { max-width: 54ch; }
+  .home-entries { background: var(--lft-color-surface); }
+  .home-entries .home-section__intro { max-width: 44rem; }
+  .home-entry { border-top: 2px solid var(--lft-color-heading); padding-top: var(--lft-space-6); display: flex; flex-direction: column; align-items: flex-start; gap: var(--lft-space-5); }
+  .home-entry h3 { font-family: var(--lft-font-display); font-size: clamp(1.75rem, 3vw, 2.25rem); }
+  .home-entry p { max-width: 38ch; }
+  .home-entry .home-link { margin-top: auto; }
+  .home-link { display: inline-flex; align-items: center; min-height: var(--lft-control-min-height); max-width: 100%; gap: var(--lft-space-3); padding: var(--lft-space-3) var(--lft-space-4); border: 1px solid var(--lft-color-text-muted); border-radius: var(--lft-radius-sm); color: var(--lft-color-heading); text-decoration: none; font-size: var(--lft-font-size-ui); font-weight: var(--lft-font-weight-semibold); }
+  .home-link svg { flex-shrink: 0; }
+  .home-link:hover { background: var(--lft-color-surface-soft); border-color: var(--lft-color-heading); }
+  .home-link:hover .home-link__label, .home-link:focus-visible .home-link__label { text-decoration: underline; text-underline-offset: 0.25em; }
+  .home-link:focus-visible { outline: 3px solid var(--lft-focus-color); outline-offset: var(--lft-focus-offset); }
+  .home-contact { padding-block: var(--lft-space-8); border-top: 1px solid var(--lft-color-border); }
+  .home-contact__layout { display: flex; flex-direction: column; align-items: flex-start; gap: var(--lft-space-6); }
+  .home-contact p { max-width: 48ch; font-size: var(--lft-font-size-lg); color: var(--lft-color-heading); }
+  .home-contact .home-link { min-height: 3.5rem; padding: var(--lft-space-4) var(--lft-space-6); font-size: var(--lft-font-size-body); }
+  .homepage h1, .homepage h2, .homepage h3, .homepage a { overflow-wrap: anywhere; }
   @media (min-width: 48rem) {
-    .home-hero {
-      padding-inline: var(--lft-page-padding-tablet);
-    }
-
-    .home-hero__cta {
-      padding: 1.2rem 3rem;
-    }
+    .home-approach .home-section__intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: start; gap: var(--lft-space-7); }
+    .home-principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
-
   @media (min-width: 64rem) {
-    .home-hero {
-      padding-inline: var(--lft-page-padding-desktop);
-    }
+    .home-principles, .home-entry-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .home-field__layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: var(--lft-space-8); }
+    .home-contact__layout { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--lft-space-7); }
+    .home-contact .home-link { flex-shrink: 0; }
   }
+  @media (max-width: 47.99rem) { .home-section { padding-block: var(--lft-space-8); } .home-contact { padding-block: var(--lft-space-7); } }
 </style>

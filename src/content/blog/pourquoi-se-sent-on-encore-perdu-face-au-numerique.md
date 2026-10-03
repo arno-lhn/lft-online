@@ -135,7 +135,7 @@ Une fois encore, la technologie la plus impressionnante n’est pas forcément c
 
 ## Ce que nous observons sur le terrain
 
-À La Formation Pour Tous, nous constatons régulièrement la même chose.
+À La Formation pour tous, nous constatons régulièrement la même chose.
 
 Les difficultés rencontrées par les personnes ne viennent pas toujours d’un manque de capacité ou de volonté. Elles viennent souvent du nombre d’obstacles placés entre elles et leur objectif.
 

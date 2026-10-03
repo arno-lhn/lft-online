@@ -6,7 +6,7 @@ import { blogExpectations } from './blog/expected.mjs';
 // Attentes issues des sources localisées, indépendantes du rendu des layouts.
 // Ce contrôle ne certifie pas la qualité linguistique des textes sources.
 const staticMetadata = {
-  HomePage: ["homepage.hero.title", "homepage.hero.subtitle"],
+  HomePage: ["homepage.hero.title", "homepage.seo.description"],
   AProposPage: ["about.pageTitle", "about.hero.subtitle"],
   ComitePedagogiquePage: ["comite.pageTitle", "comite.hero.subtitle"],
   LftLabPage: ["lftLab.pageTitle", "lftLab.hero.subtitle"],

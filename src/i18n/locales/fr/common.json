@@ -3,7 +3,13 @@
     "supportTitle": "Découvrir et soutenir notre démarche",
     "supportAction": "Soutenir notre action",
     "sharedContent": "Des contenus partagés, jamais réappropriés",
-    "governance": "Gouvernance pédagogique"
+    "governance": "Gouvernance pédagogique",
+    "resourceDescription": "Nous sélectionnons des ressources simples, concrètes et compréhensibles afin de permettre à chacun de gagner en autonomie numérique.",
+    "committeeAction": "Découvrir le comité pédagogique",
+    "ess": {
+      "description": "La Formation pour tous relève du périmètre de l’économie sociale et solidaire (ESS), au sens de la loi du 31 juillet 2014 relative à l’économie sociale et solidaire.",
+      "logoAlt": "Logo de l’économie sociale et solidaire"
+    }
   },
   "blog": {
     "articles": "Un peu de lecture",
@@ -12,7 +18,7 @@
     "readFull": "Lire l’article en entier",
     "previousCompact": "Précédent",
     "nextCompact": "Suivant",
-    "title": "Le blog de La Formation pour Tous",
+    "title": "Le blog de La Formation pour tous",
     "description": "Réflexions, conseils et initiatives pour un numérique accessible à tous.",
     "latest": "Dernier article",
     "read": "Lire l’article",
@@ -90,58 +96,73 @@
       "title": "Des ressources simples pour agir dans le numérique",
       "subtitle": "Trouvez quoi faire. Faites-le étape par étape.",
       "cta": "Accéder aux ressources gratuites",
-      "note": "Accès direct. Pas de compte requis."
+      "note": "Accès direct · Pas de compte requis"
     },
-    "human": {
-      "title": "Derrière chaque difficulté numérique, il y a une personne.",
-      "subtitle": "La Formation Pour Tous existe pour rendre le numérique plus simple, plus accessible et plus humain.",
-      "profiles": [
-        "Une grand-mère qui veut rester autonome.",
-        "Un proche aidant qui cherche à accompagner un membre de sa famille.",
-        "Une personne en situation de handicap confrontée à des interfaces complexes.",
-        "Un adulte qui n'a jamais vraiment appris."
-      ]
-    },
-    "howItWorks": {
-      "title": "Comment ça fonctionne",
-      "stepsLabel": "Étapes",
-      "steps": {
-        "step1": {
-          "title": "Vous choisissez un besoin",
-          "description": "Accédez directement à une action ou laissez-vous guider."
+    "approach": {
+      "title": "Une démarche ouverte",
+      "introduction": "Les ressources de La Formation pour tous sont pensées pour pouvoir être consultées, utilisées et partagées librement.",
+      "principles": {
+        "access": {
+          "title": "Accès libre",
+          "description": "Les ressources sont accessibles gratuitement, sans création de compte."
         },
-        "step2": {
-          "title": "Vous suivez une fiche simple",
-          "description": "Des étapes claires, sans jargon."
+        "accessibility": {
+          "title": "Accessibilité",
+          "description": "Nous cherchons à réduire les obstacles liés à la compréhension, aux usages et à l'accès aux contenus."
         },
-        "step3": {
-          "title": "Vous faites, étape par étape",
-          "description": "Vous avancez sans vous perdre."
+        "field": {
+          "title": "Terrain",
+          "description": "Nos travaux partent de besoins et de situations concrètes."
+        },
+        "pedagogy": {
+          "title": "Pédagogie",
+          "description": "Les contenus sont sélectionnés, structurés et présentés pour faciliter leur compréhension et leur transmission."
+        },
+        "experimentation": {
+          "title": "Expérimentation",
+          "description": "Nous testons de nouvelles approches lorsque les solutions existantes ne suffisent pas."
+        },
+        "sharing": {
+          "title": "Partage",
+          "description": "Nous documentons nos travaux afin qu'ils puissent être compris, réutilisés et améliorés."
         }
       }
     },
-    "mission": {
-      "title": "Conçu pour être utile, pensé pour être accessible.",
-      "description1": "Nous sélectionnons des ressources simples, concrètes et compréhensibles afin de permettre à chacun de gagner en autonomie numérique.",
-      "description2": "Notre démarche repose sur une conviction forte : l'accès aux usages numériques essentiels ne devrait jamais dépendre de l'âge, du handicap ou du niveau de maîtrise du numérique.",
-      "items": [
-        "Réduire l'isolement face au numérique.",
-        "Rendre les démarches numériques accessibles à tous.",
-        "Aider chacun à passer à l'action, simplement."
+    "field": {
+      "title": "Des contenus pensés par et pour le terrain",
+      "paragraphs": [
+        "La Formation pour tous ne repose pas uniquement sur une sélection de ressources.",
+        "Notre démarche s'appuie sur des professionnels, des acteurs de terrain et un comité pédagogique qui contribuent à questionner les contenus, les usages et les dispositifs proposés.",
+        "Cette confrontation entre pédagogie et situations réelles nous permet de faire évoluer continuellement le projet."
       ],
-      "cta": "En savoir plus sur notre mission"
+      "cta": "Découvrir le comité pédagogique"
     },
-    "committee": {
-      "label": "Le comité",
-      "title": "Un contenu validé sur le terrain",
-      "text1": "Les ressources sont sélectionnées, testées et organisées avec des acteurs de terrain.",
-      "text2": "L'objectif est de proposer des contenus utiles, compréhensibles et réellement applicables.",
-      "cta": "Découvrir le comité pédagogique",
-      "quote": "On ne peut pas former quelqu'un qui ne se sent pas en confiance."
+    "entryPoints": {
+      "title": "Plusieurs façons de s'approprier La Formation pour tous",
+      "items": {
+        "use": {
+          "title": "Utiliser",
+          "description": "Accéder directement à des ressources et des fiches pratiques pour répondre à un besoin numérique concret.",
+          "cta": "Voir les ressources"
+        },
+        "understand": {
+          "title": "Comprendre",
+          "description": "Découvrir nos articles, nos réflexions et les sujets que nous explorons autour des usages numériques, de la pédagogie et de l'accessibilité.",
+          "cta": "Lire le blog"
+        },
+        "experiment": {
+          "title": "Expérimenter",
+          "description": "Découvrir les projets de LFT-Lab et les dispositifs que nous concevons et testons avec des acteurs de terrain.",
+          "cta": "Découvrir LFT-Lab"
+        }
+      }
     },
-    "finalCta": {
-      "ariaLabel": "Citation finale",
-      "quote": "Chaque personne mérite un accès simple, clair et humain au savoir numérique — sans jargon, sans friction, sans exclusion."
+    "contact": {
+      "text": "Vous souhaitez comprendre le projet, proposer une collaboration ou simplement nous poser une question ?",
+      "cta": "Nous contacter"
+    },
+    "seo": {
+      "description": "La Formation pour tous propose des ressources numériques gratuites et accessibles, une démarche pédagogique ancrée dans le terrain et des expérimentations partagées."
     }
   },
   "profiles": {
@@ -464,14 +485,14 @@
       "members": [
         {
           "name": "Arnaud",
-          "title": "Fondateur — La Formation Pour Tous",
+          "title": "Fondateur — La Formation pour tous",
           "photoAlt": "Arnaud",
           "bio": "Issu de plus de 15 ans dans l'informatique (développement, gestion de projets, qualité), avec une culture numérique construite depuis plus de 20 ans. Son travail consiste à transformer cette expertise en dispositifs pédagogiques concrets, centrés sur les usages réels.",
           "conviction": "La fracture numérique n'est pas un problème technique : c'est un problème d'appropriation."
         },
         {
           "name": "Alexandre",
-          "title": "Co-fondateur — La Formation Pour Tous",
+          "title": "Co-fondateur — La Formation pour tous",
           "photoAlt": "Alexandre",
           "bio": "Auditeur Qualiopi, avec plus de 20 ans d'expérience en vente, management et formation professionnelle. Son parcours terrain et ses missions d'audit lui permettent d'identifier en profondeur les écarts entre les outils numériques et leur utilisation réelle.",
           "conviction": "Les difficultés d'usage dépassent largement les publics initialement ciblés."
@@ -497,7 +518,7 @@
     "cadre": {
       "label": "Le cadre",
       "title": "Le comité pédagogique est le cadre de cette exigence",
-      "p1": "Le comité pédagogique de la Formation pour tous structure la manière dont les contenus sont sélectionnés, évalués et organisés dans le temps.",
+      "p1": "Le comité pédagogique de La Formation pour tous structure la manière dont les contenus sont sélectionnés, évalués et organisés dans le temps.",
       "p2": "Il ne s'agit pas d'un organe symbolique, mais d'un mécanisme concret permettant d'éviter une dérive vers l'accumulation de contenus.",
       "p3": "Chaque ressource proposée sur la plateforme s'inscrit dans une logique simple :",
       "items": [
@@ -760,7 +781,7 @@
       },
       "publicationDirector": {
         "title": "2. Directeur de la publication",
-        "p1": "Le directeur de la publication est Alexandre BASTIDE, représentant légal de l'association La Formation Pour Tous."
+        "p1": "Le directeur de la publication est Alexandre BASTIDE, représentant légal de l'association La Formation pour tous."
       },
       "hosting": {
         "title": "3. Hébergement",
@@ -791,7 +812,7 @@
           "sont intégrées via les outils officiels de diffusion ;",
           "conservent l'identité et la visibilité de leurs créateurs."
         ],
-        "p3": "La Formation Pour Tous ne revendique aucun droit de propriété sur ces contenus."
+        "p3": "La Formation pour tous ne revendique aucun droit de propriété sur ces contenus."
       },
       "liability": {
         "title": "6. Responsabilité",
@@ -850,12 +871,12 @@
   "privacyPolicyPage": {
     "pageTitle": "Politique de confidentialité",
     "title": "Politique de confidentialité",
-    "updatedAt": "La Formation Pour Tous — Dernière mise à jour : 16/02/2026",
+    "updatedAt": "La Formation pour tous — Dernière mise à jour : 16/02/2026",
     "sections": {
       "controller": {
         "title": "1. Responsable du traitement",
         "organization": {
-          "name": "La Formation Pour Tous",
+          "name": "La Formation pour tous",
           "legalForm": "Association loi 1901",
           "addressLine1": "30 BOULEVARD DE SEBASTOPOL",
           "addressLine2": "75004 PARIS",
@@ -1395,7 +1416,7 @@
     "pageTitle": "LFT-Lab",
     "hero": {
       "title": "LFT-Lab",
-      "subtitle": "Le laboratoire d'innovation sociale de La Formation Pour Tous, ainsi que son espace d'expérimentation.",
+      "subtitle": "Le laboratoire d'innovation sociale de La Formation pour tous, ainsi que son espace d'expérimentation.",
       "supportAria": "Avec le soutien technologique d’ElevenLabs"
     },
     "introduction": {

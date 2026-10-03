@@ -1,6 +1,6 @@
 ---
-title: "Faire une démarche en ligne simplement : comment utiliser La formation pour tous"
-description: "Découvrir concrètement comment utiliser La formation pour tous pour réaliser une démarche en ligne sans se perdre."
+title: "Faire une démarche en ligne simplement : comment utiliser La Formation pour tous"
+description: "Découvrir concrètement comment utiliser La Formation pour tous pour réaliser une démarche en ligne sans se perdre."
 date: 2026-05-02
 slug: "comment-utiliser-la-formation-pour-tous"
 lang: fr
@@ -33,7 +33,7 @@ On a peur de faire une erreur.
 
 Et souvent, on abandonne.
 
-La formation pour tous a été conçue pour répondre à ce problème.
+La Formation pour tous a été conçue pour répondre à ce problème.
 
 ---
 
@@ -119,7 +119,7 @@ Vous avancez sans vous perdre.
 
 ## Pour qui est faite la plateforme
 
-La formation pour tous s’adresse à toutes les personnes qui :
+La Formation pour tous s’adresse à toutes les personnes qui :
 
 * ne savent pas par où commencer  
 * hésitent face aux démarches en ligne  
