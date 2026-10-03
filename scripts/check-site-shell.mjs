@@ -13,6 +13,8 @@ const attr = (tag, name) => decode(new RegExp(`\\b${name}="([^"]*)"`).exec(tag)?
 function validate(html, institutional, lang) {
   const roots = [...html.matchAll(/<section\b[^>]*class="site-support"[^>]*>/g)];
   assert.equal(roots.length, institutional ? 1 : 0, 'Une section uniquement dans le shell institutionnel');
+  const essBlocks = [...html.matchAll(/<div class="site-support__ess">([\s\S]*?)<\/div>/g)];
+  assert.equal(essBlocks.length, institutional ? 1 : 0, 'ESS uniquement dans le shell institutionnel');
   assert.doesNotMatch(html, /blog-support/, 'Ancien composant blog retiré');
   if (!institutional) {
     assert.doesNotMatch(html, /id="site-support-/);
@@ -27,6 +29,14 @@ function validate(html, institutional, lang) {
   assert.equal((html.match(/id="site-support-title"/g) ?? []).length, 1);
   const common = catalogs[lang];
   assert.ok(common, 'Langue connue');
+  const socialNav = /<nav\b[^>]*class="site-footer__social"[^>]*>([\s\S]*?)<\/nav>/.exec(html)?.[1] ?? '';
+  const tiktokLinks = [...socialNav.matchAll(/<a\b[^>]*href="https:\/\/www\.tiktok\.com\/[^"\s]*"[^>]*>/g)];
+  assert.equal(tiktokLinks.length, 1, 'Un seul lien TikTok');
+  const tiktok = tiktokLinks[0][0];
+  assert.equal(attr(tiktok, 'href'), 'https://www.tiktok.com/@arno_lft', 'Compte officiel TikTok');
+  assert.equal(attr(tiktok, 'target'), '_blank');
+  assert.equal(attr(tiktok, 'rel'), 'noopener noreferrer');
+  assert.equal(attr(tiktok, 'aria-label'), common.footer.social.newWindow.replace('{{name}}', 'TikTok'));
   const header = /<header\b[^>]*class="site-header"[^>]*>([\s\S]*?)<\/header>/.exec(html)?.[1] ?? '';
   const expectedLabels = ['about', 'pedagogicalCommittee', 'lftLab', 'contact', 'blog'].map(key => common.navigation[key]);
   const expectedPaths = {
@@ -52,9 +62,28 @@ function validate(html, institutional, lang) {
   assert.equal(text(/<h2[^>]*>([\s\S]*?)<\/h2>/.exec(section)?.[1] ?? ''), common.siteSupport.supportTitle);
   const cards = [...section.matchAll(/<section class="site-support__card"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.equal(cards.length, 3);
+  const ess = essBlocks[0];
+  assert.ok(ess.index > start + cards[2].index && ess.index < footer, 'ESS après les trois cartes et avant le footer');
+  const image = /<img\b[^>]*>/.exec(ess[1])?.[0] ?? '';
+  assert.equal(attr(image, 'alt'), common.siteSupport.ess.logoAlt);
+  assert.equal(text(/<p\b[^>]*>([\s\S]*?)<\/p>/.exec(ess[1])?.[1] ?? ''), common.siteSupport.ess.description);
+  assert.doesNotMatch(ess[1], /<(?:a|button)\b/, 'ESS informatif sans CTA');
+  const imagePath = attr(image, 'src');
+  assert.match(imagePath, /^\/_astro\/logo-ess\.[\w-]+\.png$/);
+  assert.ok(fs.existsSync(path.join(dist, imagePath)), 'Asset ESS résolu');
+  assert.match(fs.readFileSync('src/components/SiteSupport.astro', 'utf8'),
+    /<Image\s+src=\{logoEss\}/, 'Logo traité par astro:assets');
+  const sourcePng = fs.readFileSync('src/assets/logo-ess.png');
+  const outputPng = fs.readFileSync(path.join(dist, imagePath));
+  assert.deepEqual(outputPng.subarray(0, 8), sourcePng.subarray(0, 8), 'Format PNG conservé');
+  assert.equal(outputPng.readUInt32BE(16), sourcePng.readUInt32BE(16), 'Largeur intrinsèque conservée');
+  assert.equal(outputPng.readUInt32BE(20), sourcePng.readUInt32BE(20), 'Hauteur intrinsèque conservée');
+  assert.equal(attr(image, 'width'), attr(image, 'height'), 'Ratio carré préservé');
+  if (lang === 'fr') assert.equal(common.siteSupport.ess.description,
+    'La Formation pour tous relève du périmètre de l’économie sociale et solidaire (ESS), au sens de la loi du 31 juillet 2014 relative à l’économie sociale et solidaire.');
   const titles = [common.siteSupport.supportAction, common.siteSupport.sharedContent, common.siteSupport.governance];
-  const descriptions = [common.homepage.mission.description1, common.legalNoticePage.sections.externalContent.p3, common.comite.intro.lead];
-  const actions = [common.navigation.donation, common.legalNoticePage.pageTitle, common.homepage.committee.cta];
+  const descriptions = [common.siteSupport.resourceDescription, common.legalNoticePage.sections.externalContent.p3, common.comite.intro.lead];
+  const actions = [common.navigation.donation, common.legalNoticePage.pageTitle, common.siteSupport.committeeAction];
   const destinations = ['https://www.helloasso.com/associations/la-formation-pour-tous/formulaires/1',
     `/${lang}/${{ fr: 'mentions-legales', en: 'legal-notice', it: 'note-legali' }[lang]}`,
     `/${lang}/${{ fr: 'comite-pedagogique', en: 'committee', it: 'comitato-pedagogico' }[lang]}`];
@@ -65,6 +94,10 @@ function validate(html, institutional, lang) {
     assert.equal(text(/<p\b[^>]*>([\s\S]*?)<\/p>/.exec(body)?.[1] ?? ''), descriptions[index]);
     const links = [...body.matchAll(/<a\b[^>]*>[\s\S]*?<\/a>/g)];
     assert.equal(links.length, 1);
+    const chevron = /<svg\b[^>]*>/.exec(links[0][0])?.[0] ?? '';
+    assert.equal(attr(chevron, 'aria-hidden'), 'true');
+    assert.equal(attr(chevron, 'focusable'), 'false');
+    assert.match(links[0][0], /<path d="m9 5 7 7-7 7"/);
     assert.equal(attr(links[0][0], 'href'), destinations[index]);
     assert.equal(text(links[0][0].replace(/<span[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/span>/g, '')), actions[index]);
   });
@@ -107,4 +140,5 @@ assert.throws(() => validate(sample.html.replace(catalogs.fr.siteSupport.support
 assert.throws(() => validate(sample.html.replace('href="/fr/a-propos"', 'href="https://www.helloasso.com/"'), true, 'fr'));
 assert.throws(() => validate(sample.html.replace('class="site-header__separator"', 'class="missing"'), true, 'fr'));
 assert.throws(() => validate(sample.html.replace('href="/fr/blog/"', 'href="/fr/contact"'), true, 'fr'));
-console.log(`Shell : ${site} pages institutionnelles avec une section, ${app} pages applicatives sans section ; FR/EN/IT, ordre, contenu, navigation desktop/mobile et 8 mutations vérifiés.`);
+assert.throws(() => validate(sample.html.replace('https://www.tiktok.com/@arno_lft', 'https://www.tiktok.com/@wrong'), true, 'fr'));
+console.log(`Shell : ${site} pages institutionnelles avec une section, ${app} pages applicatives sans section ; FR/EN/IT, ordre, contenu, navigation desktop/mobile, TikTok et 9 mutations vérifiés.`);

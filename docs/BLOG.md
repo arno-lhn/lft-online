@@ -111,8 +111,9 @@ un article équivalent. Ce comportement est indépendant des alternates SEO.
 contenu et avant `SiteFooter`. « Découvrir et soutenir notre démarche » appartient
 au shell institutionnel partagé, pas au blog. Styles : `src/styles/site-support.css` ;
 libellés : `siteSupport` des catalogues FR/EN/IT. `AppLayout` ne l'utilise pas.
-Les textes des trois blocs réutilisent la mission, les mentions sur les contenus
-externes et l'introduction du comité pédagogique des catalogues institutionnels.
+Les textes des trois blocs proviennent de `siteSupport.resourceDescription`, des
+mentions sur les contenus externes et de l'introduction du comité pédagogique
+des catalogues institutionnels, sans dépendance aux clés `homepage`.
 La navigation du header suit le contrat [UI-19/20](UI-CONTRACT.md#ui-19--navigation-institutionnelle-desktop).
 
 ## SEO et hébergement

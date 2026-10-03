@@ -2,7 +2,7 @@
 
 ## 1. Rôle du document
 
-Ce document est le point de reprise stable de **La Formation pour Tous** (`LFT`) et de sa plateforme **LFT Online**. Il permet à une nouvelle session humaine, ChatGPT ou Codex de comprendre le projet sans dépendre d’une conversation antérieure.
+Ce document est le point de reprise stable de **La Formation pour tous** (`LFT`) et de sa plateforme **LFT Online**. Il permet à une nouvelle session humaine, ChatGPT ou Codex de comprendre le projet sans dépendre d’une conversation antérieure.
 
 Il route vers les sources pertinentes et résume seulement les invariants durables. Il ne remplace ni la documentation spécialisée, ni le backlog, ni le code et les données réels.
 
@@ -63,6 +63,15 @@ Lorsqu’une fiche demande d’accéder à un site, un service ou une plateforme
 
 ## 6. Internationalisation et médias
 
+La graphie éditoriale officielle de la marque est **La Formation pour tous**.
+Conserver ce nom propre français, avec cette casse exacte, dans les trois langues :
+UI, copywriting, traductions, métadonnées, textes alternatifs, contenus éditoriaux,
+articles et textes institutionnels. La forme « La Formation pour Tous » et les
+autres variantes de casse ne doivent pas être introduites dans ces contenus.
+Cette règle ne renomme pas les identifiants, fichiers, routes, slugs ou URL et ne
+réécrit pas les citations explicitement historiques. Les documents actuels et
+normatifs suivent la graphie officielle.
+
 Les langues prises en charge sont le français, l’anglais et l’italien. Les textes communs se trouvent dans les catalogues i18n et les contenus pédagogiques dans les données localisées des fiches.
 
 Toute évolution éditoriale doit traiter les trois langues lorsque son périmètre le requiert. La finalisation des contenus et l’industrialisation des médias audio restent suivies dans `docs/BACKLOG.md`. Aucune nouvelle langue n’est actuellement décidée.
@@ -84,6 +93,19 @@ Le shell institutionnel suit l'ordre `SiteHeader` → contenu → `SiteSupport` 
 soutenir notre démarche » sur toutes ses pages, blog compris. Cette section et
 ses trois actions localisées appartiennent au shell, sans insertion dans les
 templates de pages. Elle est absente de `AppLayout` et du shell applicatif.
+
+La homepage institutionnelle (`/fr`, `/en`, `/it`) est rendue par
+`src/components/HomePage.astro`. Ses textes restent dans `homepage` des catalogues
+i18n : hero, démarche ouverte à six principes, terrain/comité pédagogique,
+trois portes Utiliser / Comprendre / Expérimenter, puis Contact. Les CTA utilisent
+les routes localisées existantes. Sa description SEO dédiée provient de
+`homepage.seo.description`.
+
+Les textes propres au soutien résident dans `siteSupport`, sans dépendance aux
+anciennes branches de la homepage. Après ses trois blocs, `SiteSupport` présente
+une mention institutionnelle ESS localisée, informative et sans lien ni CTA.
+Son logo local unique, `src/assets/logo-ess.png`, est importé statiquement et rendu
+avec `Image` d'`astro:assets`, avec dimensions intrinsèques et alternative localisée.
 
 `docs/UI-CONTRACT.md` est la source normative spécialisée pour l’UI, l’UX, la cohérence visuelle, l’accessibilité cognitive et leurs validations. Toute évolution concernée doit le lire et le respecter sans recopier ses règles ici.
 
@@ -135,9 +157,9 @@ Un sujet déjà suivi doit être lu dans `docs/BACKLOG.md` puis cadré avec `doc
 `npm run check` est le point d'entrée de référence avant revue pour les changements de code, données, configuration et outillage de validation. Il exécute dans l'ordre, avec arrêt sur échec :
 
 1. `npm run check:types` : diagnostics Astro/TypeScript ;
-2. `npm run check:data` : corpus pédagogique complet puis cas contrôlés du validateur, ainsi que `npm run test:blog` pour le schéma, le modèle et le corpus Markdown réel ;
+2. `npm run check:data` : `npm run check:brand` vérifie la graphie de marque dans les valeurs des catalogues i18n et le corpus éditorial JSON/Markdown actif, hors exemples de code ; puis corpus pédagogique complet et cas contrôlés du validateur, ainsi que `npm run test:blog` pour le schéma, le modèle et le corpus Markdown réel ;
 3. `npm run build` : génération statique fraîche ;
-4. `npm run check:dist` : `node scripts/check-dist.mjs` vérifie les routes attendues et la 404, les collisions dans les destinations attendues, les langues HTML, les chemins des index de recherche, le sitemap Astro et les canonical et `hreflang` FR/EN/IT ; `npm run check:metadata` compare les titres et descriptions du HTML aux sources localisées (pages statiques, fiches simples et multi-services, hors racine et 404), découvre les langues depuis les catalogues et rejette les pages sans contrat de contrôle ; `npm run check:fonts` vérifie les références HTML/CSS aux variantes WOFF2 locales d’Inter et Playfair Display, les graisses, les usages CSS et les fallbacks ; puis `npm run test:breadcrumb` (`node scripts/check-breadcrumb.mjs`) vérifie le fil d’Ariane visible et son `BreadcrumbList` sur les pages institutionnelles concernées, ainsi que leur absence sur les pages exclues ; `npm run check:site-shell` contrôle la séparation des shells, la section de soutien et les menus institutionnels ; `npm run check:blog` contrôle les routes et le HTML du blog ;
+4. `npm run check:dist` : `node scripts/check-dist.mjs` vérifie les routes attendues et la 404, les collisions dans les destinations attendues, les langues HTML, les chemins des index de recherche, le sitemap Astro et les canonical et `hreflang` FR/EN/IT ; `npm run check:metadata` compare les titres et descriptions du HTML aux sources localisées (pages statiques, fiches simples et multi-services, hors racine et 404), découvre les langues depuis les catalogues et rejette les pages sans contrat de contrôle ; `npm run check:fonts` vérifie les références HTML/CSS aux variantes WOFF2 locales d’Inter et Playfair Display, les graisses, les usages CSS et les fallbacks ; puis `npm run test:breadcrumb` (`node scripts/check-breadcrumb.mjs`) vérifie le fil d’Ariane visible et son `BreadcrumbList` sur les pages institutionnelles concernées, ainsi que leur absence sur les pages exclues ; `npm run check:site-shell` contrôle la séparation des shells, la section de soutien avec son bloc ESS, les menus institutionnels et la destination TikTok officielle ; `npm run check:homepage` vérifie la structure, les CTA, les routes et le contenu FR/EN/IT, confronte le français à `scripts/fixtures/homepage-fr.md` et contrôle la migration des textes de soutien ; `npm run check:blog` contrôle les routes et le HTML du blog ;
 5. `npm run test:search` : calibration du moteur sur les index de ce build.
 
 `npm run test:blog:fixtures` complète ces preuves avec un corpus isolé et des builds négatifs ; ses usages et limites sont décrits dans `docs/BLOG.md`.

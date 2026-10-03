@@ -69,7 +69,7 @@ export function validateBlogHtml(html, spec) {
   assert.ok(anchors.some(tag => attr(tag, 'href') === `/${spec.lang}/${{fr:'comite-pedagogique',en:'committee',it:'comitato-pedagogico'}[spec.lang]}`));
   const supportCards = [...html.matchAll(/<section class="site-support__card"[^>]*>([\s\S]*?)<\/section>/g)];
   assert.equal(supportCards.length, 3, 'Trois cartes institutionnelles');
-  const supportDescriptions = [spec.common.homepage.mission.description1, spec.common.legalNoticePage.sections.externalContent.p3, spec.common.comite.intro.lead];
+  const supportDescriptions = [spec.common.siteSupport.resourceDescription, spec.common.legalNoticePage.sections.externalContent.p3, spec.common.comite.intro.lead];
   supportCards.forEach(([card, body], index) => {
     assert.match(body, /<h3\b/); assert.match(body, /<a\b/);
     assert.equal(textContent(/<p>([\s\S]*?)<\/p>/.exec(body)?.[1] ?? ''), supportDescriptions[index]);
@@ -165,7 +165,7 @@ export function checkBlogDist(dist = 'dist', base = 'src/content/blog') {
       const src = attr(image, 'src');
       assert.ok(src.startsWith('/_astro/'), 'Image Markdown locale rendue par Astro');
       assert.ok(fs.existsSync(path.join(dist, src)), `Image générée absente : ${src}`);
-      assert.equal(attr(image, 'alt'), 'La Formation pour Tous');
+      assert.equal(attr(image, 'alt'), 'La Formation pour tous');
     }
     const withoutCanonical = html.replace(/<link\b[^>]*rel="canonical"[^>]*>/, '');
     assert.throws(() => validateBlogHtml(withoutCanonical, spec));

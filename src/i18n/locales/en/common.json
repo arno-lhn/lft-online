@@ -3,7 +3,13 @@
     "supportTitle": "Discover and support our approach",
     "supportAction": "Support our work",
     "sharedContent": "Content shared, never claimed as our own",
-    "governance": "Educational governance"
+    "governance": "Educational governance",
+    "resourceDescription": "We select simple, practical and easy-to-understand resources so everyone can become more independent with digital tools.",
+    "committeeAction": "Discover the Educational Committee",
+    "ess": {
+      "description": "La Formation pour tous falls within the scope of the social and solidarity economy (ESS), as defined by the French law of 31 July 2014 on the social and solidarity economy.",
+      "logoAlt": "Social and solidarity economy logo"
+    }
   },
   "blog": {
     "articles": "Something to read",
@@ -12,7 +18,7 @@
     "readFull": "Read the full article",
     "previousCompact": "Previous",
     "nextCompact": "Next",
-    "title": "The La Formation pour Tous blog",
+    "title": "The La Formation pour tous blog",
     "description": "Ideas, practical tips and initiatives to make digital life accessible to everyone.",
     "latest": "Latest article",
     "read": "Read the article",
@@ -87,61 +93,76 @@
   },
   "homepage": {
     "hero": {
-      "title": "Simple resources to help you use digital services.",
+      "title": "Simple resources to help you get things done online",
       "subtitle": "Find what you need to do. Follow the steps.",
-      "cta": "Access Free Resources",
-      "note": "Direct access. No account required."
+      "cta": "Access free resources",
+      "note": "Direct access · No account required"
     },
-    "human": {
-      "title": "Behind every digital difficulty, there is a person.",
-      "subtitle": "La Formation Pour Tous exists to make digital services simpler, more accessible and more human.",
-      "profiles": [
-        "A grandmother who wants to stay independent.",
-        "A family caregiver who wants to support a relative.",
-        "A person with a disability facing complex interfaces.",
-        "An adult who never really had the chance to learn."
-      ]
-    },
-    "howItWorks": {
-      "title": "How it works",
-      "stepsLabel": "Steps",
-      "steps": {
-        "step1": {
-          "title": "You choose a need",
-          "description": "Go directly to an action or let yourself be guided."
+    "approach": {
+      "title": "An open approach",
+      "introduction": "La Formation pour tous resources are designed to be freely accessed, used and shared.",
+      "principles": {
+        "access": {
+          "title": "Free access",
+          "description": "Resources are available free of charge, without creating an account."
         },
-        "step2": {
-          "title": "You follow a simple guide",
-          "description": "Clear steps, with no jargon."
+        "accessibility": {
+          "title": "Accessibility",
+          "description": "We seek to reduce barriers to understanding, using and accessing content."
         },
-        "step3": {
-          "title": "You do it step by step",
-          "description": "You move forward without getting lost."
+        "field": {
+          "title": "Real-world needs",
+          "description": "Our work starts with practical needs and real-life situations."
+        },
+        "pedagogy": {
+          "title": "Teaching and learning",
+          "description": "Content is selected, structured and presented to make it easier to understand and pass on."
+        },
+        "experimentation": {
+          "title": "Experimentation",
+          "description": "We test new approaches when existing solutions are not enough."
+        },
+        "sharing": {
+          "title": "Sharing",
+          "description": "We document our work so that others can understand, reuse and improve it."
         }
       }
     },
-    "mission": {
-      "title": "Designed to be useful, built to be accessible.",
-      "description1": "We select simple, practical and easy-to-understand resources so everyone can become more independent with digital tools.",
-      "description2": "Our approach is based on a strong belief: access to essential digital services should never depend on age, disability or digital confidence.",
-      "items": [
-        "Reduce isolation when facing digital tools.",
-        "Make digital procedures accessible to everyone.",
-        "Help everyone take action, simply."
+    "field": {
+      "title": "Content shaped with practitioners, for real-world needs",
+      "paragraphs": [
+        "La Formation pour tous is more than a selection of resources.",
+        "Our approach draws on professionals, practitioners and an educational committee who help us critically examine the content, uses and tools we offer.",
+        "Bringing teaching and learning into dialogue with real-life situations helps us continually develop the project."
       ],
-      "cta": "Learn more about our mission"
+      "cta": "Discover the educational committee"
     },
-    "committee": {
-      "label": "The committee",
-      "title": "Content validated in the field",
-      "text1": "Resources are selected, tested and organised with field-based partners.",
-      "text2": "The goal is to provide content that is useful, easy to understand and truly practical.",
-      "cta": "Discover the Educational Committee",
-      "quote": "You cannot teach someone who does not feel confident."
+    "entryPoints": {
+      "title": "Different ways to engage with La Formation pour tous",
+      "items": {
+        "use": {
+          "title": "Use",
+          "description": "Go straight to resources and practical guides to meet a specific digital need.",
+          "cta": "Browse the resources"
+        },
+        "understand": {
+          "title": "Understand",
+          "description": "Explore our articles, reflections and the topics we investigate around digital practices, teaching and learning, and accessibility.",
+          "cta": "Read the blog"
+        },
+        "experiment": {
+          "title": "Experiment",
+          "description": "Discover LFT-Lab projects and the tools we design and test with practitioners.",
+          "cta": "Discover LFT-Lab"
+        }
+      }
     },
-    "finalCta": {
-      "ariaLabel": "Final quote",
-      "quote": "Every person deserves simple, clear and human access to digital knowledge — without jargon, without friction, without exclusion."
+    "contact": {
+      "text": "Would you like to learn more about the project, suggest a collaboration or simply ask us a question?",
+      "cta": "Contact us"
+    },
+    "seo": {
+      "description": "La Formation pour tous offers free, accessible digital resources, a learning approach shaped by real-world needs, and experiments shared with others."
     }
   },
   "profiles": {
@@ -464,14 +485,14 @@
       "members": [
         {
           "name": "Arnaud",
-          "title": "Founder — La Formation Pour Tous",
+          "title": "Founder — La Formation pour tous",
           "photoAlt": "Arnaud",
           "bio": "With more than 15 years in IT (development, project management, quality) and a digital culture built over more than 20 years, his work is to turn this expertise into practical learning tools focused on real uses.",
           "conviction": "The digital divide is not a technical problem: it is a problem of understanding and ownership."
         },
         {
           "name": "Alexandre",
-          "title": "Co-founder — La Formation Pour Tous",
+          "title": "Co-founder — La Formation pour tous",
           "photoAlt": "Alexandre",
           "bio": "A Qualiopi auditor with more than 20 years of experience in sales, management and professional training. His field experience and audit work help him identify in depth the gap between digital tools and how they are actually used.",
           "conviction": "Difficulties with digital tools go far beyond the audiences first targeted."
@@ -760,7 +781,7 @@
       },
       "publicationDirector": {
         "title": "2. Publication director",
-        "p1": "The publication director is Alexandre BASTIDE, legal representative of the association La Formation Pour Tous."
+        "p1": "The publication director is Alexandre BASTIDE, legal representative of the association La Formation pour tous."
       },
       "hosting": {
         "title": "3. Hosting",
@@ -791,7 +812,7 @@
           "are embedded using the official distribution tools;",
           "keep the identity and visibility of their creators."
         ],
-        "p3": "La Formation Pour Tous claims no ownership rights over this content."
+        "p3": "La Formation pour tous claims no ownership rights over this content."
       },
       "liability": {
         "title": "6. Liability",
@@ -850,12 +871,12 @@
   "privacyPolicyPage": {
     "pageTitle": "Privacy policy",
     "title": "Privacy policy",
-    "updatedAt": "La Formation Pour Tous — Last updated: 16/02/2026",
+    "updatedAt": "La Formation pour tous — Last updated: 16/02/2026",
     "sections": {
       "controller": {
         "title": "1. Data controller",
         "organization": {
-          "name": "La Formation Pour Tous",
+          "name": "La Formation pour tous",
           "legalForm": "French non-profit association under the 1901 law",
           "addressLine1": "30 BOULEVARD DE SEBASTOPOL",
           "addressLine2": "75004 PARIS",
@@ -1395,7 +1416,7 @@
     "pageTitle": "LFT-Lab",
     "hero": {
       "title": "LFT-Lab",
-      "subtitle": "The social innovation laboratory of La Formation Pour Tous, as well as its experimentation space.",
+      "subtitle": "The social innovation laboratory of La Formation pour tous, as well as its experimentation space.",
       "supportAria": "With technology support from ElevenLabs"
     },
     "introduction": {

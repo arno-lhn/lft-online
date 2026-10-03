@@ -1,6 +1,6 @@
 # LFT Online
 
-LFT Online est la plateforme pédagogique de **La Formation pour Tous** (`LFT`). Elle facilite l’accès à des ressources et à des fiches pédagogiques numériques, dans une interface simple, accessible et multilingue.
+LFT Online est la plateforme pédagogique de **La Formation pour tous** (`LFT`). Elle facilite l’accès à des ressources et à des fiches pédagogiques numériques, dans une interface simple, accessible et multilingue.
 
 Ce dépôt contient la plateforme Astro et son blog natif Markdown multilingue. Le corpus, les règles éditoriales et les contrôles du blog sont décrits dans [docs/BLOG.md](docs/BLOG.md).
 

@@ -18,7 +18,7 @@ export function prepareFixtures(base) {
       const frontmatter = { title: `${title} ${number}`, description, date: `2026-09-${number}`, slug: `recette-${number}`, lang,
         categories: i % 2 ? ['formation', 'reflexion'] : ['formation'], tags: ['recette'], keyPoints: [point1, point2] };
       const yaml = Object.entries(frontmatter).map(([key, value]) => `${key}: ${key === 'date' ? value : JSON.stringify(value)}`).join('\n');
-      fs.writeFileSync(`${dir}/${number}.md`, `---\n${yaml}\n---\n${intro}\n\n## ${heading}\n\n${body}\n\n- ${point1}\n- ${point2}\n\n![La Formation pour Tous](./image.png)\n`);
+      fs.writeFileSync(`${dir}/${number}.md`, `---\n${yaml}\n---\n${intro}\n\n## ${heading}\n\n${body}\n\n- ${point1}\n- ${point2}\n\n![La Formation pour tous](./image.png)\n`);
     }
   }
   console.log('Fixtures isolées : 26 FR, 14 EN, 1 IT dans le projet temporaire de test. Aucun article éditorial ajouté.');
