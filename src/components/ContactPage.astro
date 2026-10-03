@@ -990,20 +990,32 @@ const t = getCommon(locale).contactPage;
 
   .form-radio-group {
     display: flex;
-    flex-wrap: wrap;
-    gap: var(--lft-space-5);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--lft-space-3);
   }
 
   .form-radio-group label,
   .form-consent {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: var(--lft-space-2);
   }
 
-  .form-consent input,
-  .form-radio-group input {
+  .form-radio-group label {
+    width: fit-content;
+  }
+
+  .form-consent input {
     margin-top: 0.2rem;
+  }
+
+  .form-radio-group input {
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    flex: 0 0 auto;
   }
 
   .contact-form__footer {
