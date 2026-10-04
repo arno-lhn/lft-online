@@ -33,9 +33,9 @@ Les protocoles `docs/prompts/START-FEATURE.md` et `docs/prompts/START-BACKLOG.md
 ### Nettoyer le code, les clés i18n et les assets potentiellement morts
 
 * **Type :** maintenance et nettoyage borné.
-* **État :** l’audit a identifié des éléments potentiellement sans consommateur, notamment `getFichesBySousTheme()`, plusieurs sections i18n et certains assets. Le favicon final n’est pas encore défini et ne doit pas être supprimé par défaut.
+* **État :** l’audit a identifié des éléments potentiellement sans consommateur, notamment `getFichesBySousTheme()`, plusieurs sections i18n et certains assets.
 * **Pourquoi :** réduire la dette et les ambiguïtés sans supprimer de fonctionnalités sur simple suspicion.
-* **Définition de terminé :** consommateurs inventoriés, éléments réellement abandonnés retirés, éléments conservés explicitement justifiés, aucun retrait fonctionnel non décidé ; favicon final créé ou son traitement séparément cadré.
+* **Définition de terminé :** consommateurs inventoriés, éléments réellement abandonnés retirés, éléments conservés explicitement justifiés, aucun retrait fonctionnel non décidé.
 * **Dépendances / décisions :** confirmer l’abandon de chaque élément avant suppression ; chantier séparé du reste.
 
 ## Qualité et validation humaine
