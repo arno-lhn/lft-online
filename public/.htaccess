@@ -130,6 +130,21 @@ RewriteRule ^fiche/(.+?)/?$ /fr/fiche/$1 [R=301,L]
 # 7. Normalisation des URLs Astro
 ###############################################################################
 
+# Les pages Astro sont des repertoires physiques mais leurs URLs publiques
+# restent sans slash hors blog. Empecher mod_dir de rajouter ce slash.
+DirectorySlash Off
+# Sans DirectorySlash, ne jamais exposer un listing de repertoire.
+Options -Indexes
+
+# Resoudre les pages canoniques avant la suppression du slash.
+# Le test -f cible explicitement l'index genere, sans dependre du test -d.
+# END termine les passes .htaccess apres cette resolution interne (Apache 2.4).
+# Les fichiers directs, notamment /api/contact.php, ne correspondent pas.
+RewriteCond %{REQUEST_URI} !/$ [OR]
+RewriteCond %{REQUEST_URI} ^/(fr|en|it)/blog/
+RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
+RewriteRule ^((?:fr|en|it)(?:/.*[^/])?)/?$ $1/index.html [END]
+
 # Hors blog, les URLs publiques ne possedent pas de slash final.
 RewriteCond %{REQUEST_URI} !^/(fr|en|it)/blog(/|$)
 RewriteCond %{REQUEST_URI} !^/blog(/|$)
@@ -141,11 +156,8 @@ RewriteRule ^(.+)/$ /$1 [R=301,L]
 # 8. Resolution des pages statiques Astro
 ###############################################################################
 
-# Astro genere /chemin/index.html.
-# L'URL publique reste /chemin, sans slash final.
-RewriteCond %{REQUEST_FILENAME} -d
-RewriteCond %{REQUEST_FILENAME}/index.html -f
-RewriteRule ^(.+)$ $1/index.html [L]
+# Les pages localisees sont resolues explicitement dans la section 7.
+# Les autres fichiers existants (assets, XML et PHP) sont servis directement.
 
 
 ###############################################################################

@@ -302,6 +302,6 @@ Corpus initial de 288 cas conservé dans historical-cases.json. Les lignes réf�
 - L67 : `^(fr|en|it)/blog$` → `/$1/blog/`
 - L69 : `^(fr|en|it)/blog/(.+[^/])$` → `/$1/blog/$2/`
 - L119 : `^fiche/(.+?)/?$` → `/fr/fiche/$1`
-- L137 : `^(.+)/$` → `/$1`
+- L152 : `^(.+)/$` → `/$1`
 
 Les anciennes familles génériques blog et fiche ne redirigent que vers un index.html réellement présent. Les chemins inconnus testés restent sans page et sans repli.
