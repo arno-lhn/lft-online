@@ -46,21 +46,31 @@ RewriteRule ^ https://formation-pour-tous.fr/fr/lft-lab [R=301,L]
 ###############################################################################
 
 # Ne jamais exposer la structure physique du blog.
-RewriteCond %{THE_REQUEST} \s/+blog/(fr|en|it)/blog/?[\s?] [NC]
-RewriteRule ^blog/(fr|en|it)/blog/?$ /$1/blog/ [R=301,L]
+# Index physiques reconnus avant les chemins generiques ; aucun repli pour un slug inconnu.
+RewriteCond %{THE_REQUEST} \s/+blog/(fr|en|it)/blog(?:/|[?\s]) [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1/blog/index.html -f
+RewriteRule ^blog/(fr|en|it)/blog(?:/(?:index\.html/?)?)?$ /$1/blog/ [R=301,L]
 
 RewriteCond %{THE_REQUEST} \s/+blog/(fr|en|it)/blog/ [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1/blog/$2/index.html -f
+RewriteRule ^blog/(fr|en|it)/blog/(.+?)/index\.html/?$ /$1/blog/$2/ [R=301,L]
+
+RewriteCond %{THE_REQUEST} \s/+blog/(fr|en|it)/blog/ [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1/blog/$2/index.html -f
 RewriteRule ^blog/(fr|en|it)/blog/(.+?)/?$ /$1/blog/$2/ [R=301,L]
 
 # Blog public : slash final obligatoire.
 # THE_REQUEST distingue une URL demandee par le navigateur d'une resolution
 # interne vers index.html ; sans cela les pages Astro boucleraient en 301.
-RewriteCond %{THE_REQUEST} \s/+(fr|en|it)/blog/(?:[^?\s]*\/)?index\.html[?\s] [NC]
-RewriteRule ^(fr|en|it)/blog/(.*)index\.html$ /$1/blog/$2 [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+(fr|en|it)/blog/(?:[^?\s]*\/)?index\.html/?[?\s] [NC]
+RewriteRule ^(fr|en|it)/blog/(.*)index\.html/?$ /$1/blog/$2 [R=301,L]
 RewriteRule ^(fr|en|it)/blog$ /$1/blog/ [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+(fr|en|it)/blog/[^?\s]*[^/?\s][?\s] [NC]
 RewriteRule ^(fr|en|it)/blog/(.+[^/])$ /$1/blog/$2/ [R=301,L]
 
+
+# Ancien sitemap : un seul saut vers l'index Astro.
+RewriteRule ^sitemap\.xml/?$ /sitemap-index.xml [R=301,L]
 
 ###############################################################################
 # 4. Route Astro historique
@@ -68,20 +78,13 @@ RewriteRule ^(fr|en|it)/blog/(.+[^/])$ /$1/blog/$2/ [R=301,L]
 
 RewriteRule ^annuaire/?$ /fr/explorer [R=301,L]
 
-
-###############################################################################
-# 5. Normalisation des URLs Astro
-###############################################################################
-
-# Hors blog, les URLs publiques ne possedent pas de slash final.
-RewriteCond %{REQUEST_URI} !^/(fr|en|it)/blog(/|$)
-RewriteCond %{REQUEST_URI} !^/blog(/|$)
-RewriteCond %{REQUEST_URI} .+/$
-RewriteRule ^(.+)/$ /$1 [R=301,L]
+# Anciens slugs PUK EN/IT : redirection directe avant la suppression du slash.
+RewriteRule ^en/sheet/debloquer-son-telephone-avec-un-code-puk/?$ /en/sheet/unlock-your-phone-with-a-puk-code [R=301,L]
+RewriteRule ^it/scheda/debloquer-son-telephone-avec-un-code-puk/?$ /it/scheda/sbloccare-il-telefono-con-un-codice-puk [R=301,L]
 
 
 ###############################################################################
-# 6. Redirections historiques
+# 5. Redirections historiques
 ###############################################################################
 
 # Ancienne homepage.
@@ -99,8 +102,8 @@ RewriteRule ^politique-de-confidentialite/?$ /fr/politique-de-confidentialite [R
 # Ancien blog monolingue -> blog FR public.
 RewriteRule ^blog/?$ /fr/blog/ [R=301,L]
 
-RewriteCond %{THE_REQUEST} \s/+blog/index\.html[?\s] [NC]
-RewriteRule ^blog/index\.html$ /fr/blog/ [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+blog/index\.html/?[?\s] [NC]
+RewriteRule ^blog/index\.html/?$ /fr/blog/ [R=301,L]
 
 RewriteRule ^blog/comment-utiliser-la-formation-pour-tous/?$ /fr/blog/comment-utiliser-la-formation-pour-tous/ [R=301,L]
 RewriteRule ^blog/pourquoi-la-formation-pour-tous-a-ete-creee/?$ /fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/ [R=301,L]
@@ -112,14 +115,26 @@ RewriteRule ^blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-pap
 RewriteRule ^blog/mythe-digital-native/?$ /fr/blog/mythe-digital-native/ [R=301,L]
 
 # Anciennes fiches non localisees -> fiches FR.
-RewriteRule ^fiche/(.*)$ /fr/fiche/$1 [R=301,L]
+RewriteCond %{DOCUMENT_ROOT}/fr/fiche/$1/index.html -f
+RewriteRule ^fiche/(.+?)/?$ /fr/fiche/$1 [R=301,L]
 
 
 ###############################################################################
-# 7. Blog natif Astro
+# 6. Blog natif Astro
 ###############################################################################
 
 # Les pages du blog sont resolues comme les autres pages statiques ci-dessous.
+
+
+###############################################################################
+# 7. Normalisation des URLs Astro
+###############################################################################
+
+# Hors blog, les URLs publiques ne possedent pas de slash final.
+RewriteCond %{REQUEST_URI} !^/(fr|en|it)/blog(/|$)
+RewriteCond %{REQUEST_URI} !^/blog(/|$)
+RewriteCond %{REQUEST_URI} .+/$
+RewriteRule ^(.+)/$ /$1 [R=301,L]
 
 
 ###############################################################################

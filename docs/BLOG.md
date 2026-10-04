@@ -92,6 +92,12 @@ La fin d'article contient « Pour aller plus loin » et deux actions :
 - Tri décroissant par date, puis slug lexical en cas d'égalité.
 - Neuf cartes maximum par page, calculées sur le corpus de la langue ou de la
   catégorie sélectionnée ; grille de trois, deux ou une colonne selon la largeur.
+- Les cartes ordinaires affichent un titre de graisse normale, un chevron SVG
+  décoratif, la date et le temps de lecture, sans description. Leur hauteur minimale
+  est de 16 rem, avec des rangées de même hauteur en grille multicolonne et une
+  croissance selon le contenu sur mobile. Les métadonnées sont alignées en bas ;
+  la carte entière reste un lien nommé par son titre. Les descriptions
+  restent dans les données, la hero, les pages d'articles et leurs métadonnées SEO.
 - Hero indépendante : dernier article de la langue sur toute page 1, catégories
   comprises ; jamais sur les pages suivantes. Elle ne consomme ni ne retire une
   place dans la collection : son article peut aussi figurer dans la grille.

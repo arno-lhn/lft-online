@@ -24,6 +24,7 @@ const {
 } = Astro.props as Props;
 
 const texts = getCommon(locale).lftLab;
+const contact = { fr: "/fr/contact", en: "/en/contact", it: "/it/contatto" };
 ---
 
 <SiteLayout
@@ -376,7 +377,7 @@ const texts = getCommon(locale).lftLab;
 
           <a
             class="lab-button"
-            href="mailto:info@formation-pour-tous.fr"
+            href={contact[locale]}
           >
             <svg
               aria-hidden="true"

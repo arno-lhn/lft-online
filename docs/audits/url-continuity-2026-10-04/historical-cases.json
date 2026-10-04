@@ -1,0 +1,1154 @@
+[
+  {
+    "old": "/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr"
+  },
+  {
+    "old": "/a-propos",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/a-propos"
+  },
+  {
+    "old": "/a-propos/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/a-propos"
+  },
+  {
+    "old": "/accessibilite",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/accessibilite"
+  },
+  {
+    "old": "/accessibilite/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/accessibilite"
+  },
+  {
+    "old": "/annuaire",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/explorer"
+  },
+  {
+    "old": "/annuaire/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/explorer"
+  },
+  {
+    "old": "/blog",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/"
+  },
+  {
+    "old": "/blog/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/"
+  },
+  {
+    "old": "/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/"
+  },
+  {
+    "old": "/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/"
+  },
+  {
+    "old": "/blog/comite-pedagogique-la-formation-pour-tous",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comite-pedagogique-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/comite-pedagogique-la-formation-pour-tous/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comite-pedagogique-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/comment-installer-une-application-sur-un-telephone-android",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-installer-une-application-sur-un-telephone-android/"
+  },
+  {
+    "old": "/blog/comment-installer-une-application-sur-un-telephone-android/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-installer-une-application-sur-un-telephone-android/"
+  },
+  {
+    "old": "/blog/comment-utiliser-la-formation-pour-tous",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-utiliser-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/comment-utiliser-la-formation-pour-tous/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-utiliser-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/en/blog",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/"
+  },
+  {
+    "old": "/blog/en/blog/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/"
+  },
+  {
+    "old": "/blog/en/blog/category/accessibilite-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/en/blog/category/accessibilite-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/en/blog/category/accessibilite-numerique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/en/blog/category/cyberforma",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/en/blog/category/cyberforma/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/en/blog/category/cyberforma/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/en/blog/category/demarches-administratives",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/en/blog/category/demarches-administratives/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/en/blog/category/demarches-administratives/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/en/blog/category/ess",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/ess/"
+  },
+  {
+    "old": "/blog/en/blog/category/ess/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/ess/"
+  },
+  {
+    "old": "/blog/en/blog/category/ess/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/ess/"
+  },
+  {
+    "old": "/blog/en/blog/category/formation",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/formation/"
+  },
+  {
+    "old": "/blog/en/blog/category/formation/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/formation/"
+  },
+  {
+    "old": "/blog/en/blog/category/formation/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/formation/"
+  },
+  {
+    "old": "/blog/en/blog/category/gouvernance-pedagogique",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/en/blog/category/gouvernance-pedagogique/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/en/blog/category/gouvernance-pedagogique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/en/blog/category/harcelement-prevention",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/en/blog/category/harcelement-prevention/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/en/blog/category/harcelement-prevention/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/en/blog/category/ia",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/ia/"
+  },
+  {
+    "old": "/blog/en/blog/category/ia/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/ia/"
+  },
+  {
+    "old": "/blog/en/blog/category/ia/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/ia/"
+  },
+  {
+    "old": "/blog/en/blog/category/inclusion-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/en/blog/category/inclusion-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/en/blog/category/inclusion-numerique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/en/blog/category/reflexion",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/en/blog/category/reflexion/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/en/blog/category/reflexion/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/en/blog/category/securite",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/securite/"
+  },
+  {
+    "old": "/blog/en/blog/category/securite/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/securite/"
+  },
+  {
+    "old": "/blog/en/blog/category/securite/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/securite/"
+  },
+  {
+    "old": "/blog/en/blog/category/tips-astuces",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/en/blog/category/tips-astuces/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/en/blog/category/tips-astuces/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/en/blog/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/"
+  },
+  {
+    "old": "/blog/en/blog/la-formation-pour-tous-joins-elevenlabs-impact-program",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/la-formation-pour-tous-joins-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/en/blog/la-formation-pour-tous-joins-elevenlabs-impact-program/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/la-formation-pour-tous-joins-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/en/blog/la-formation-pour-tous-joins-elevenlabs-impact-program/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/en/blog/la-formation-pour-tous-joins-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/fr/blog",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/"
+  },
+  {
+    "old": "/blog/fr/blog/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/"
+  },
+  {
+    "old": "/blog/fr/blog/category/accessibilite-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/accessibilite-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/accessibilite-numerique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/cyberforma",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/fr/blog/category/cyberforma/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/fr/blog/category/cyberforma/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/fr/blog/category/demarches-administratives",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/fr/blog/category/demarches-administratives/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/fr/blog/category/demarches-administratives/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/fr/blog/category/ess",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/ess/"
+  },
+  {
+    "old": "/blog/fr/blog/category/ess/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/ess/"
+  },
+  {
+    "old": "/blog/fr/blog/category/ess/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/ess/"
+  },
+  {
+    "old": "/blog/fr/blog/category/formation",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/formation/"
+  },
+  {
+    "old": "/blog/fr/blog/category/formation/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/formation/"
+  },
+  {
+    "old": "/blog/fr/blog/category/formation/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/formation/"
+  },
+  {
+    "old": "/blog/fr/blog/category/gouvernance-pedagogique",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/gouvernance-pedagogique/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/gouvernance-pedagogique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/harcelement-prevention",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/fr/blog/category/harcelement-prevention/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/fr/blog/category/harcelement-prevention/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/fr/blog/category/ia",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/ia/"
+  },
+  {
+    "old": "/blog/fr/blog/category/ia/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/ia/"
+  },
+  {
+    "old": "/blog/fr/blog/category/ia/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/ia/"
+  },
+  {
+    "old": "/blog/fr/blog/category/inclusion-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/inclusion-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/inclusion-numerique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/category/inclusion-numerique/page/2",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/inclusion-numerique/page/2/"
+  },
+  {
+    "old": "/blog/fr/blog/category/inclusion-numerique/page/2/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/inclusion-numerique/page/2/"
+  },
+  {
+    "old": "/blog/fr/blog/category/inclusion-numerique/page/2/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/inclusion-numerique/page/2/"
+  },
+  {
+    "old": "/blog/fr/blog/category/reflexion",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/fr/blog/category/reflexion/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/fr/blog/category/reflexion/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/fr/blog/category/securite",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/securite/"
+  },
+  {
+    "old": "/blog/fr/blog/category/securite/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/securite/"
+  },
+  {
+    "old": "/blog/fr/blog/category/securite/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/securite/"
+  },
+  {
+    "old": "/blog/fr/blog/category/tips-astuces",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/fr/blog/category/tips-astuces/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/fr/blog/category/tips-astuces/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/"
+  },
+  {
+    "old": "/blog/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/"
+  },
+  {
+    "old": "/blog/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/"
+  },
+  {
+    "old": "/blog/fr/blog/comite-pedagogique-la-formation-pour-tous",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comite-pedagogique-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/fr/blog/comite-pedagogique-la-formation-pour-tous/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comite-pedagogique-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/fr/blog/comite-pedagogique-la-formation-pour-tous/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comite-pedagogique-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-installer-une-application-sur-un-telephone-android",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-installer-une-application-sur-un-telephone-android/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-installer-une-application-sur-un-telephone-android/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-installer-une-application-sur-un-telephone-android/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-installer-une-application-sur-un-telephone-android/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-installer-une-application-sur-un-telephone-android/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-reconnaitre-un-email-de-phishing-en-30-secondes",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-reconnaitre-un-email-de-phishing-en-30-secondes/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-reconnaitre-un-email-de-phishing-en-30-secondes/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-reconnaitre-un-email-de-phishing-en-30-secondes/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-reconnaitre-un-email-de-phishing-en-30-secondes/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-reconnaitre-un-email-de-phishing-en-30-secondes/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-utiliser-la-formation-pour-tous",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-utiliser-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-utiliser-la-formation-pour-tous/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-utiliser-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/fr/blog/comment-utiliser-la-formation-pour-tous/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/comment-utiliser-la-formation-pour-tous/"
+  },
+  {
+    "old": "/blog/fr/blog/echec-posture-entrepreneuriale",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/echec-posture-entrepreneuriale/"
+  },
+  {
+    "old": "/blog/fr/blog/echec-posture-entrepreneuriale/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/echec-posture-entrepreneuriale/"
+  },
+  {
+    "old": "/blog/fr/blog/echec-posture-entrepreneuriale/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/echec-posture-entrepreneuriale/"
+  },
+  {
+    "old": "/blog/fr/blog/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-devrait-aussi-rendre-a-la-societe",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-devrait-aussi-rendre-a-la-societe/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-devrait-aussi-rendre-a-la-societe/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-devrait-aussi-rendre-a-la-societe/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-devrait-aussi-rendre-a-la-societe/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-devrait-aussi-rendre-a-la-societe/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-pour-tous-rejoint-elevenlabs-impact-program",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-pour-tous-rejoint-elevenlabs-impact-program/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-pour-tous-rejoint-elevenlabs-impact-program/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-pour-tous-rejoint-le-perimetre-ess",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-le-perimetre-ess/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-pour-tous-rejoint-le-perimetre-ess/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-le-perimetre-ess/"
+  },
+  {
+    "old": "/blog/fr/blog/la-formation-pour-tous-rejoint-le-perimetre-ess/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-le-perimetre-ess/"
+  },
+  {
+    "old": "/blog/fr/blog/la-passphrase-comme-securite-absolue",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-passphrase-comme-securite-absolue/"
+  },
+  {
+    "old": "/blog/fr/blog/la-passphrase-comme-securite-absolue/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-passphrase-comme-securite-absolue/"
+  },
+  {
+    "old": "/blog/fr/blog/la-passphrase-comme-securite-absolue/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/la-passphrase-comme-securite-absolue/"
+  },
+  {
+    "old": "/blog/fr/blog/les-mots-de-passe-compliques-sont-ils-vraiment-plus-securises",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/les-mots-de-passe-compliques-sont-ils-vraiment-plus-securises/"
+  },
+  {
+    "old": "/blog/fr/blog/les-mots-de-passe-compliques-sont-ils-vraiment-plus-securises/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/les-mots-de-passe-compliques-sont-ils-vraiment-plus-securises/"
+  },
+  {
+    "old": "/blog/fr/blog/les-mots-de-passe-compliques-sont-ils-vraiment-plus-securises/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/les-mots-de-passe-compliques-sont-ils-vraiment-plus-securises/"
+  },
+  {
+    "old": "/blog/fr/blog/mythe-digital-native",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/mythe-digital-native/"
+  },
+  {
+    "old": "/blog/fr/blog/mythe-digital-native/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/mythe-digital-native/"
+  },
+  {
+    "old": "/blog/fr/blog/mythe-digital-native/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/mythe-digital-native/"
+  },
+  {
+    "old": "/blog/fr/blog/page/2",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/page/2/"
+  },
+  {
+    "old": "/blog/fr/blog/page/2/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/page/2/"
+  },
+  {
+    "old": "/blog/fr/blog/page/2/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/page/2/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/"
+  },
+  {
+    "old": "/blog/fr/blog/tiktok-est-plus-simple-qu-un-envoi-de-mail",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/tiktok-est-plus-simple-qu-un-envoi-de-mail/"
+  },
+  {
+    "old": "/blog/fr/blog/tiktok-est-plus-simple-qu-un-envoi-de-mail/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/tiktok-est-plus-simple-qu-un-envoi-de-mail/"
+  },
+  {
+    "old": "/blog/fr/blog/tiktok-est-plus-simple-qu-un-envoi-de-mail/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/tiktok-est-plus-simple-qu-un-envoi-de-mail/"
+  },
+  {
+    "old": "/blog/fr/blog/un-coffre-fort-de-mots-de-passe-pour-reprendre-confiance",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/un-coffre-fort-de-mots-de-passe-pour-reprendre-confiance/"
+  },
+  {
+    "old": "/blog/fr/blog/un-coffre-fort-de-mots-de-passe-pour-reprendre-confiance/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/un-coffre-fort-de-mots-de-passe-pour-reprendre-confiance/"
+  },
+  {
+    "old": "/blog/fr/blog/un-coffre-fort-de-mots-de-passe-pour-reprendre-confiance/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/un-coffre-fort-de-mots-de-passe-pour-reprendre-confiance/"
+  },
+  {
+    "old": "/blog/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/"
+  },
+  {
+    "old": "/blog/index.html/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/"
+  },
+  {
+    "old": "/blog/it/blog",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/"
+  },
+  {
+    "old": "/blog/it/blog/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/"
+  },
+  {
+    "old": "/blog/it/blog/category/accessibilite-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/it/blog/category/accessibilite-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/it/blog/category/accessibilite-numerique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/accessibilite-numerique/"
+  },
+  {
+    "old": "/blog/it/blog/category/cyberforma",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/it/blog/category/cyberforma/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/it/blog/category/cyberforma/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/cyberforma/"
+  },
+  {
+    "old": "/blog/it/blog/category/demarches-administratives",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/it/blog/category/demarches-administratives/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/it/blog/category/demarches-administratives/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/demarches-administratives/"
+  },
+  {
+    "old": "/blog/it/blog/category/ess",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/ess/"
+  },
+  {
+    "old": "/blog/it/blog/category/ess/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/ess/"
+  },
+  {
+    "old": "/blog/it/blog/category/ess/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/ess/"
+  },
+  {
+    "old": "/blog/it/blog/category/formation",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/formation/"
+  },
+  {
+    "old": "/blog/it/blog/category/formation/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/formation/"
+  },
+  {
+    "old": "/blog/it/blog/category/formation/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/formation/"
+  },
+  {
+    "old": "/blog/it/blog/category/gouvernance-pedagogique",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/it/blog/category/gouvernance-pedagogique/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/it/blog/category/gouvernance-pedagogique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/gouvernance-pedagogique/"
+  },
+  {
+    "old": "/blog/it/blog/category/harcelement-prevention",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/it/blog/category/harcelement-prevention/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/it/blog/category/harcelement-prevention/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/harcelement-prevention/"
+  },
+  {
+    "old": "/blog/it/blog/category/ia",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/ia/"
+  },
+  {
+    "old": "/blog/it/blog/category/ia/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/ia/"
+  },
+  {
+    "old": "/blog/it/blog/category/ia/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/ia/"
+  },
+  {
+    "old": "/blog/it/blog/category/inclusion-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/it/blog/category/inclusion-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/it/blog/category/inclusion-numerique/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/inclusion-numerique/"
+  },
+  {
+    "old": "/blog/it/blog/category/reflexion",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/it/blog/category/reflexion/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/it/blog/category/reflexion/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/reflexion/"
+  },
+  {
+    "old": "/blog/it/blog/category/securite",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/securite/"
+  },
+  {
+    "old": "/blog/it/blog/category/securite/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/securite/"
+  },
+  {
+    "old": "/blog/it/blog/category/securite/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/securite/"
+  },
+  {
+    "old": "/blog/it/blog/category/tips-astuces",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/it/blog/category/tips-astuces/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/it/blog/category/tips-astuces/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/category/tips-astuces/"
+  },
+  {
+    "old": "/blog/it/blog/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/"
+  },
+  {
+    "old": "/blog/it/blog/la-formation-pour-tous-entra-elevenlabs-impact-program",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/la-formation-pour-tous-entra-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/it/blog/la-formation-pour-tous-entra-elevenlabs-impact-program/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/la-formation-pour-tous-entra-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/it/blog/la-formation-pour-tous-entra-elevenlabs-impact-program/index.html",
+    "expectedFinal": "https://formation-pour-tous.fr/it/blog/la-formation-pour-tous-entra-elevenlabs-impact-program/"
+  },
+  {
+    "old": "/blog/mythe-digital-native",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/mythe-digital-native/"
+  },
+  {
+    "old": "/blog/mythe-digital-native/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/mythe-digital-native/"
+  },
+  {
+    "old": "/blog/pourquoi-la-formation-pour-tous-a-ete-creee",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/"
+  },
+  {
+    "old": "/blog/pourquoi-la-formation-pour-tous-a-ete-creee/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/"
+  },
+  {
+    "old": "/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/"
+  },
+  {
+    "old": "/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/"
+  },
+  {
+    "old": "/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/"
+  },
+  {
+    "old": "/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/"
+  },
+  {
+    "old": "/comite-pedagogique",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/comite-pedagogique"
+  },
+  {
+    "old": "/comite-pedagogique/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/comite-pedagogique"
+  },
+  {
+    "old": "/conditions-utilisation",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/conditions-utilisation"
+  },
+  {
+    "old": "/conditions-utilisation/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/conditions-utilisation"
+  },
+  {
+    "old": "/contact",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/contact"
+  },
+  {
+    "old": "/contact/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/contact"
+  },
+  {
+    "old": "/en/sheet/debloquer-son-telephone-avec-un-code-puk",
+    "expectedFinal": "https://formation-pour-tous.fr/en/sheet/unlock-your-phone-with-a-puk-code"
+  },
+  {
+    "old": "/en/sheet/debloquer-son-telephone-avec-un-code-puk/",
+    "expectedFinal": "https://formation-pour-tous.fr/en/sheet/unlock-your-phone-with-a-puk-code"
+  },
+  {
+    "old": "/fiche/activer-les-options-d-accessibilite-sur-smartphone",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone"
+  },
+  {
+    "old": "/fiche/activer-les-options-d-accessibilite-sur-smartphone/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone"
+  },
+  {
+    "old": "/fiche/activer-mon-espace-sante",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante"
+  },
+  {
+    "old": "/fiche/activer-mon-espace-sante/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante"
+  },
+  {
+    "old": "/fiche/apprendre-a-utiliser-whatsapp",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp"
+  },
+  {
+    "old": "/fiche/apprendre-a-utiliser-whatsapp/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp"
+  },
+  {
+    "old": "/fiche/constituer-un-dossier-mdph-en-ligne",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne"
+  },
+  {
+    "old": "/fiche/constituer-un-dossier-mdph-en-ligne/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne"
+  },
+  {
+    "old": "/fiche/creer-un-compte-ameli",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli"
+  },
+  {
+    "old": "/fiche/creer-un-compte-ameli/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli"
+  },
+  {
+    "old": "/fiche/creer-un-compte-caf",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf"
+  },
+  {
+    "old": "/fiche/creer-un-compte-caf/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf"
+  },
+  {
+    "old": "/fiche/creer-un-compte-impots-gouv",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv"
+  },
+  {
+    "old": "/fiche/creer-un-compte-impots-gouv/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv"
+  },
+  {
+    "old": "/fiche/creer-une-adresse-email",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-une-adresse-email"
+  },
+  {
+    "old": "/fiche/creer-une-adresse-email/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/creer-une-adresse-email"
+  },
+  {
+    "old": "/fiche/debloquer-son-telephone-avec-un-code-puk",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk"
+  },
+  {
+    "old": "/fiche/debloquer-son-telephone-avec-un-code-puk/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk"
+  },
+  {
+    "old": "/fiche/declarer-ses-revenus-en-ligne",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne"
+  },
+  {
+    "old": "/fiche/declarer-ses-revenus-en-ligne/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne"
+  },
+  {
+    "old": "/fiche/envoyer-un-email-avec-pieces-jointes",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes"
+  },
+  {
+    "old": "/fiche/envoyer-un-email-avec-pieces-jointes/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes"
+  },
+  {
+    "old": "/fiche/eviter-le-piratage-et-les-arnaques-en-ligne",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne"
+  },
+  {
+    "old": "/fiche/eviter-le-piratage-et-les-arnaques-en-ligne/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne"
+  },
+  {
+    "old": "/fiche/faire-sa-carte-grise-en-ligne",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne"
+  },
+  {
+    "old": "/fiche/faire-sa-carte-grise-en-ligne/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne"
+  },
+  {
+    "old": "/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort"
+  },
+  {
+    "old": "/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort"
+  },
+  {
+    "old": "/fiche/installer-l-application-bancaire-de-sa-banque",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque"
+  },
+  {
+    "old": "/fiche/installer-l-application-bancaire-de-sa-banque/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque"
+  },
+  {
+    "old": "/fiche/installer-une-application-depuis-le-play-store",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store"
+  },
+  {
+    "old": "/fiche/installer-une-application-depuis-le-play-store/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store"
+  },
+  {
+    "old": "/fiche/organiser-ses-fichiers-et-dossiers",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers"
+  },
+  {
+    "old": "/fiche/organiser-ses-fichiers-et-dossiers/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers"
+  },
+  {
+    "old": "/fiche/reconnaitre-un-faux-email-phishing",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing"
+  },
+  {
+    "old": "/fiche/reconnaitre-un-faux-email-phishing/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing"
+  },
+  {
+    "old": "/fiche/reconnaitre-un-faux-sms-smishing",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing"
+  },
+  {
+    "old": "/fiche/reconnaitre-un-faux-sms-smishing/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing"
+  },
+  {
+    "old": "/fiche/reserver-et-acheter-un-billet-sncf-connect",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect"
+  },
+  {
+    "old": "/fiche/reserver-et-acheter-un-billet-sncf-connect/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect"
+  },
+  {
+    "old": "/fiche/reserver-un-hotel-sur-booking",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking"
+  },
+  {
+    "old": "/fiche/reserver-un-hotel-sur-booking/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking"
+  },
+  {
+    "old": "/fiche/s-inscrire-et-prendre-rdv-sur-doctolib",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib"
+  },
+  {
+    "old": "/fiche/s-inscrire-et-prendre-rdv-sur-doctolib/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib"
+  },
+  {
+    "old": "/fiche/sauvegarder-ses-donnees-sur-un-disque-externe",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe"
+  },
+  {
+    "old": "/fiche/sauvegarder-ses-donnees-sur-un-disque-externe/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe"
+  },
+  {
+    "old": "/fiche/scanner-un-document-avec-son-smartphone",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone"
+  },
+  {
+    "old": "/fiche/scanner-un-document-avec-son-smartphone/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone"
+  },
+  {
+    "old": "/fiche/scanner-un-document-avec-une-imprimante",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante"
+  },
+  {
+    "old": "/fiche/scanner-un-document-avec-une-imprimante/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante"
+  },
+  {
+    "old": "/fiche/se-connecter-a-sa-boite-email",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email"
+  },
+  {
+    "old": "/fiche/se-connecter-a-sa-boite-email/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email"
+  },
+  {
+    "old": "/fiche/se-connecter-a-son-compte-ameli",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli"
+  },
+  {
+    "old": "/fiche/se-connecter-a-son-compte-ameli/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli"
+  },
+  {
+    "old": "/fiche/se-connecter-a-son-compte-caf",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf"
+  },
+  {
+    "old": "/fiche/se-connecter-a-son-compte-caf/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf"
+  },
+  {
+    "old": "/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone"
+  },
+  {
+    "old": "/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone"
+  },
+  {
+    "old": "/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur"
+  },
+  {
+    "old": "/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur"
+  },
+  {
+    "old": "/fiche/telecharger-une-attestation-de-droits-ameli",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli"
+  },
+  {
+    "old": "/fiche/telecharger-une-attestation-de-droits-ameli/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli"
+  },
+  {
+    "old": "/fiche/trouver-un-itineraire-avec-google-maps",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps"
+  },
+  {
+    "old": "/fiche/trouver-un-itineraire-avec-google-maps/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps"
+  },
+  {
+    "old": "/fiche/utiliser-franceconnect-pour-se-connecter",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter"
+  },
+  {
+    "old": "/fiche/utiliser-franceconnect-pour-se-connecter/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter"
+  },
+  {
+    "old": "/it/scheda/debloquer-son-telephone-avec-un-code-puk",
+    "expectedFinal": "https://formation-pour-tous.fr/it/scheda/sbloccare-il-telefono-con-un-codice-puk"
+  },
+  {
+    "old": "/it/scheda/debloquer-son-telephone-avec-un-code-puk/",
+    "expectedFinal": "https://formation-pour-tous.fr/it/scheda/sbloccare-il-telefono-con-un-codice-puk"
+  },
+  {
+    "old": "/mentions-legales",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/mentions-legales"
+  },
+  {
+    "old": "/mentions-legales/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/mentions-legales"
+  },
+  {
+    "old": "/politique-de-confidentialite",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/politique-de-confidentialite"
+  },
+  {
+    "old": "/politique-de-confidentialite/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/politique-de-confidentialite"
+  },
+  {
+    "old": "https://openlab.formation-pour-tous.fr/",
+    "expectedFinal": "https://formation-pour-tous.fr/fr/lft-lab"
+  }
+]

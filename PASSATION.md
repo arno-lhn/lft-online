@@ -84,6 +84,8 @@ Les layouts exigent un `title` et une `description` explicites, sans repli fran�
 
 Le build génère automatiquement le sitemap avec `@astrojs/sitemap`, selon les filtres de `astro.config.mjs`. Il reprend les URL canoniques FR/EN/IT, y compris les fiches et les routes du blog natif produites par `getStaticPaths()` (articles, index, catégories et pagination, états vides inclus). Le blog conserve un slash final ; seuls ses trois index principaux annoncent des équivalences `hreflang`. Les relations linguistiques restent portées par les canonical et `hreflang` des pages HTML.
 
+Le fichier public `robots.txt` autorise l’exploration et annonce `https://formation-pour-tous.fr/sitemap-index.xml`. L’ancien `/sitemap.xml` est redirigé en 301 vers cet index ; son ancien fichier physique doit être retiré lors de l’envoi. La préparation et les contrôles HTTP de continuité sont décrits dans [docs/DEPLOIEMENT.md](docs/DEPLOIEMENT.md).
+
 L’hébergement actuel repose sur Apache/LWS. La procédure complète de déploiement n’est pas encore une source normative : sa formalisation et la vérification des intégrations externes sont suivies dans le backlog.
 
 ## 8. UI et accessibilité

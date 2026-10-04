@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+
+  <!-- Pages statiques multilingues -->
+  <url>
+    <loc>https://formation-pour-tous.fr/fr</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/a-propos</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/chi-siamo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/a-propos" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/chi-siamo</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/chi-siamo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/a-propos" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/a-propos" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/chi-siamo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/a-propos" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/comite-pedagogique</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/comite-pedagogique" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/comitato-pedagogico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/committee" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/comite-pedagogique" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/comitato-pedagogico</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/comite-pedagogique" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/comitato-pedagogico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/committee" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/comite-pedagogique" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/committee</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/comite-pedagogique" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/comitato-pedagogico" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/committee" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/comite-pedagogique" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/lft-lab</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/lft-lab" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/lft-lab</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/lft-lab" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/lft-lab</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/lft-lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/lft-lab" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/contatto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/contact" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/contatto</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/contatto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/contact" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/contact</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/contatto" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/contact" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/accessibilite</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/accessibilite" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/accessibilita" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/accessibility" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/accessibilite" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/accessibilita</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/accessibilite" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/accessibilita" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/accessibility" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/accessibilite" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/accessibility</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/accessibilite" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/accessibilita" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/accessibility" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/accessibilite" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/conditions-utilisation</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/conditions-utilisation" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/termini-di-utilizzo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/conditions-utilisation" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/termini-di-utilizzo</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/conditions-utilisation" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/termini-di-utilizzo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/conditions-utilisation" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/conditions-utilisation" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/termini-di-utilizzo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/conditions-utilisation" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/mentions-legales" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/note-legali</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/mentions-legales" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/legal-notice</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/mentions-legales" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/politique-de-confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/politique-de-confidentialite" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/politique-de-confidentialite" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/politique-de-confidentialite" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/politique-de-confidentialite" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/politique-de-confidentialite" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/politique-de-confidentialite" />
+  </url>
+
+  <!-- Fiches pédagogiques actives multilingues -->
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-an-ameli-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/creare-un-account-ameli</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-an-ameli-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/create-an-ameli-account</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-an-ameli-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-ameli-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-ameli</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-ameli-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/log-in-to-your-ameli-account</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-ameli-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scaricare-un-attestato-di-diritti-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/download-an-ameli-proof-of-entitlement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/scaricare-un-attestato-di-diritti-ameli</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scaricare-un-attestato-di-diritti-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/download-an-ameli-proof-of-entitlement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/download-an-ameli-proof-of-entitlement</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scaricare-un-attestato-di-diritti-ameli" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/download-an-ameli-proof-of-entitlement" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/telecharger-une-attestation-de-droits-ameli" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/attivare-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/activate-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/attivare-mon-espace-sante</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/attivare-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/activate-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/activate-mon-espace-sante</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/attivare-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/activate-mon-espace-sante" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/activer-mon-espace-sante" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-caf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-a-caf-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/creare-un-account-caf</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-caf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-a-caf-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/create-a-caf-account</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-caf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-a-caf-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-caf" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-caf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-caf-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-caf</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-caf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-caf-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/log-in-to-your-caf-account</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-al-proprio-account-caf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-caf-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-son-compte-caf" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-impots-gouv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-an-impots-gouv-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/creare-un-account-impots-gouv</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-impots-gouv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-an-impots-gouv-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/create-an-impots-gouv-account</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-account-impots-gouv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/create-an-impots-gouv-account" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/creer-un-compte-impots-gouv" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/dichiarare-i-propri-redditi-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/declare-your-income-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/dichiarare-i-propri-redditi-online</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/dichiarare-i-propri-redditi-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/declare-your-income-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/declare-your-income-online</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/dichiarare-i-propri-redditi-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/declare-your-income-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/declarer-ses-revenus-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/usare-franceconnect-per-accedere" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/use-franceconnect-to-log-in" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/usare-franceconnect-per-accedere</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/usare-franceconnect-per-accedere" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/use-franceconnect-to-log-in" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/use-franceconnect-to-log-in</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/usare-franceconnect-per-accedere" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/use-franceconnect-to-log-in" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/utiliser-franceconnect-pour-se-connecter" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/fare-la-carte-grise-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/apply-for-your-carte-grise-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/fare-la-carte-grise-online</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/fare-la-carte-grise-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/apply-for-your-carte-grise-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/apply-for-your-carte-grise-online</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/fare-la-carte-grise-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/apply-for-your-carte-grise-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/faire-sa-carte-grise-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-fascicolo-mdph-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/submit-an-mdph-application-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/creare-un-fascicolo-mdph-online</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-fascicolo-mdph-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/submit-an-mdph-application-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/submit-an-mdph-application-online</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/creare-un-fascicolo-mdph-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/submit-an-mdph-application-online" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/constituer-un-dossier-mdph-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/riconoscere-una-falsa-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/recognise-a-fake-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/riconoscere-una-falsa-email-phishing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/riconoscere-una-falsa-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/recognise-a-fake-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/recognise-a-fake-email-phishing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/riconoscere-una-falsa-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/recognise-a-fake-email-phishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-email-phishing" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/riconoscere-un-falso-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/recognise-a-fake-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/riconoscere-un-falso-sms-smishing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/riconoscere-un-falso-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/recognise-a-fake-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/recognise-a-fake-sms-smishing</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/riconoscere-un-falso-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/recognise-a-fake-sms-smishing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reconnaitre-un-faux-sms-smishing" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/gestire-le-password-con-una-cassaforte" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/manage-your-passwords-with-a-vault" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/gestire-le-password-con-una-cassaforte</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/gestire-le-password-con-una-cassaforte" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/manage-your-passwords-with-a-vault" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/manage-your-passwords-with-a-vault</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/gestire-le-password-con-una-cassaforte" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/manage-your-passwords-with-a-vault" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/gerer-ses-mots-de-passe-avec-un-coffre-fort" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/evitare-pirataggio-e-truffe-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/avoid-hacking-and-online-scams" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/evitare-pirataggio-e-truffe-online</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/evitare-pirataggio-e-truffe-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/avoid-hacking-and-online-scams" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/avoid-hacking-and-online-scams</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/evitare-pirataggio-e-truffe-online" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/avoid-hacking-and-online-scams" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/eviter-le-piratage-et-les-arnaques-en-ligne" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-alla-propria-casella-email" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-email-inbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/accedere-alla-propria-casella-email</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-alla-propria-casella-email" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-email-inbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/log-in-to-your-email-inbox</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/accedere-alla-propria-casella-email" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/log-in-to-your-email-inbox" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-sa-boite-email" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/inviare-un-email-con-allegati" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/send-an-email-with-attachments" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/inviare-un-email-con-allegati</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/inviare-un-email-con-allegati" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/send-an-email-with-attachments" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/send-an-email-with-attachments</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/inviare-un-email-con-allegati" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/send-an-email-with-attachments" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/envoyer-un-email-avec-pieces-jointes" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/installare-un-app-dal-play-store" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/install-an-app-from-the-play-store" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/installare-un-app-dal-play-store</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/installare-un-app-dal-play-store" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/install-an-app-from-the-play-store" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/install-an-app-from-the-play-store</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/installare-un-app-dal-play-store" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/install-an-app-from-the-play-store" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/installer-une-application-depuis-le-play-store" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/connettersi-a-una-rete-wi-fi-su-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/connect-to-a-wi-fi-network-on-a-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/connettersi-a-una-rete-wi-fi-su-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/connettersi-a-una-rete-wi-fi-su-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/connect-to-a-wi-fi-network-on-a-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/connect-to-a-wi-fi-network-on-a-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/connettersi-a-una-rete-wi-fi-su-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/connect-to-a-wi-fi-network-on-a-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/se-connecter-a-un-reseau-wi-fi-sur-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-lo-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/scan-a-document-with-your-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-lo-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-lo-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/scan-a-document-with-your-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/scan-a-document-with-your-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-lo-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/scan-a-document-with-your-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-son-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/attivare-le-opzioni-di-accessibilita-su-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/turn-on-accessibility-options-on-a-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/attivare-le-opzioni-di-accessibilita-su-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/attivare-le-opzioni-di-accessibilita-su-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/turn-on-accessibility-options-on-a-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/turn-on-accessibility-options-on-a-smartphone</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/attivare-le-opzioni-di-accessibilita-su-smartphone" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/turn-on-accessibility-options-on-a-smartphone" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/activer-les-options-d-accessibilite-sur-smartphone" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scaricare-e-aprire-un-file-sul-computer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/download-and-open-a-file-on-your-computer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/scaricare-e-aprire-un-file-sul-computer</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scaricare-e-aprire-un-file-sul-computer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/download-and-open-a-file-on-your-computer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/download-and-open-a-file-on-your-computer</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scaricare-e-aprire-un-file-sul-computer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/download-and-open-a-file-on-your-computer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/telecharger-et-ouvrir-un-fichier-sur-son-ordinateur" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/organizzare-file-e-cartelle" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/organise-your-files-and-folders" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/organizzare-file-e-cartelle</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/organizzare-file-e-cartelle" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/organise-your-files-and-folders" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/organise-your-files-and-folders</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/organizzare-file-e-cartelle" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/organise-your-files-and-folders" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/organiser-ses-fichiers-et-dossiers" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-una-stampante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/scan-a-document-with-a-printer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-una-stampante</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-una-stampante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/scan-a-document-with-a-printer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/scan-a-document-with-a-printer</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/scansionare-un-documento-con-una-stampante" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/scan-a-document-with-a-printer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/scanner-un-document-avec-une-imprimante" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/salvare-i-dati-su-un-disco-esterno" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/back-up-your-data-on-an-external-drive" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/salvare-i-dati-su-un-disco-esterno</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/salvare-i-dati-su-un-disco-esterno" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/back-up-your-data-on-an-external-drive" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/back-up-your-data-on-an-external-drive</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/salvare-i-dati-su-un-disco-esterno" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/back-up-your-data-on-an-external-drive" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/sauvegarder-ses-donnees-sur-un-disque-externe" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/prenotare-e-acquistare-un-biglietto-sncf-connect" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/book-and-buy-a-sncf-connect-ticket" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/prenotare-e-acquistare-un-biglietto-sncf-connect</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/prenotare-e-acquistare-un-biglietto-sncf-connect" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/book-and-buy-a-sncf-connect-ticket" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/book-and-buy-a-sncf-connect-ticket</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/prenotare-e-acquistare-un-biglietto-sncf-connect" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/book-and-buy-a-sncf-connect-ticket" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reserver-et-acheter-un-billet-sncf-connect" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/trovare-un-itinerario-con-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/find-a-route-with-google-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/trovare-un-itinerario-con-google-maps</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/trovare-un-itinerario-con-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/find-a-route-with-google-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/find-a-route-with-google-maps</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/trovare-un-itinerario-con-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/find-a-route-with-google-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/trouver-un-itineraire-avec-google-maps" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/installare-l-app-bancaria-della-propria-banca" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/install-your-bank-app" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/installare-l-app-bancaria-della-propria-banca</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/installare-l-app-bancaria-della-propria-banca" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/install-your-bank-app" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/install-your-bank-app</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/installare-l-app-bancaria-della-propria-banca" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/install-your-bank-app" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/installer-l-application-bancaire-de-sa-banque" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/iscriversi-e-prendere-appuntamento-su-doctolib" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/sign-up-and-book-an-appointment-on-doctolib" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/iscriversi-e-prendere-appuntamento-su-doctolib</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/iscriversi-e-prendere-appuntamento-su-doctolib" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/sign-up-and-book-an-appointment-on-doctolib" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/sign-up-and-book-an-appointment-on-doctolib</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/iscriversi-e-prendere-appuntamento-su-doctolib" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/sign-up-and-book-an-appointment-on-doctolib" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/s-inscrire-et-prendre-rdv-sur-doctolib" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/prenotare-un-hotel-su-booking" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/book-a-hotel-on-booking" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/prenotare-un-hotel-su-booking</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/prenotare-un-hotel-su-booking" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/book-a-hotel-on-booking" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/book-a-hotel-on-booking</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/prenotare-un-hotel-su-booking" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/book-a-hotel-on-booking" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/reserver-un-hotel-sur-booking" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/imparare-a-usare-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/learn-to-use-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/imparare-a-usare-whatsapp</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/imparare-a-usare-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/learn-to-use-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/learn-to-use-whatsapp</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/imparare-a-usare-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/learn-to-use-whatsapp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/apprendre-a-utiliser-whatsapp" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/scheda/debloquer-son-telephone-avec-un-code-puk</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk" />
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/sheet/debloquer-son-telephone-avec-un-code-puk</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://formation-pour-tous.fr/it/scheda/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://formation-pour-tous.fr/en/sheet/debloquer-son-telephone-avec-un-code-puk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://formation-pour-tous.fr/fr/fiche/debloquer-son-telephone-avec-un-code-puk" />
+  </url>
+
+  <!-- Pages et articles du blog générés par Jekyll -->
+  <url>
+    <loc>https://formation-pour-tous.fr/en/blog/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/en/blog/la-formation-pour-tous-joins-elevenlabs-impact-program/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/ce-que-les-ateliers-de-terrain-nous-ont-appris-sur-le-numerique-reel/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/comite-pedagogique-la-formation-pour-tous/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/comment-installer-une-application-sur-un-telephone-android/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/comment-reconnaitre-un-email-de-phishing-en-30-secondes/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/comment-utiliser-la-formation-pour-tous/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/echec-posture-entrepreneuriale/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/la-formation-devrait-aussi-rendre-a-la-societe/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-elevenlabs-impact-program/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/la-formation-pour-tous-rejoint-le-perimetre-ess/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/la-passphrase-comme-securite-absolue/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/les-mots-de-passe-compliques-sont-ils-vraiment-plus-securises/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/mythe-digital-native/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/page/2/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/pourquoi-la-formation-pour-tous-a-ete-creee/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/pourquoi-nous-continuons-a-noter-nos-mots-de-passe-sur-des-papiers/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/pourquoi-se-sent-on-encore-perdu-face-au-numerique/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/tiktok-est-plus-simple-qu-un-envoi-de-mail/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/fr/blog/un-coffre-fort-de-mots-de-passe-pour-reprendre-confiance/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/blog/</loc>
+  </url>
+  <url>
+    <loc>https://formation-pour-tous.fr/it/blog/la-formation-pour-tous-entra-elevenlabs-impact-program/</loc>
+  </url>
+
+</urlset>

@@ -74,6 +74,9 @@ for (const [name, changed] of [
   ['sélecteur absent', html.replace('id="blog-category"', 'id="wrong-category"')],
   ['destination catégorie erronée', html.replace('value="/fr/blog/category/formation/"', 'value="/en/blog/category/formation/"')],
   ['pagination sans nom accessible', html.replace('aria-label="Page 2"', '')],
+  ['description réintroduite dans une carte', html.replace(/(<a class="blog-card__link"[^>]*>)/, '$1<p>Résumé indésirable</p>')],
+  ['chevron exposé aux technologies d’assistance', html.replace(/(<svg class="blog-card__chevron"[^>]*?)aria-hidden="true"/, '$1aria-hidden="false"')],
+  ['métadonnées de carte absentes', html.replace(/(<a class="blog-card__link"[^>]*>[\s\S]*?)<p class="blog-meta">[\s\S]*?<\/p>/, '$1')],
   ['carte institutionnelle absente', html.replace('class="site-support__card"', 'class="wrong-card"')],
 ]) {
   assert.notEqual(changed, html, name);

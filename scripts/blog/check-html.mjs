@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { blogExpectations } from './expected.mjs';
+import { readingMinutes } from '../../src/lib/blog-model.ts';
 
 export const decode = text => text.replace(/&(?:amp|lt|gt|quot|apos|#39|#x27);/g, e => ({ '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&apos;': "'", '&#39;': "'", '&#x27;': "'" })[e]);
 export const attr = (tag, name) => decode(new RegExp(`\\b${name}="([^"]*)"`).exec(tag)?.[1] ?? '');
@@ -130,6 +131,23 @@ export function validateBlogHtml(html, spec) {
         assert.ok(attr(cardAnchors[0], 'aria-labelledby'));
         assert.doesNotMatch(body, /class="blog-read"/);
         assert.ok(body.indexOf('blog-card__title') < body.indexOf('blog-meta'));
+        const article = spec.articles.find(a => a.data.slug === attr(markup, 'data-blog-card'));
+        assert.ok(article);
+        assert.equal(attr(cardAnchors[0], 'href'), `/${spec.lang}/blog/${article.data.slug}/`);
+        const heading = /<h[23]\b[^>]*class="blog-card__title"[^>]*>([\s\S]*?)<\/h[23]>/.exec(body);
+        assert.ok(heading);
+        assert.equal(attr(heading[0], 'id'), attr(cardAnchors[0], 'aria-labelledby'));
+        assert.equal(textContent(heading[1]), article.data.title);
+        const chevron = /<svg\b[^>]*class="blog-card__chevron"[^>]*>[\s\S]*?<\/svg>/.exec(heading[1])?.[0] ?? '';
+        assert.equal(attr(chevron, 'aria-hidden'), 'true');
+        assert.equal(attr(chevron, 'focusable'), 'false');
+        assert.match(chevron, /<path\b/);
+        const paragraphs = [...body.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map(m => m[0]);
+        assert.equal(paragraphs.length, 1, 'La carte ordinaire ne contient que les métadonnées, sans description');
+        assert.equal(attr(paragraphs[0], 'class'), 'blog-meta');
+        assert.equal(attr(paragraphs[0], 'datetime'), article.data.date);
+        const date = new Intl.DateTimeFormat(spec.lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.data.date));
+        assert.equal(textContent(paragraphs[0]), `${date} · ${spec.common.blog.minutes.replace('{{count}}', String(readingMinutes(article.body ?? '')))}`);
       }
     });
     if (spec.hero) assert.ok(html.indexOf('data-blog-hero') < html.indexOf('id="blog-articles-title"'));

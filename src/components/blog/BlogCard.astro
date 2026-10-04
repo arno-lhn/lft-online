@@ -18,8 +18,7 @@ const headingId = `blog-card-${article.data.slug}`;
       <a class="blog-primary" href={articlePath(article)}>{t.readFull} <span aria-hidden="true">→</span></a>
     </div>
   </div> : <a class="blog-card__link" href={articlePath(article)} aria-labelledby={headingId}>
-    <Heading id={headingId} class="blog-card__title">{article.data.title} <span aria-hidden="true">→</span></Heading>
-    <p>{article.data.description}</p>
+    <Heading id={headingId} class="blog-card__title">{article.data.title} <svg class="blog-card__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6" /></svg></Heading>
     <p class="blog-meta"><time datetime={article.data.date}>{formattedDate}</time> · {t.minutes.replace('{{count}}', String(readingMinutes(article.body ?? '')))}</p>
   </a>}
 </article>
