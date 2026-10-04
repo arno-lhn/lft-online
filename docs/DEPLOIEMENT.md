@@ -18,7 +18,7 @@ le consentement Analytics et les textes légaux restent suivis dans
    Vérifier les résultats avant de transférer le **contenu** de `dist` à la
    racine publique correspondant au domaine, y compris `dist/.htaccess`.
 3. Identifier et préserver les services hébergés hors build. Le formulaire
-   utilise `PUBLIC_CONTACT_ENDPOINT` ou, par défaut, `/api/contact.php` : ce PHP,
+   utilise `/api/contact.php` sur le même domaine en production (`PUBLIC_CONTACT_ENDPOINT` est réservé au développement) : ce PHP,
    ses secrets, sa configuration et ses dépendances ne sont pas produits dans
    `dist` et ne doivent pas être effacés. Vérifier la valeur d'endpoint utilisée
    par le build sans publier les secrets. Préserver les services et paramètres

@@ -17,7 +17,9 @@ const {
 } = Astro.props as Props;
 
 const contactEndpoint =
-  import.meta.env.PUBLIC_CONTACT_ENDPOINT ?? "/api/contact.php";
+  import.meta.env.DEV
+    ? import.meta.env.PUBLIC_CONTACT_ENDPOINT ?? "/api/contact.php"
+    : "/api/contact.php";
 
 const t = getCommon(locale).contactPage;
 ---

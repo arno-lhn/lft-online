@@ -87,6 +87,13 @@ try {
     if (!fs.existsSync(file)) { errors.push(`${route} : fichier absent ${path.relative(dist, file)}`); continue; }
     const html = fs.readFileSync(file, "utf8");
     if (!html.trim()) errors.push(`${route} : HTML vide`);
+    if (["/fr/contact", "/en/contact", "/it/contatto"].includes(route)) {
+      const form = html.match(/<form\b[^>]*\bdata-contact-form\b[^>]*>/i)?.[0] ?? "";
+      if (getAttribute(form, "action") !== "/api/contact.php"
+        || getAttribute(form, "method")?.toLowerCase() !== "post") {
+        errors.push(`${route} : le formulaire de production doit envoyer en POST à /api/contact.php`);
+      }
+    }
     if (locale && html.includes('class="site-header"')) {
       const blogLinks = [...html.matchAll(/<a\b[^>]*>/g)].map(m => m[0])
         .filter(tag => getAttribute(tag, 'href') === `/${locale}/blog/`);

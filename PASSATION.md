@@ -37,7 +37,7 @@ LFT Online repose actuellement sur :
 - génération de PDF côté navigateur avec `jspdf` ;
 - aucun backend applicatif intégré à ce dépôt.
 
-Le formulaire de contact appelle un endpoint externe et configurable. Le blog est natif Astro dans ce dépôt : la collection Markdown/frontmatter sous `src/content/blog/` est validée par le modèle partagé `src/lib/blog-model.ts`. Ses routes FR/EN/IT sont générées dans le build principal et utilisent le shell institutionnel. Le contrat éditorial, les routes et les preuves sont décrits dans `docs/BLOG.md`.
+Le formulaire de contact appelle le service PHP externe au build à `/api/contact.php` sur le même domaine en production. `PUBLIC_CONTACT_ENDPOINT` configure uniquement le serveur de développement ; une adresse locale ne doit pas être intégrée au build public. Le blog est natif Astro dans ce dépôt : la collection Markdown/frontmatter sous `src/content/blog/` est validée par le modèle partagé `src/lib/blog-model.ts`. Ses routes FR/EN/IT sont générées dans le build principal et utilisent le shell institutionnel. Le contrat éditorial, les routes et les preuves sont décrits dans `docs/BLOG.md`.
 
 ## 4. Routes et fiches pédagogiques
 
